@@ -1,0 +1,41 @@
+{
+  "stock_total_calls": 9973,
+  "stock_fail_calls": 6072,
+  "stock_fail_pct": 60.88,
+  "stock_valid_calls": 3901,
+  "patched_total_calls": 4014,
+  "patched_fail_calls": 21,
+  "patched_fail_pct": 0.52,
+  "patched_valid_calls": 3993,
+  "fail_count_reduction_fold": 289.14,
+  "fail_rate_reduction_fold": 116.38,
+  "valid_signature_overlap": {
+    "exact_shared_calls_multiset": 3900,
+    "exact_shared_unique_signatures": 3887,
+    "patched_only_calls_multiset": 93,
+    "stock_only_calls_multiset": 1,
+    "net_validator_passing_gain": 92,
+    "stock_only_details": [
+      {
+        "species": "Escherichia_coli",
+        "accession": "GCF_014216935.1",
+        "scaffold": "NZ_CP050213.1",
+        "annotation_id": "38_refound_1371",
+        "dna_len": 57,
+        "prot_len": 19
+      }
+    ]
+  },
+  "patched_valid_3993_validator_scope_caveats": {
+    "n_no_term_stop": 328,
+    "n_non_acgt_dna": 71,
+    "n_internal_X_prot": 68
+  },
+  "residual_21_trace_summary": {
+    "n_residual_invalid": 21,
+    "n_with_valid_alt_frame_on_same_dna": 21,
+    "n_with_dna_mod3_ok": 21,
+    "n_emitted_non_M_start": 21,
+    "n_emitted_internal_stop": 13
+  }
+}

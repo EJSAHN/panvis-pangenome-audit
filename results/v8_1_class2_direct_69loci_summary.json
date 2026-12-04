@@ -1,0 +1,74 @@
+{
+  "n_class2_total": 69,
+  "n_genomes_audited": 61,
+  "n_same_locus_pankb_call_verified": 5,
+  "n_no_matching_same_locus_pankb_call": 64,
+  "pct_no_matching_same_locus_pankb_call": 92.75,
+  "n_alt_frame_pgap_16_total": 16,
+  "n_alt_frame_pgap_16_no_match": 16,
+  "verdict_detail_counts": {
+    "same_contig_same_strand_alt_frame_only": 24,
+    "same_contig_adjacent_nonoverlapping_only": 21,
+    "same_contig_opposite_strand_only": 10,
+    "no_overlapping_or_homologous_pankb_call_in_genome": 5,
+    "matched_same_contig_strand_frame_and_eval_orf_aa": 5,
+    "different_contig_numeric_coord_only": 4
+  },
+  "matched_loci_details": [
+    {
+      "species": "Bacillus subtilis",
+      "accession": "GCF_009363835.1",
+      "pankb_gene": "yhcO",
+      "cand_pankb_cluster": "group_3483",
+      "same_contig": true,
+      "same_strand": true,
+      "same_frame": true,
+      "eval_vs_pankb_aa_pident": 95.85,
+      "eval_vs_pankb_aa_qcov": 100.0
+    },
+    {
+      "species": "Bacillus subtilis",
+      "accession": "GCF_010094155.1",
+      "pankb_gene": "ykfA",
+      "cand_pankb_cluster": "ykfA_1",
+      "same_contig": true,
+      "same_strand": true,
+      "same_frame": true,
+      "eval_vs_pankb_aa_pident": 100.0,
+      "eval_vs_pankb_aa_qcov": 100.0
+    },
+    {
+      "species": "Escherichia coli",
+      "accession": "GCF_030285545.1",
+      "pankb_gene": "group_27344",
+      "cand_pankb_cluster": "group_27345",
+      "same_contig": true,
+      "same_strand": true,
+      "same_frame": true,
+      "eval_vs_pankb_aa_pident": 100.0,
+      "eval_vs_pankb_aa_qcov": 100.0
+    },
+    {
+      "species": "Burkholderia cenocepacia",
+      "accession": "GCF_018146185.1",
+      "pankb_gene": "group_3710",
+      "cand_pankb_cluster": "group_3709",
+      "same_contig": true,
+      "same_strand": true,
+      "same_frame": true,
+      "eval_vs_pankb_aa_pident": 100.0,
+      "eval_vs_pankb_aa_qcov": 100.0
+    },
+    {
+      "species": "Vibrio vulnificus",
+      "accession": "GCF_004214765.1",
+      "pankb_gene": "group_4281",
+      "cand_pankb_cluster": "group_4280",
+      "same_contig": true,
+      "same_strand": true,
+      "same_frame": true,
+      "eval_vs_pankb_aa_pident": 100.0,
+      "eval_vs_pankb_aa_qcov": 100.0
+    }
+  ]
+}

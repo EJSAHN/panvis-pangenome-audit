@@ -1,0 +1,98 @@
+{
+  "protocol_version": "PanVis_v5.0_DirectDNA_PreSpecified",
+  "locked_utc": "2026-12-03T03:33:44Z",
+  "random_seed": 20261202,
+  "near_core_definition": {
+    "min_occupancy": 0.95,
+    "max_occupancy_exclusive": 1.0,
+    "after_empty_genome_screening": true,
+    "empty_genome_rule": "stage1 (<5% median genes) + stage2 (eps_hat > 0.50)"
+  },
+  "query_sequence_policy": {
+    "source": "Official PanKB cluster representative aminoacid_seq (/gene_function/genome_info/genes/csv/)",
+    "symbol_matching_prohibited": true,
+    "includes_hypothetical_group_clusters": true,
+    "flanking_synteny_source": "Multi-replicon physical gene order resolved on Complete RefSeq anchor genome via original_locus_tag + tblastn fallback"
+  },
+  "alignment_tools": {
+    "blast_package": "NCBI BLAST+ 2.17.0+",
+    "tblastn_params": "-evalue 1e-5 -max_target_seqs 10 -seg yes -soft_masking true -db_gencode 11",
+    "blastp_rbh_params": "-evalue 1e-5 -max_target_seqs 5 -seg yes -soft_masking true",
+    "genetic_code": "NCBI Bacterial/Archaeal/Plant Plastid Code (Table 11: ATG/GTG/TTG start; TAA/TAG/TGA stop)"
+  },
+  "thresholds": {
+    "intact_min_union_qcov": 0.85,
+    "intact_min_pident": 70.0,
+    "intact_min_orf_len_ratio": 0.85,
+    "intact_max_orf_len_ratio": 1.35,
+    "intact_max_internal_stops": 0,
+    "frameshift_split_min_extra_qcov": 0.15,
+    "disrupted_min_union_qcov": 0.5,
+    "disrupted_min_pident": 60.0,
+    "truncated_edge_min_union_qcov": 0.1,
+    "truncated_edge_min_pident": 60.0,
+    "contig_edge_dist_bp": 200,
+    "nearby_N_gap_pad_bp": 250,
+    "nearby_N_gap_min_run_bp": 20,
+    "flank_min_pident": 60.0,
+    "flank_min_qcov": 0.5,
+    "syntenic_one_flank_max_dist_bp": 15000,
+    "syntenic_bracket_max_span_bp": 50000,
+    "inter_flank_deletion_max_span_bp": 200000,
+    "inter_flank_N_gap_min_run_bp": 20,
+    "inter_flank_N_gap_min_total_bp": 20,
+    "diff_contig_flank_max_dist_to_end_bp": 15000,
+    "gff_cds_min_overlap_frac": 0.4,
+    "rbh_bitscore_tie_rel_tol": 0.01
+  },
+  "paralog_exclusion_rule": "An ortholog hit (Class 1, 2, or 3) MUST satisfy synteny (target hit bracketed by flankL/flankR within 50 kb or within 15 kb of either immediate flank on the same contig) OR Reciprocal Best Hit (translated target ORF top blastp hit against anchor proteome is the query cluster within 1% bitscore). Non-syntenic, non-RBH hits are flagged paralog_only_hit=True and excluded from ortholog recovery; the physical locus between flankL and flankR is evaluated instead.",
+  "six_physical_truth_classes": {
+    "1_INTACT_REFSEQ_CDS": "Ortholog-confirmed (synteny or RBH), union_qcov>=0.85, pident>=70%, uninterrupted full-length Table-11 ORF (len_ratio in [0.85, 1.35], 0 internal stops, no frameshift split, no N inside ORF), overlapping intact RefSeq PGAP CDS (>=40%).",
+    "2_INTACT_UNANNOTATED_ORF": "Same strict DNA + full-length Table-11 ORF + ortholog (synteny or RBH) criteria as Class 1, without overlapping intact/pseudo/partial-edge PGAP CDS.",
+    "3_PSEUDO_OR_FRAMESHIFT": "Ortholog-confirmed (synteny or RBH) DNA match (union_qcov>=0.50, pident>=60%) away from contig boundaries/N-gaps (>200 bp edge, <20 bp nearby N), failing full-length intact ORF (internal stop, frameshift split, truncated/extended ORF, or PGAP pseudogene).",
+    "4_ASSEMBLY_GAP_OR_CONTIG_BREAK": "Direct assembly break: (a) non-intact ortholog hit (union_qcov>=0.10, pident>=60%) within <=200 bp of contig end or <=250 bp of >=20 bp N-run or containing N inside ORF; (b) no ortholog hit with both flanks on same contig (<=200 kb) and inter-flank N-run >=20 bp (or >=20 total N); or (c) no ortholog hit with flankL and flankR on two different contigs with at least one flank within <=15,000 bp of its contig end (preventing inter-replicon rearrangements on complete chromosomes from being miscalled as contig breaks).",
+    "5_CONFIRMED_SYNTENIC_DELETION": "No ortholog hit (or paralog-only elsewhere), both flankL and flankR cleanly present (pident>=60%, qcov>=0.50) on the SAME contig within <=200 kb, and ZERO inter-flank N-gaps (<20 bp N-run and <20 total N).",
+    "6_UNRESOLVED_NO_DNA": "No ortholog hit and flanking synteny unresolved on a single contig (e.g., multi-gene island/chassis deletion removing flanking genes, large >200 kb rearrangement, or missing unplaced contig)."
+  },
+  "primary_composite_definitions": {
+    "strict_technical_artifact": [
+      "1_INTACT_REFSEQ_CDS",
+      "2_INTACT_UNANNOTATED_ORF",
+      "4_ASSEMBLY_GAP_OR_CONTIG_BREAK"
+    ],
+    "intact_dna_present": [
+      "1_INTACT_REFSEQ_CDS",
+      "2_INTACT_UNANNOTATED_ORF"
+    ],
+    "confirmed_biological_deletion": [
+      "5_CONFIRMED_SYNTENIC_DELETION"
+    ],
+    "sensitivity_analyses": [
+      "Excluding Class 3 (pseudo/frameshift) and Class 6 (unresolved)",
+      "Including Class 3 as technical vs as biological",
+      "Restricting to strictly single-copy queries (query_self_paralog_max_pident < 60%) and synteny-confirmed orthologs"
+    ]
+  },
+  "primary_native_essentiality_hypothesis": {
+    "strictly_native_experimental_species_only": [
+      "Escherichia coli (Goodall et al. 2018 mBio TraDIS)",
+      "Bacillus subtilis (Koo et al. 2017 Cell Systems KO: 257 essential + 3,975 confirmed viable)",
+      "Burkholderia thailandensis (Baugh et al. 2013 PLOS ONE Tn-seq: 406 essential BTH_I/II)",
+      "Neurospora crassa (Ahn et al. 2026 G3 FGSC KO + 35-WGS 870 loci)"
+    ],
+    "cross_species_symbol_transfer_prohibited": true,
+    "matched_occupancy_test": "Mantel-Haenszel / occupancy-stratified logistic regression + cluster-bootstrap by gene and by genome"
+  },
+  "manual_alignment_audit": {
+    "random_loci_per_class": 20,
+    "total_target_audited_loci": 120,
+    "audit_seed": 20261301,
+    "preserved_per_locus_fields": [
+      "raw tblastn coordinates, pident, union_qcov, evalue, bitscore, sframe, n_hsps",
+      "extracted genomic ORF coordinates, length, start/stop status, internal stop count, N count",
+      "RBH top anchor cluster, RBH pident, RBH match flag, anchor self-paralog identity",
+      "flankL/flankR contig, coordinates, pident, qcov, same/diff contig, inter-flank span, exact N-gap bp & coordinates",
+      "RefSeq PGAP GFF overlap state, gene, locus_tag, human-readable verdict_reason"
+    ]
+  }
+}

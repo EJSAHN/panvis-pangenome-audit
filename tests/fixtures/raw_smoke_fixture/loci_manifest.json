@@ -1,0 +1,27 @@
+[
+  {
+    "gene_id": "gene_intact_cds",
+    "flankL": "flank1",
+    "flankR": "flank2",
+    "expected_class": "1_INTACT_REFSEQ_CDS"
+  },
+  {
+    "gene_id": "gene_fs_disrupted",
+    "flankL": "flank2",
+    "flankR": "flank3",
+    "expected_class": "3_PSEUDO_OR_FRAMESHIFT",
+    "expected_bp_kind": "verified_frameshift_junction"
+  },
+  {
+    "gene_id": "gene_clean_del",
+    "flankL": "flank3",
+    "flankR": "flank4",
+    "expected_class": "5_CONFIRMED_SYNTENIC_DELETION"
+  },
+  {
+    "gene_id": "gene_clean_3n_ins",
+    "flankL": "flank4",
+    "flankR": "flank5",
+    "expected_class": "1_INTACT_REFSEQ_CDS"
+  }
+]

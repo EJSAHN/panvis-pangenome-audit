@@ -1,0 +1,637 @@
+species,sp_key,clade_group,ess_mode,anchor1,anchor2,species_N_clean,accession,sampling_stratum,ipw_weight,eps_hat,delta_ex_k3,checkm_completeness,assembly_level
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001718615.1,full_species_census,1.0,0.0010322047894302244,0.00041288191577204536,97.81,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_027084505.1,full_species_census,1.0,0.0014450867052022698,0.0014450867052022698,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024997805.1,full_species_census,1.0,0.0006193228736581791,-0.00041288191577204536,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000808035.2,full_species_census,1.0,0.0014450867052022698,0.0,99.57,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000567905.1,full_species_census,1.0,0.0006193228736581791,-0.00041288191577204536,99.57,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_041726155.1,full_species_census,1.0,0.002064409578860449,0.0014450867052022698,100.0,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_028664455.1,full_species_census,1.0,0.0,-0.0006193228736581791,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002891155.1,full_species_census,1.0,0.0006193228736581791,0.0004128819157721564,99.22,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001718295.1,full_species_census,1.0,0.0014450867052022698,0.0,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024793955.1,full_species_census,1.0,0.0,-0.0006193228736581791,100.0,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024997765.1,full_species_census,1.0,0.00020644095788602268,-0.0008257638315442017,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_028664465.1,full_species_census,1.0,0.0006193228736581791,0.0004128819157721564,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024997945.1,full_species_census,1.0,0.0010322047894302244,0.00041288191577204536,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_027084515.1,full_species_census,1.0,0.0006193228736581791,0.0004128819157721564,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_003020185.1,full_species_census,1.0,0.0,-0.0010322047894302244,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_033675275.1,full_species_census,1.0,0.0016515276630884035,0.0006193228736581791,99.34,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001718635.1,full_species_census,1.0,0.0010322047894302244,0.0008257638315442017,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000959605.1,full_species_census,1.0,0.00020644095788602268,-0.0004128819157721564,99.57,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_033675305.1,full_species_census,1.0,0.003922378199834875,0.0022708505367464715,96.89,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001555485.1,full_species_census,1.0,0.00020644095788602268,-0.0004128819157721564,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_028664355.1,full_species_census,1.0,0.00020644095788602268,-0.0004128819157721564,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000567945.1,full_species_census,1.0,0.002064409578860449,0.001238645747316247,99.01,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_018274335.1,full_species_census,1.0,0.0006193228736581791,-0.00041288191577204536,100.0,Chromosome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_013122335.1,full_species_census,1.0,0.005367464905037145,0.003922378199834875,99.49,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000959425.1,full_species_census,1.0,0.00020644095788602268,0.00020644095788602268,99.95,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002888205.1,full_species_census,1.0,0.009496284062758042,0.007431874483897594,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000764595.1,full_species_census,1.0,0.001238645747316247,0.00041288191577204536,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002891195.1,full_species_census,1.0,0.0,-0.00020644095788602268,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_003020025.1,full_species_census,1.0,0.0010322047894302244,0.00041288191577204536,99.94,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_035621555.1,full_species_census,1.0,0.0010322047894302244,0.0,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_009741315.1,full_species_census,1.0,0.0010322047894302244,0.00020644095788602268,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000567925.1,full_species_census,1.0,0.016721717588769613,0.016308835672997568,98.24,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002891095.1,full_species_census,1.0,0.0010322047894302244,0.00020644095788602268,97.71,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024998055.1,full_species_census,1.0,0.0008257638315442017,0.0,99.91,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_016774495.1,full_species_census,1.0,0.008051197357555773,0.007018992568125548,96.72,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000012365.1,full_species_census,1.0,0.0,-0.00020644095788602268,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_013122355.1,full_species_census,1.0,0.005161023947151122,0.0008257638315442017,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_009741325.1,full_species_census,1.0,0.0010322047894302244,0.0,98.85,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_003614835.1,full_species_census,1.0,0.0018579686209744262,0.0010322047894302244,98.37,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_011578485.1,full_species_census,1.0,0.00020644095788602268,-0.0008257638315442017,99.57,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001555555.1,full_species_census,1.0,0.0,-0.0018579686209744262,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002588555.1,full_species_census,1.0,0.01589595375722541,0.015483071841453366,98.3,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_003614815.1,full_species_census,1.0,0.00433526011560692,0.0035094962840627186,97.43,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_052146275.1,full_species_census,1.0,0.01713459950454166,0.01589595375722541,97.13,Chromosome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_009910615.1,full_species_census,1.0,0.002064409578860449,0.0006193228736581791,100.0,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002888315.1,full_species_census,1.0,0.005367464905037145,0.004748142031378966,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_048688115.1,full_species_census,1.0,0.0008257638315442017,0.0,99.91,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001524345.1,full_species_census,1.0,0.002477291494632494,0.001238645747316247,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_009909265.1,full_species_census,1.0,0.0014450867052022698,0.000619322873658068,100.0,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000877335.1,full_species_census,1.0,0.0006193228736581791,-0.00041288191577204536,99.98,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001718595.1,full_species_census,1.0,0.0006193228736581791,-0.000619322873658068,100.0,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000765375.1,full_species_census,1.0,0.0008257638315442017,-0.00020644095788602268,99.02,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_002891115.1,full_species_census,1.0,0.00041288191577204536,0.00041288191577204536,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024793865.1,full_species_census,1.0,0.0006193228736581791,-0.00020644095788602268,99.57,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_024997855.1,full_species_census,1.0,0.0008257638315442017,0.0,99.91,Scaffold
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_000706745.1,full_species_census,1.0,0.0008257638315442017,-0.0010322047894302244,99.95,Complete Genome
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_001524325.1,full_species_census,1.0,0.00433526011560692,0.0018579686209744262,100.0,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_013122325.1,full_species_census,1.0,0.0014450867052022698,-0.003922378199834875,99.91,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_009909285.1,full_species_census,1.0,0.018166804293971883,0.0022708505367464715,98.3,Contig
+Burkholderia thailandensis,Burkholderia_thailandensis,Betaproteobacteria,native_baugh2013,GCF_000012365.1,,60,GCF_003568605.1,full_species_census,1.0,0.0006193228736581791,0.0006193228736581791,99.86,Complete Genome
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_016009195.1,full_species_census,1.0,0.0004695938013618006,-0.0021131721061282693,99.37,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_029836875.1,full_species_census,1.0,0.0032871566095327154,0.0007043907020426454,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_001630725.2,full_species_census,1.0,0.00258276590749007,0.0018783752054473135,99.22,Complete Genome
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_028682195.1,full_species_census,1.0,0.0004695938013618006,-0.0021131721061282693,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_000875995.1,full_species_census,1.0,0.0032871566095327154,0.0028175628081709148,99.71,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_002094785.1,full_species_census,1.0,0.0004695938013618006,-0.0028175628081709148,99.47,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_016008995.1,full_species_census,1.0,0.00258276590749007,0.0018783752054473135,99.12,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_021602445.1,full_species_census,1.0,0.0016435783047663577,0.0007043907020427564,99.89,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_021282365.1,full_species_census,1.0,0.0007043907020427564,-0.0009391876027236012,99.69,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_028682675.1,full_species_census,1.0,0.0007043907020427564,-0.001173984503404557,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_003350225.1,full_species_census,1.0,0.0018783752054473135,0.001173984503404557,99.74,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_021282955.1,full_species_census,1.0,0.0007043907020427564,-0.002582765907489959,99.71,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_030159475.1,full_species_census,1.0,0.0,-0.0016435783047663577,99.77,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_001542955.1,full_species_census,1.0,0.0009391876027236012,-0.0007043907020427564,99.45,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_016009055.1,full_species_census,1.0,0.009391876027236457,0.008922282225874656,98.96,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_009746605.1,full_species_census,1.0,0.0016435783047663577,0.0009391876027236012,99.74,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_021283035.1,full_species_census,1.0,0.024184080770133787,0.02347969006809103,99.16,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_028682095.1,full_species_census,1.0,0.0,0.0,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013387005.1,full_species_census,1.0,0.00023479690068095582,0.00023479690068095582,99.77,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_000412675.1,full_species_census,1.0,0.00023479690068095582,0.00023479690068095582,99.71,Complete Genome
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_030159555.1,full_species_census,1.0,0.00023479690068095582,0.0,99.77,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_024508115.1,full_species_census,1.0,0.0,0.0,99.77,Complete Genome
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_030159495.1,full_species_census,1.0,0.0007043907020427564,0.0007043907020427564,99.53,Scaffold
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_030505105.1,full_species_census,1.0,0.0,0.0,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_900455645.1,full_species_census,1.0,0.0030523597088518706,0.0030523597088518706,98.53,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_030505095.1,full_species_census,1.0,0.0,0.0,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_024762065.1,full_species_census,1.0,0.0016435783047663577,-0.0016435783047663577,99.69,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_024749025.1,full_species_census,1.0,0.003991547311575472,0.002347969006809114,99.2,Complete Genome
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337325.1,full_species_census,1.0,0.003521953510213671,0.002347969006809114,99.28,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337415.1,full_species_census,1.0,0.001173984503404557,0.0007043907020427564,99.28,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013336785.1,full_species_census,1.0,0.0004695938013618006,0.0,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337345.1,full_species_census,1.0,0.0014087814040855129,0.0009391876027237123,99.61,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337385.1,full_species_census,1.0,0.00023479690068095582,-0.0002347969006808448,99.75,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337275.1,full_species_census,1.0,0.0004695938013618006,-0.00023479690068095582,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337395.1,full_species_census,1.0,0.0007043907020427564,0.00023479690068095582,99.77,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337355.1,full_species_census,1.0,0.00023479690068095582,-0.0002347969006808448,99.65,Contig
+Pseudomonas putida,Pseudomonas_E_putida,Gammaproteobacteria,none,GCF_024508115.1,,37,GCF_013337265.1,full_species_census,1.0,0.0032871566095327154,0.0028175628081709148,99.18,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_000241385.1,full_species_census,1.0,0.0018842530282637826,-0.0005383580080753347,99.85,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_036350715.1,full_species_census,1.0,0.0010767160161507805,-0.0013458950201883368,99.93,Scaffold
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_036281675.1,full_species_census,1.0,0.0005383580080753347,-0.0018842530282637826,98.81,Chromosome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_022832815.1,full_species_census,1.0,0.0024226110363391173,0.0013458950201883368,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_022397855.1,full_species_census,1.0,0.0026917900403768957,-0.03068640646029608,99.8,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_003443775.1,full_species_census,1.0,0.0026917900403768957,-0.005114401076716013,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001680065.1,full_species_census,1.0,0.0010767160161507805,-0.0016150740242261152,99.67,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_041475595.1,full_species_census,1.0,0.005652759084791348,0.0032301480484522305,96.14,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001680045.1,full_species_census,1.0,0.0005383580080753347,-0.0005383580080754458,99.89,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001680085.1,full_species_census,1.0,0.00026917900403766737,-0.0008075370121131131,99.73,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_026798115.1,full_species_census,1.0,0.007806191117092909,0.006729475100942128,99.82,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001680025.1,full_species_census,1.0,0.0,0.0,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_037746055.1,full_species_census,1.0,0.0,0.0,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001591085.1,full_species_census,1.0,0.00026917900403766737,0.00026917900403766737,99.93,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_001456255.1,full_species_census,1.0,0.00026917900403766737,0.00026917900403766737,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_024508015.1,full_species_census,1.0,0.0,0.0,99.93,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_033843085.1,full_species_census,1.0,0.0,0.0,99.93,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_035621455.1,full_species_census,1.0,0.0,0.0,99.92,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_000438785.2,full_species_census,1.0,0.01103633916554514,0.010767160161507472,97.81,Scaffold
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_000417905.1,full_species_census,1.0,0.004037685060565233,0.004037685060565233,99.83,Contig
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_025757485.1,full_species_census,1.0,0.033378196500672974,0.03068640646029608,99.67,Complete Genome
+Vibrio natriegens,Vibrio_natriegens,Gammaproteobacteria,none,GCF_001456255.1,GCF_025757485.1,22,GCF_013369295.1,full_species_census,1.0,0.04226110363391655,0.03956931359353966,99.67,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000404185.1,full_species_census,1.0,0.00043290043290045155,-0.00043290043290045155,98.69,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001912735.1,full_species_census,1.0,0.00043290043290045155,-0.0025974025974025983,98.69,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001912755.2,full_species_census,1.0,0.010822510822510845,0.007792207792207795,98.48,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000224315.1,full_species_census,1.0,0.005627705627705648,0.0051948051948051965,98.69,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858615.1,full_species_census,1.0,0.0,-0.0008658008658009031,98.55,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000404145.1,full_species_census,1.0,0.00043290043290045155,-0.00043290043290045155,98.69,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000010225.1,full_species_census,1.0,0.00303030303030305,0.0025974025974025983,98.37,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_011761195.1,full_species_census,1.0,0.0008658008658009031,0.00043290043290045155,98.69,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001912155.1,full_species_census,1.0,0.0,-0.00303030303030305,98.73,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858755.1,full_species_census,1.0,0.0008658008658009031,0.00043290043290045155,98.65,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000380545.1,full_species_census,1.0,0.00303030303030305,0.0025974025974025983,98.48,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000417765.1,full_species_census,1.0,0.00043290043290045155,-0.00043290043290045155,98.69,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001912805.1,full_species_census,1.0,0.0008658008658009031,-0.0004329004329003405,97.92,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001643035.1,full_species_census,1.0,0.0021645021645021467,0.0008658008658009031,97.85,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000233355.2,full_species_census,1.0,0.0012987012987012436,0.0008658008658007921,98.09,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858735.1,full_species_census,1.0,0.0060606060606061,0.003896103896103953,97.78,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000934815.1,full_species_census,1.0,0.0012987012987012436,0.0,97.88,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013046805.1,full_species_census,1.0,0.0021645021645021467,0.0017316017316016952,98.56,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002243555.1,full_species_census,1.0,0.00043290043290045155,-0.0008658008658007921,98.59,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000987865.1,full_species_census,1.0,0.0,-0.0012987012987012436,99.49,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000819915.1,full_species_census,1.0,0.0017316017316016952,0.0008658008658007921,97.88,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000828015.1,full_species_census,1.0,0.005627705627705648,0.0034632034632035014,97.65,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001518935.2,full_species_census,1.0,0.014718614718614687,0.003896103896103842,95.5,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_018286655.1,full_species_census,1.0,0.010822510822510845,0.007792207792207795,98.1,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_900163685.1,full_species_census,1.0,0.00952380952380949,-0.0012987012987013546,96.96,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013014865.1,full_species_census,1.0,0.01255411255411254,0.0017316017316016952,95.14,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007431185.1,full_species_census,1.0,0.0017316017316016952,0.0,97.31,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000742715.1,full_species_census,1.0,0.0008658008658009031,-0.0008658008658007921,96.44,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000742735.1,full_species_census,1.0,0.0025974025974025983,0.0008658008658009031,96.04,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007430945.1,full_species_census,1.0,0.0017316017316016952,0.0,96.68,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_019551735.1,full_species_census,1.0,0.007359307359307343,0.007359307359307343,97.04,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858765.1,full_species_census,1.0,0.0,0.0,97.17,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858655.1,full_species_census,1.0,0.00043290043290045155,0.00043290043290045155,97.11,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858715.1,full_species_census,1.0,0.0,0.0,96.98,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858625.1,full_species_census,1.0,0.0,0.0,97.17,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007833315.1,full_species_census,1.0,0.0,0.0,97.17,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858685.1,full_species_census,1.0,0.00043290043290045155,0.0,96.93,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001912725.1,full_species_census,1.0,0.0008658008658009031,0.00043290043290045155,97.17,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858595.1,full_species_census,1.0,0.00043290043290045155,0.0,97.17,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007833335.1,full_species_census,1.0,0.0,0.0,97.17,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_007858665.1,full_species_census,1.0,0.00043290043290045155,0.0,96.93,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_003025195.1,full_species_census,1.0,0.0021645021645021467,0.0012987012987012436,97.31,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001447865.2,full_species_census,1.0,0.0008658008658009031,0.00043290043290045155,96.73,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_029674605.1,full_species_census,1.0,0.0008658008658009031,0.0008658008658009031,98.22,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002220135.1,full_species_census,1.0,0.00043290043290045155,0.00043290043290045155,98.1,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001936195.1,full_species_census,1.0,0.0034632034632035014,0.0034632034632035014,96.62,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001683055.1,full_species_census,1.0,0.00303030303030305,0.0021645021645021467,97.92,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013014885.1,full_species_census,1.0,0.0,0.0,97.44,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002355675.1,full_species_census,1.0,0.0,0.0,98.22,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001683115.1,full_species_census,1.0,0.0008658008658009031,-0.0012987012987012436,97.33,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_018884245.1,full_species_census,1.0,0.0,0.0,98.09,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_001687645.1,full_species_census,1.0,0.0,0.0,98.22,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867855.1,full_species_census,1.0,0.00043290043290045155,0.00043290043290045155,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_011761285.1,full_species_census,1.0,0.0,0.0,98.46,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_015159635.1,full_species_census,1.0,0.00043290043290045155,-0.0008658008658007921,98.5,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013868035.1,full_species_census,1.0,0.0,0.0,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_019504365.1,full_species_census,1.0,0.0008658008658009031,-0.0008658008658007921,97.22,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_027569975.1,full_species_census,1.0,0.00303030303030305,0.00303030303030305,98.47,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013868025.1,full_species_census,1.0,0.0,0.0,98.52,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_017579845.1,full_species_census,1.0,0.0034632034632035014,0.0025974025974025983,97.66,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867935.1,full_species_census,1.0,0.0,0.0,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002379385.1,full_species_census,1.0,0.0017316017316016952,0.0008658008658007921,97.89,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002847405.1,full_species_census,1.0,0.0,0.0,97.98,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002277975.1,full_species_census,1.0,0.051515151515151514,0.05064935064935061,91.14,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000196335.1,full_species_census,1.0,0.0,-0.0012987012987012436,98.43,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000382905.1,full_species_census,1.0,0.00043290043290045155,0.00043290043290045155,98.57,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867825.1,full_species_census,1.0,0.0,0.0,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867845.1,full_species_census,1.0,0.0,0.0,98.52,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867915.1,full_species_census,1.0,0.0,0.0,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867925.1,full_species_census,1.0,0.0,0.0,98.52,Contig
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000445015.1,full_species_census,1.0,0.0,-0.0017316017316016952,97.63,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_000011325.1,full_species_census,1.0,0.0,0.0,98.5,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002163915.1,full_species_census,1.0,0.0012987012987012436,0.0008658008658007921,97.42,Complete Genome
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867945.1,full_species_census,1.0,0.0,0.0,98.52,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013867955.1,full_species_census,1.0,0.0,0.0,98.52,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_013868015.1,full_species_census,1.0,0.0,0.0,98.52,Scaffold
+Corynebacterium glutamicum,Corynebacterium_glutamicum,Actinomycetota,none,GCF_000196335.1,,77,GCF_002847425.1,full_species_census,1.0,0.0,0.0,98.87,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_017901775.1,top20_eps,1.0,0.06675703151474077,0.019315486275838678,91.25,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665215.1,top20_eps,1.0,0.05049135886140288,0.017621145374449254,90.67,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022097155.1,top20_eps,1.0,0.047441545238902094,-0.0030498136225007855,92.17,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_000830715.1,top20_eps,1.0,0.038292104371399516,0.018298881735005046,94.34,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665275.1,top20_eps,1.0,0.03558115892917657,0.00508302270416805,95.38,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665395.1,top20_eps,1.0,0.032870213486953626,0.0023720772619451047,96.06,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665235.1,top20_eps,1.0,0.032531345306675674,0.006777363605557363,94.58,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004101365.1,top20_eps,1.0,0.03049813622500852,0.0037275499830566883,95.92,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002201995.1,top20_eps,1.0,0.02982039986445273,-0.0006777363605557918,92.39,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665195.1,top20_eps,1.0,0.02982039986445273,0.0023720772619451047,95.77,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009363835.1,top20_eps,1.0,0.029142663503896937,0.0013554727211114725,94.9,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_024706255.1,top20_eps,1.0,0.029142663503896937,0.0,92.91,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_010094155.1,top20_eps,1.0,0.028126058963063416,0.02439850898000684,94.19,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004119655.1,top20_eps,1.0,0.027787190782785465,-0.0013554727211114725,94.52,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002269195.1,top20_eps,1.0,0.027448322602507624,0.0006777363605557918,96.16,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_023703335.1,top20_eps,1.0,0.027109454422229784,0.011521518129447683,95.98,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001747445.1,top20_eps,1.0,0.026770586241951833,-0.0006777363605557918,96.16,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002173615.1,top20_eps,1.0,0.026431718061673992,-0.0010166045408336322,96.05,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_024800645.1,top20_eps,1.0,0.026431718061673992,0.008471704506946787,94.94,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001876515.1,top20_eps,1.0,0.026092849881396152,0.010843781768891891,96.99,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003417435.1,top15_dex_extra,1.0,0.02541511352084036,0.02541511352084036,93.98,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_000321395.1,top15_dex_extra,1.0,0.023381904439173207,0.02067095899695026,96.09,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_007786555.1,top15_dex_extra,1.0,0.02033209081667231,0.018976618095560838,97.09,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013267025.1,top15_dex_extra,1.0,0.021687563537783783,0.018976618095560838,97.3,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_024653105.1,top15_dex_extra,1.0,0.018637749915282997,0.018298881735005157,98.41,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004119615.1,top15_dex_extra,1.0,0.017960013554727206,0.016604540833615733,95.91,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001286865.1,top15_dex_extra,1.0,0.018298881735005046,0.0155879362927821,98.26,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_025245215.1,top15_dex_extra,1.0,0.024059640799728887,0.0155879362927821,93.85,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013266935.1,top15_dex_extra,1.0,0.016943409013893573,0.014910199932226309,97.53,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_018122535.1,top15_dex_extra,1.0,0.014571331751948469,0.014571331751948469,97.88,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_000830645.1,top15_dex_extra,1.0,0.016943409013893573,0.013215859030836996,95.45,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001286885.1,top15_dex_extra,1.0,0.014910199932226309,0.013215859030836996,97.91,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002269175.1,top15_dex_extra,1.0,0.022704168078617415,0.013215859030836996,93.32,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_900454375.1,top15_dex_extra,1.0,0.016265672653337893,0.013215859030836996,95.62,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_020166055.1,top15_dex_extra,1.0,0.01524906811250426,0.012876990850559156,94.54,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_008831405.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.0006777363605556808,98.21,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_019704475.1,random_bulk,6.861538461538461,0.0006777363605557918,-0.0003388681802778404,97.29,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002998755.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.0013554727211114725,97.58,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_014805495.1,random_bulk,6.861538461538461,0.0037275499830565773,0.0010166045408336322,98.03,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905311035.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.0003388681802778404,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003339745.1,random_bulk,6.861538461538461,0.003388681802778737,0.0010166045408336322,97.42,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905311425.1,random_bulk,6.861538461538461,0.0006777363605557918,0.0006777363605557918,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_025061465.1,random_bulk,6.861538461538461,0.004066418163334418,0.0006777363605556808,97.78,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001342275.1,random_bulk,6.861538461538461,0.001694340901389313,-0.0003388681802779514,97.44,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009913555.1,random_bulk,6.861538461538461,0.001694340901389313,-0.0020332090816672643,98.29,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022654795.1,random_bulk,6.861538461538461,0.0023720772619451047,0.0,97.82,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022570515.1,random_bulk,6.861538461538461,0.004744154523890209,0.002710945442222945,98.05,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013285325.1,random_bulk,6.861538461538461,0.0013554727211114725,-0.0006777363605557918,97.88,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022453545.1,random_bulk,6.861538461538461,0.001694340901389313,-0.0010166045408336322,98.44,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_020176885.1,random_bulk,6.861538461538461,0.0003388681802778404,-0.001694340901389424,98.31,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013620725.1,random_bulk,6.861538461538461,0.004405286343612369,0.001694340901389424,98.1,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004103555.1,random_bulk,6.861538461538461,0.002710945442222945,0.0010166045408336322,98.27,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905315045.1,random_bulk,6.861538461538461,0.0003388681802778404,0.0,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_021498185.1,random_bulk,6.861538461538461,0.002710945442222945,-0.0003388681802779514,98.09,Chromosome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_020552665.1,random_bulk,6.861538461538461,0.0037275499830565773,-0.0003388681802778404,97.55,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009913575.1,random_bulk,6.861538461538461,0.0023720772619451047,-0.0003388681802778404,97.79,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_012648205.1,random_bulk,6.861538461538461,0.0013554727211114725,0.0,98.1,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_021728955.1,random_bulk,6.861538461538461,0.0030498136225008965,0.0006777363605557918,97.45,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_019748415.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.0006777363605556808,98.15,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_019038065.1,random_bulk,6.861538461538461,0.0037275499830565773,0.0030498136225007855,97.39,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_007845115.1,random_bulk,6.861538461538461,0.012538122670281315,-0.004405286343612258,97.05,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_019037825.1,random_bulk,6.861538461538461,0.0030498136225008965,0.0006777363605557918,97.78,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_014498995.1,random_bulk,6.861538461538461,0.008810572687224627,0.0003388681802778404,96.31,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013342875.1,random_bulk,6.861538461538461,0.006777363605557474,0.0,97.85,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003762825.1,random_bulk,6.861538461538461,0.0074550999661131545,0.0013554727211114725,97.14,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_024917175.1,random_bulk,6.861538461538461,0.007116231785835314,-0.0013554727211114725,96.37,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_007829735.1,random_bulk,6.861538461538461,0.021009827177228102,-0.017282277194171414,95.5,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009676665.1,random_bulk,6.861538461538461,0.0020332090816672643,0.0,98.28,Chromosome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002201955.1,random_bulk,6.861538461538461,0.004405286343612369,0.0020332090816672643,97.44,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001996305.1,random_bulk,6.861538461538461,0.004744154523890209,0.0020332090816672643,98.14,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_023521275.1,random_bulk,6.861538461538461,0.006777363605557474,-0.0003388681802778404,98.36,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004365735.1,random_bulk,6.861538461538461,0.003388681802778737,-0.002710945442222945,97.77,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022370975.1,random_bulk,6.861538461538461,0.0013554727211114725,-0.0006777363605557918,98.05,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_023518255.2,random_bulk,6.861538461538461,0.010504913588614051,0.009149440867502578,97.8,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002271425.1,random_bulk,6.861538461538461,0.001694340901389313,0.0003388681802778404,97.77,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009866865.1,random_bulk,6.861538461538461,0.005760759064723842,-0.002710945442222945,96.19,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_021555035.1,random_bulk,6.861538461538461,0.0006777363605557918,-0.0003388681802778404,97.97,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009996815.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.0010166045408336322,97.56,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_025502505.1,random_bulk,6.861538461538461,0.0010166045408336322,-0.002710945442222945,98.22,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_024128815.1,random_bulk,6.861538461538461,0.004405286343612369,0.0,98.32,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_009662355.1,random_bulk,6.861538461538461,0.0020332090816672643,-0.0013554727211114725,98.35,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_004101485.1,random_bulk,6.861538461538461,0.004405286343612369,0.0023720772619451047,97.8,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_012689485.1,random_bulk,6.861538461538461,0.013893595391392788,-0.0013554727211114725,93.54,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_012689465.1,random_bulk,6.861538461538461,0.018637749915282997,-0.0074550999661131545,93.67,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022814905.1,random_bulk,6.861538461538461,0.01524906811250426,-0.010843781768891891,99.41,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905311435.1,random_bulk,6.861538461538461,0.0003388681802778404,0.0,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905311385.1,random_bulk,6.861538461538461,0.0,0.0,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_015645725.1,random_bulk,6.861538461538461,0.0003388681802778404,-0.001694340901389424,98.54,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905319535.1,random_bulk,6.861538461538461,0.0,-0.0003388681802778404,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022700895.1,random_bulk,6.861538461538461,0.0006777363605557918,-0.0003388681802778404,98.54,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_905311405.1,random_bulk,6.861538461538461,0.0,0.0,,nan
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_000699465.1,random_bulk,6.861538461538461,0.0010166045408336322,0.0003388681802778404,98.42,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001660525.1,random_bulk,6.861538461538461,0.013554727211114836,0.011521518129447572,98.22,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_016774345.1,random_bulk,6.861538461538461,0.004405286343612369,0.0020332090816672643,98.4,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_013867545.1,random_bulk,6.861538461538461,0.002710945442222945,0.002710945442222945,98.6,Contig
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_018122435.1,random_bulk,6.861538461538461,0.005421890884446001,0.005421890884446001,98.18,Scaffold
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_002982175.1,random_bulk,6.861538461538461,0.0037275499830565773,0.002710945442222945,96.69,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_022701095.1,random_bulk,6.861538461538461,0.0006777363605557918,-0.0003388681802778404,96.73,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_003665335.1,random_bulk,6.861538461538461,0.006438495425279522,0.004744154523890209,95.96,Complete Genome
+Bacillus subtilis,Bacillus_subtilis,Bacillota,native_koo2017,GCF_000009045.1,,481,GCF_001746575.1,random_bulk,6.861538461538461,0.018637749915282997,0.008471704506946787,94.51,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216755.1,top20_eps,1.0,0.1832835820895522,0.01910447761194023,98.22,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216815.1,top20_eps,1.0,0.16656716417910444,0.002388059701492473,98.66,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216695.1,top20_eps,1.0,0.16417910447761197,-0.002388059701492473,99.32,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014217055.1,top20_eps,1.0,0.1594029850746269,0.0388059701492538,99.53,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216935.1,top20_eps,1.0,0.12656716417910452,0.005970149253731405,99.48,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216675.1,top20_eps,1.0,0.12059701492537311,-0.005970149253731405,99.49,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216455.1,top20_eps,1.0,0.111044776119403,0.009552238805970115,99.29,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216915.1,top20_eps,1.0,0.10985074626865676,-0.0011940298507462366,99.21,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216415.1,top20_eps,1.0,0.10149253731343288,0.01552238805970152,98.63,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_032361125.1,top20_eps,1.0,0.09970149253731342,0.011940298507462699,93.41,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_016026375.1,top20_eps,1.0,0.0901492537313433,0.002388059701492584,93.41,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_012221365.1,top20_eps,1.0,0.08776119402985072,-0.002388059701492584,95.48,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_012221565.1,top20_eps,1.0,0.08776119402985072,-0.002388059701492584,95.48,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216715.1,top20_eps,1.0,0.08597014925373136,-0.01552238805970152,99.11,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014216555.1,top20_eps,1.0,0.07999999999999996,-0.005970149253731405,99.37,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_020827895.1,top20_eps,1.0,0.07761194029850749,0.06865671641791049,94.93,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900636115.1,top20_eps,1.0,0.07701492537313437,0.07164179104477619,95.01,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030013245.1,top20_eps,1.0,0.0722388059701492,0.04895522388059692,93.87,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030012705.1,top20_eps,1.0,0.06567164179104479,0.05611940298507467,96.56,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_021307345.1,top20_eps,1.0,0.06447761194029855,0.043582089552238856,97.01,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_016889505.1,top15_dex_extra,1.0,0.0632835820895522,0.059104477611940265,94.31,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_016026235.1,top15_dex_extra,1.0,0.06388059701492532,0.05253731343283574,97.31,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030013785.1,top15_dex_extra,1.0,0.05373134328358209,0.04955223880597015,94.91,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_020827595.1,top15_dex_extra,1.0,0.05432835820895521,0.048358208955223914,94.61,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_001901405.1,top15_dex_extra,1.0,0.048358208955223914,0.044179104477611975,95.3,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900635635.1,top15_dex_extra,1.0,0.054925373134328326,0.04119402985074627,96.28,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_032386315.1,top15_dex_extra,1.0,0.05970149253731338,0.04059701492537304,97.37,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_022117655.1,top15_dex_extra,1.0,0.04119402985074627,0.03820895522388057,97.65,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900635175.1,top15_dex_extra,1.0,0.04656716417910445,0.03701492537313433,94.51,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_902164715.1,top15_dex_extra,1.0,0.048358208955223914,0.036417910447761215,98.53,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_022493155.1,top15_dex_extra,1.0,0.04119402985074627,0.035820895522388096,97.96,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030285545.1,top15_dex_extra,1.0,0.04119402985074627,0.03522388059701498,96.19,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002887715.1,top15_dex_extra,1.0,0.06029850746268661,0.03462686567164186,94.63,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002290225.1,top15_dex_extra,1.0,0.04298507462686563,0.03402985074626863,99.29,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_009395265.1,top15_dex_extra,1.0,0.03761194029850745,0.03343283582089551,97.98,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014607555.1,random_bulk,49.06153846153846,0.025671641791044753,0.01134328358208958,97.82,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_001886935.1,random_bulk,49.06153846153846,0.014925373134328401,0.0071641791044776415,98.71,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014075595.1,random_bulk,49.06153846153846,0.023880597014925398,0.004179104477611939,98.97,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_024585745.1,random_bulk,49.06153846153846,0.010746268656716462,0.0029850746268657025,99.27,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_018884365.1,random_bulk,49.06153846153846,0.016716417910447756,0.002388059701492584,99.32,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014169595.1,random_bulk,49.06153846153846,0.0005970149253731183,-0.0029850746268657025,99.52,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030028175.1,random_bulk,49.06153846153846,0.03044776119402981,0.0,95.97,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_020683085.1,random_bulk,49.06153846153846,0.00776119402985076,-0.0011940298507462366,99.3,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030708375.1,random_bulk,49.06153846153846,0.017910447761193993,0.0,99.12,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_029854495.1,random_bulk,49.06153846153846,0.008955223880596996,0.0011940298507462366,99.28,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900636045.1,random_bulk,49.06153846153846,0.013731343283582054,-0.004179104477611939,99.24,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900636055.1,random_bulk,49.06153846153846,0.04298507462686563,0.025671641791044753,96.23,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900636125.1,random_bulk,49.06153846153846,0.010746268656716462,0.0005970149253732293,99.03,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_022349925.1,random_bulk,49.06153846153846,0.00776119402985076,0.005373134328358176,99.56,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002863665.1,random_bulk,49.06153846153846,0.040597014925373154,-0.0005970149253731183,97.66,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_019891035.1,random_bulk,49.06153846153846,0.011940298507462699,0.005373134328358176,99.47,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_017896185.1,random_bulk,49.06153846153846,0.0,-0.002388059701492584,98.92,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_017570625.1,random_bulk,49.06153846153846,0.0071641791044776415,0.002388059701492584,98.74,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014168735.1,random_bulk,49.06153846153846,0.005373134328358176,-0.0011940298507463476,99.19,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900747785.1,random_bulk,49.06153846153846,0.02985074626865669,0.0029850746268655914,96.6,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002855325.1,random_bulk,49.06153846153846,0.02626865671641787,0.013134328358208935,97.88,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002951715.1,random_bulk,49.06153846153846,0.017313432835820874,0.01134328358208958,98.43,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014863745.1,random_bulk,49.06153846153846,0.0,-0.0005970149253731183,99.08,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_003017455.1,random_bulk,49.06153846153846,0.020895522388059695,0.0071641791044776415,98.35,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_004368015.1,random_bulk,49.06153846153846,0.009552238805970115,0.0035820895522388208,99.26,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_000299455.1,random_bulk,49.06153846153846,0.0035820895522388208,-0.002388059701492473,99.41,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900096785.1,random_bulk,49.06153846153846,0.0017910447761193549,0.0,99.18,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_018884325.1,random_bulk,49.06153846153846,0.02268656716417905,0.008955223880596996,99.02,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002953035.1,random_bulk,49.06153846153846,0.0005970149253731183,0.0,99.48,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_900636195.1,random_bulk,49.06153846153846,0.01134328358208958,0.006567164179104523,98.94,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014295315.1,random_bulk,49.06153846153846,0.004179104477611939,-0.0035820895522388208,99.0,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_029224085.1,random_bulk,49.06153846153846,0.002388059701492584,-0.006567164179104412,99.56,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_020808965.1,random_bulk,49.06153846153846,0.005970149253731294,0.0,99.31,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_016811875.1,random_bulk,49.06153846153846,0.0,-0.002388059701492584,99.08,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_032365155.1,random_bulk,49.06153846153846,0.014925373134328401,-0.009552238805970115,99.36,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_002952915.1,random_bulk,49.06153846153846,0.0005970149253731183,0.0,99.48,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014170735.1,random_bulk,49.06153846153846,0.05253731343283585,0.03343283582089551,96.18,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_021441985.1,random_bulk,49.06153846153846,0.010746268656716462,-0.010149253731343233,98.78,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_008065435.1,random_bulk,49.06153846153846,0.01970149253731346,0.0017910447761194659,98.67,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_025583585.2,random_bulk,49.06153846153846,0.017313432835820874,0.016119402985074638,99.24,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_003856675.1,random_bulk,49.06153846153846,0.020895522388059695,-0.0035820895522388208,98.37,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_020883355.1,random_bulk,49.06153846153846,0.005970149253731294,0.0005970149253731183,99.52,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_024329785.2,random_bulk,49.06153846153846,0.004179104477611939,0.0,99.35,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_916098175.1,random_bulk,49.06153846153846,0.005970149253731294,-0.0005970149253732293,99.48,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_008949495.1,random_bulk,49.06153846153846,0.028059701492537337,0.0029850746268657025,97.92,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_014169415.1,random_bulk,49.06153846153846,0.01134328358208958,0.0011940298507463476,99.24,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030863785.1,random_bulk,49.06153846153846,0.010149253731343233,0.0011940298507462366,97.89,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_031875285.1,random_bulk,49.06153846153846,0.010746268656716462,-0.002388059701492473,99.13,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_023205415.1,random_bulk,49.06153846153846,0.017313432835820874,0.0035820895522388208,99.21,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030436695.1,random_bulk,49.06153846153846,0.014328358208955172,0.0005970149253731183,99.13,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_010092965.1,random_bulk,49.06153846153846,0.028656716417910455,0.01552238805970152,98.67,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_001890245.1,random_bulk,49.06153846153846,0.008358208955223878,-0.0011940298507462366,99.4,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_008926145.1,random_bulk,49.06153846153846,0.004776119402985057,-0.0005970149253731183,99.15,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_008931185.1,random_bulk,49.06153846153846,0.0029850746268657025,0.0011940298507463476,99.42,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_032295845.1,random_bulk,49.06153846153846,0.004179104477611939,0.002388059701492584,98.99,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_016889725.1,random_bulk,49.06153846153846,0.005970149253731294,-0.004179104477611939,98.89,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_021383905.1,random_bulk,49.06153846153846,0.004179104477611939,0.0017910447761193549,99.02,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_031664795.1,random_bulk,49.06153846153846,0.004179104477611939,0.0017910447761193549,99.02,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_003028695.1,random_bulk,49.06153846153846,0.004776119402985057,0.0005970149253731183,99.02,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_029990495.1,random_bulk,49.06153846153846,0.002388059701492584,-0.0029850746268655914,99.02,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030708195.1,random_bulk,49.06153846153846,0.008358208955223878,0.005970149253731294,99.02,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_030037615.1,random_bulk,49.06153846153846,0.01910447761194034,0.014925373134328401,97.85,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_007109005.1,random_bulk,49.06153846153846,0.00776119402985076,0.002388059701492584,98.79,Chromosome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_018798845.1,random_bulk,49.06153846153846,0.0011940298507462366,-0.0005970149253731183,98.86,Complete Genome
+Escherichia coli,Escherichia_coli,Gammaproteobacteria,native_goodall2018,GCF_000005845.2,GCF_030037975.1,3224,GCF_026723745.1,random_bulk,49.06153846153846,0.024477611940298516,0.018507462686567222,96.44,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000340095.1,top15_eps,1.0,0.06016260162601628,0.05528455284552847,92.05,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_039750575.1,top15_eps,1.0,0.05772357723577237,0.04959349593495932,95.77,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339315.1,top15_eps,1.0,0.056097560975609806,0.052032520325203335,91.86,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339135.1,top15_eps,1.0,0.042276422764227606,0.038211382113821135,94.3,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_002179995.1,top15_eps,1.0,0.0373983739837398,0.02682926829268284,92.38,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_028326065.1,top15_eps,1.0,0.03658536585365857,0.03658536585365857,97.54,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_033485055.1,top15_eps,1.0,0.030081300813008083,0.00894308943089428,94.85,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_012641565.1,top15_eps,1.0,0.028455284552845517,0.009756097560975618,95.27,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339435.1,top15_eps,1.0,0.02682926829268295,0.0186991869918699,95.23,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_039750545.1,top15_eps,1.0,0.02276422764227637,0.0186991869918699,97.17,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229945.1,top15_eps,1.0,0.02195121951219514,0.012195121951219523,93.79,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339215.1,top15_eps,1.0,0.021138211382113803,0.01300813008130075,94.32,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229345.1,top15_eps,1.0,0.020325203252032575,0.007317073170731714,95.88,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_039841695.1,top15_eps,1.0,0.020325203252032575,0.019512195121951237,98.38,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229425.1,top15_eps,1.0,0.019512195121951237,0.004878048780487809,94.69,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339235.1,top10_dex_extra,1.0,0.01788617886178867,0.014634146341463428,97.1,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000271865.1,top10_dex_extra,1.0,0.016260162601625994,0.01300813008130075,98.88,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339355.1,top10_dex_extra,1.0,0.017073170731707332,0.011382113821138184,96.99,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339595.1,top10_dex_extra,1.0,0.013008130081300862,0.010569105691056957,98.09,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000340075.1,top10_dex_extra,1.0,0.0186991869918699,0.010569105691056846,94.3,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_002083175.2,top10_dex_extra,1.0,0.013821138211382089,0.010569105691056846,95.48,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_002157665.1,top10_dex_extra,1.0,0.010569105691056957,0.008943089430894391,99.36,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000340135.1,top10_dex_extra,1.0,0.011382113821138184,0.007317073170731714,98.5,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_008831325.1,top10_dex_extra,1.0,0.011382113821138184,0.007317073170731714,94.29,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_021013185.1,top10_dex_extra,1.0,0.012195121951219523,0.007317073170731714,93.42,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_028326035.1,random_bulk,10.428571428571429,0.005691056910569148,-0.001626016260162566,96.77,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_032379895.1,random_bulk,10.428571428571429,0.0,-0.0008130081300813385,97.04,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_032379495.1,random_bulk,10.428571428571429,0.003252032520325243,0.0008130081300813385,98.57,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_014621675.1,random_bulk,10.428571428571429,0.0008130081300813385,0.0,99.2,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_046035195.1,random_bulk,10.428571428571429,0.001626016260162566,-0.003252032520325243,99.3,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000340055.1,random_bulk,10.428571428571429,0.008130081300813052,0.001626016260162677,95.39,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229565.1,random_bulk,10.428571428571429,0.003252032520325243,0.0008130081300813385,94.39,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_012642085.1,random_bulk,10.428571428571429,0.006504065040650375,0.005691056910569037,99.04,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229585.1,random_bulk,10.428571428571429,0.004065040650406471,0.0,97.8,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_033484975.1,random_bulk,10.428571428571429,0.003252032520325243,0.0024390243902439046,98.57,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_032380515.1,random_bulk,10.428571428571429,0.004065040650406471,0.0008130081300812275,98.66,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000229805.1,random_bulk,10.428571428571429,0.001626016260162566,-0.0008130081300813385,97.4,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_002212935.1,random_bulk,10.428571428571429,0.004065040650406471,0.003252032520325132,98.44,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_046035315.1,random_bulk,10.428571428571429,0.003252032520325243,0.0,98.18,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339635.1,random_bulk,10.428571428571429,0.004878048780487809,-0.0008130081300813385,96.65,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_046035135.1,random_bulk,10.428571428571429,0.0024390243902439046,-0.0008130081300813385,95.86,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339475.1,random_bulk,10.428571428571429,0.004878048780487809,0.0,97.71,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_046035275.1,random_bulk,10.428571428571429,0.003252032520325243,0.0,98.49,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000522945.1,random_bulk,10.428571428571429,0.004878048780487809,0.004065040650406471,97.04,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000228765.1,random_bulk,10.428571428571429,0.009756097560975618,-0.001626016260162566,93.36,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000522705.1,random_bulk,10.428571428571429,0.009756097560975618,0.005691056910569148,95.03,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_012642105.1,random_bulk,10.428571428571429,0.0,-0.0008130081300813385,98.72,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000817065.1,random_bulk,10.428571428571429,0.0008130081300813385,0.0008130081300813385,99.47,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339115.1,random_bulk,10.428571428571429,0.004065040650406471,-0.004065040650406582,97.4,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_046035455.1,random_bulk,10.428571428571429,0.0008130081300813385,-0.005691056910569037,98.25,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000347795.1,random_bulk,10.428571428571429,0.001626016260162566,0.001626016260162566,99.32,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000339795.1,random_bulk,10.428571428571429,0.009756097560975618,0.0024390243902439046,98.86,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000522605.1,random_bulk,10.428571428571429,0.001626016260162566,0.0,98.57,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_002212995.1,random_bulk,10.428571428571429,0.003252032520325243,-0.0008130081300812275,97.47,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_033485075.1,random_bulk,10.428571428571429,0.010569105691056957,0.0,97.11,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_026782745.1,random_bulk,10.428571428571429,0.001626016260162566,0.0,99.26,Scaffold
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_900636835.1,random_bulk,10.428571428571429,0.0,-0.0008130081300813385,98.21,Complete Genome
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_032379435.1,random_bulk,10.428571428571429,0.001626016260162566,-0.0008130081300813385,99.39,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_012641885.1,random_bulk,10.428571428571429,0.0,0.0,98.05,Contig
+Streptococcus mutans,Streptococcus_mutans,Bacillota,none,GCF_000007465.2,,390,GCF_000522665.1,random_bulk,10.428571428571429,0.004878048780487809,0.003252032520325243,98.29,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001984285.1,top15_eps,1.0,0.06847444401092473,0.06457276628950448,95.11,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_035064625.1,top15_eps,1.0,0.06320717908700746,0.05481857198595397,95.49,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001994165.1,top15_eps,1.0,0.06067108856808423,0.05793991416309008,95.99,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001992095.1,top15_eps,1.0,0.05852516582130318,0.05306281701131488,95.2,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_035064685.1,top15_eps,1.0,0.05793991416309008,0.048966055403823594,96.19,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001993135.1,top15_eps,1.0,0.05754974639094812,0.052087397580959816,95.03,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018146185.1,top15_eps,1.0,0.057354662504877085,0.04135778384705424,95.62,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_030482575.1,top15_eps,1.0,0.03609051892313697,0.03218884120171672,96.36,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018148015.1,top15_eps,1.0,0.03238392508778776,0.029652750682793605,95.6,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001994655.1,top15_eps,1.0,0.031018337885290626,0.02028872415138505,97.22,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001992155.1,top15_eps,1.0,0.02984783456886464,0.025360905189231397,97.04,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_010500755.1,top15_eps,1.0,0.02984783456886464,0.028287163480296584,97.3,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001991415.1,top15_eps,1.0,0.029652750682793605,0.027116660163870487,96.42,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001993535.1,top15_eps,1.0,0.029067499024580612,0.02594615684744439,95.62,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001993675.1,top15_eps,1.0,0.028287163480296473,0.0042918454935622075,95.16,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_017052315.1,top10_dex_extra,1.0,0.027506827936012446,0.02633632461958635,96.95,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_905337225.1,top10_dex_extra,1.0,0.027116660163870487,0.025555989075302432,95.93,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_905337205.1,top10_dex_extra,1.0,0.026531408505657383,0.023410066328521162,96.06,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_900446195.1,top10_dex_extra,1.0,0.025360905189231397,0.022629730784237245,96.09,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001992445.1,top10_dex_extra,1.0,0.024970737417089328,0.021849395239953107,95.81,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001994255.1,top10_dex_extra,1.0,0.024970737417089328,0.02145922746781115,96.57,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_030482935.1,top10_dex_extra,1.0,0.023214982442450238,0.021264143581740114,97.79,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001991815.1,top10_dex_extra,1.0,0.025751072961373356,0.01970347249317206,98.35,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001056655.1,top10_dex_extra,1.0,0.019898556379243093,0.01716738197424894,96.77,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001994795.1,top10_dex_extra,1.0,0.019508388607101024,0.01677721420210687,96.77,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_046457395.1,random_bulk,6.8,0.005072181037846235,0.0031213421771361105,98.48,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_025996035.1,random_bulk,6.8,0.00019508388607103466,0.0,98.83,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018223765.1,random_bulk,6.8,0.008973858759266484,0.005852516582130263,96.23,Complete Genome
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_046457405.1,random_bulk,6.8,0.00526726492391727,0.003316426063207145,98.48,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_025995975.1,random_bulk,6.8,0.00019508388607103466,0.0,98.83,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_025995925.1,random_bulk,6.8,0.0,-0.00019508388607103466,98.83,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_023896215.1,random_bulk,6.8,0.000585251658212993,-0.00019508388607103466,98.28,Chromosome
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_023383095.1,random_bulk,6.8,0.006242684354272332,0.0013655872024970206,98.72,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018148275.1,random_bulk,6.8,0.0037065938353492145,0.00175575497463909,98.71,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018148415.1,random_bulk,6.8,0.0031213421771362215,0.001170503316426097,98.71,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_030482925.1,random_bulk,6.8,0.0007803355442840276,-0.0015606710885680553,98.5,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018148175.1,random_bulk,6.8,0.0013655872024970206,-0.0003901677721420693,98.62,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_002891255.1,random_bulk,6.8,0.0048770971517753114,-0.00019508388607092364,97.34,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_015712225.1,random_bulk,6.8,0.001170503316426097,-0.0019508388607101246,100.0,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001993415.1,random_bulk,6.8,0.0241904018728053,0.0,95.57,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018147575.1,random_bulk,6.8,0.018142801404604003,0.014241123683183754,96.34,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_018148215.1,random_bulk,6.8,0.007998439328911422,0.00526726492391727,98.01,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_027854275.1,random_bulk,6.8,0.0003901677721420693,-0.0009754194303549513,98.45,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_022556235.1,random_bulk,6.8,0.007608271556769464,0.002341006632852194,97.94,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_032191315.1,random_bulk,6.8,0.0048770971517753114,0.0021459227467811592,98.37,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_902830385.1,random_bulk,6.8,0.0003901677721420693,-0.00351150994927818,98.83,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_902830435.1,random_bulk,6.8,0.003901677721420249,-0.0009754194303550623,98.0,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001991255.1,random_bulk,6.8,0.002926258291065187,-0.0003901677721419583,98.83,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001992385.1,random_bulk,6.8,0.006437768240343367,0.0037065938353492145,98.55,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001991315.1,random_bulk,6.8,0.006047600468201297,0.003316426063207145,98.75,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001993975.1,random_bulk,6.8,0.01229028482247363,0.002341006632852083,98.42,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_040088955.1,random_bulk,6.8,0.0,-0.00019508388607103466,97.52,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_013349105.1,random_bulk,6.8,0.0007803355442840276,0.0,99.34,Chromosome
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_001994075.1,random_bulk,6.8,0.010729613733905574,0.007998439328911422,98.46,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_040088945.1,random_bulk,6.8,0.00019508388607103466,0.0,97.59,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_022556115.1,random_bulk,6.8,0.008388607101053491,-0.00019508388607092364,97.39,Scaffold
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_024145725.1,random_bulk,6.8,0.0,0.0,98.62,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_024146645.1,random_bulk,6.8,0.001170503316426097,0.0007803355442840276,98.62,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_024146825.1,random_bulk,6.8,0.0015606710885680553,0.0003901677721419583,98.37,Contig
+Burkholderia cenocepacia,Burkholderia_cenocepacia,Betaproteobacteria,none,GCF_000009485.1,GCF_039728355.1,263,GCF_024146865.1,random_bulk,6.8,0.00019508388607103466,-0.0015606710885680553,98.37,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000299635.1,top15_eps,1.0,0.12849707221860762,0.1268705270006506,87.91,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000303175.1,top15_eps,1.0,0.047169811320754707,0.045543266102797686,93.0,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002891785.1,top15_eps,1.0,0.036109303838646745,0.033832140533506916,92.65,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000743115.1,top15_eps,1.0,0.030904359141184168,0.013337670787247902,96.14,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903635.1,top15_eps,1.0,0.027651268705270016,0.02407286922576446,96.65,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_022289235.1,top15_eps,1.0,0.02569941444372148,0.022446324007807328,96.36,Scaffold
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000743095.1,top15_eps,1.0,0.023747560182173055,0.0019518542615484247,97.74,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903765.1,top15_eps,1.0,0.023096942094990247,0.0039037085230969604,94.95,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_022289275.1,top15_eps,1.0,0.02244632400780744,0.01236174365647369,97.29,Scaffold
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000743105.1,top15_eps,1.0,0.02179570592062463,0.0042290175666883645,98.61,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903525.1,top15_eps,1.0,0.021145087833441822,0.0019518542615485357,96.19,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002073055.1,top15_eps,1.0,0.0201691607026675,0.018217306441119074,94.75,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002892625.1,top15_eps,1.0,0.019193233571893287,-0.0019518542615485357,96.1,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903865.1,top15_eps,1.0,0.017566688353936266,0.0006506180871828082,99.15,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002074885.1,top15_eps,1.0,0.016916070266753458,-0.0006506180871828082,99.15,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_009665455.1,top10_dex_extra,1.0,0.013012361743656498,0.012687052700065093,93.23,Chromosome
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_001890465.1,top10_dex_extra,1.0,0.010735198438516558,0.009433962264150941,95.04,Scaffold
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_900460565.1,top10_dex_extra,1.0,0.010409889394925154,0.008783344176968133,95.22,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214765.1,top10_dex_extra,1.0,0.010409889394925154,0.007482108002602406,96.51,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002265885.1,top10_dex_extra,1.0,0.007807417046193921,0.005204944697462577,99.52,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214595.1,top10_dex_extra,1.0,0.008132726089785325,0.004879635653871173,94.22,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214625.1,top10_dex_extra,1.0,0.009108653220559537,0.004879635653871173,93.83,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_009764115.1,top10_dex_extra,1.0,0.01008458035133375,0.004879635653871173,97.54,Complete Genome
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000959825.1,top10_dex_extra,1.0,0.005530253741053981,0.004554326610279769,96.97,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215315.1,top10_dex_extra,1.0,0.005530253741053981,0.004554326610279769,98.59,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000269725.1,random_bulk,4.142857142857143,0.0039037085230969604,0.0013012361743656164,97.2,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215225.1,random_bulk,4.142857142857143,0.0009759271307742123,-0.0013012361743656164,97.72,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215155.1,random_bulk,4.142857142857143,0.004879635653871173,0.0039037085230969604,97.34,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215045.1,random_bulk,4.142857142857143,0.0016265452179570206,0.0006506180871828082,98.08,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_900460445.1,random_bulk,4.142857142857143,0.0003253090435914041,-0.0003253090435914041,98.01,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214665.1,random_bulk,4.142857142857143,0.0042290175666883645,0.0009759271307742123,96.76,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214465.1,random_bulk,4.142857142857143,0.0042290175666883645,0.0006506180871828082,96.6,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214455.1,random_bulk,4.142857142857143,0.004879635653871173,0.0013012361743656164,96.77,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214355.1,random_bulk,4.142857142857143,0.0013012361743656164,0.0003253090435914041,97.11,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_030143985.1,random_bulk,4.142857142857143,0.0016265452179570206,-0.0006506180871828082,98.33,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_021022985.1,random_bulk,4.142857142857143,0.0009759271307742123,0.0006506180871828082,97.71,Scaffold
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_020252025.1,random_bulk,4.142857142857143,0.0071567989590111125,0.0006506180871829192,95.11,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_020251965.1,random_bulk,4.142857142857143,0.0006506180871828082,-0.0042290175666883645,98.21,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215335.1,random_bulk,4.142857142857143,0.007807417046193921,0.0039037085230969604,97.74,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002891755.1,random_bulk,4.142857142857143,0.004554326610279769,-0.0016265452179570206,98.06,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903205.1,random_bulk,4.142857142857143,0.0042290175666883645,0.0003253090435914041,97.9,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002278535.1,random_bulk,4.142857142857143,0.0006506180871828082,-0.0003253090435914041,97.61,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002150885.1,random_bulk,4.142857142857143,0.002602472348731344,0.0009759271307743234,97.8,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_001277815.1,random_bulk,4.142857142857143,0.005204944697462577,-0.002927781392322748,98.81,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_022376335.1,random_bulk,4.142857142857143,0.002602472348731344,0.0016265452179571316,99.04,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_017290495.1,random_bulk,4.142857142857143,0.0003253090435914041,-0.0019518542615484247,99.29,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_017290475.1,random_bulk,4.142857142857143,0.002277163305139829,0.0016265452179570206,98.93,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000959765.1,random_bulk,4.142857142857143,0.0019518542615484247,-0.0009759271307743234,96.41,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_000743165.1,random_bulk,4.142857142857143,0.003253090435914152,0.002927781392322748,98.42,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_038397025.1,random_bulk,4.142857142857143,0.0009759271307742123,0.0,99.4,Chromosome
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004214575.1,random_bulk,4.142857142857143,0.0016265452179570206,-0.0016265452179571316,98.12,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_037402695.1,random_bulk,4.142857142857143,0.003253090435914152,-0.0006506180871828082,97.8,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002891685.1,random_bulk,4.142857142857143,0.002927781392322748,0.002602472348731344,98.61,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004215095.1,random_bulk,4.142857142857143,0.0009759271307742123,-0.0013012361743656164,99.2,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_001591065.1,random_bulk,4.142857142857143,0.002277163305139829,0.0006506180871828082,98.08,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002903825.1,random_bulk,4.142857142857143,0.0003253090435914041,0.0,99.12,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002287295.1,random_bulk,4.142857142857143,0.0,0.0,99.2,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002278415.1,random_bulk,4.142857142857143,0.0,0.0,99.2,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_004302935.1,random_bulk,4.142857142857143,0.006180871828236789,0.0042290175666883645,96.76,Contig
+Vibrio vulnificus,Vibrio_vulnificus,Gammaproteobacteria,none,GCF_002204915.1,GCF_002215135.1,170,GCF_002215135.1,random_bulk,4.142857142857143,0.0013012361743656164,-0.003253090435914152,97.14,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004301905.1,top15_eps,1.0,0.07896440129449833,0.07831715210355983,97.82,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_020483345.1,top15_eps,1.0,0.06278317152103563,0.05048543689320395,88.24,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004301155.1,top15_eps,1.0,0.058252427184465994,0.05631067961165048,97.66,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002407395.1,top15_eps,1.0,0.05436893203883497,0.04595469255663431,96.08,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_900618215.1,top15_eps,1.0,0.0433656957928803,0.029126213592232997,96.73,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004328745.1,top15_eps,1.0,0.04012944983818767,0.003883495145631022,98.21,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003611015.1,top15_eps,1.0,0.03818770226537216,0.001941747572815511,98.69,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001888415.1,top15_eps,1.0,0.037540453074433655,0.02783171521035599,98.66,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_017580925.1,top15_eps,1.0,0.03624595469255665,0.022006472491909346,99.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002165655.1,top15_eps,1.0,0.03365695792880263,0.01941747572815533,93.67,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003347445.1,top15_eps,1.0,0.03365695792880263,0.025242718446601975,94.65,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001302645.1,top15_eps,1.0,0.03300970873786413,0.018770226537216828,99.35,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001754025.1,top15_eps,1.0,0.032362459546925515,0.020064724919093835,99.24,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003347455.1,top15_eps,1.0,0.032362459546925515,0.02071197411003234,94.93,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001469145.1,top15_eps,1.0,0.0297734627831715,0.009708737864077666,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_017068235.1,top10_dex_extra,1.0,0.025242718446601975,0.021359223300970953,93.0,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001982205.1,top10_dex_extra,1.0,0.023948220064724968,0.02071197411003245,98.76,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003545985.1,top10_dex_extra,1.0,0.022006472491909346,0.01941747572815533,99.0,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002737995.1,top10_dex_extra,1.0,0.01941747572815533,0.018122977346278324,94.43,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_008016415.1,top10_dex_extra,1.0,0.01941747572815533,0.016181229773462813,92.46,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_015689055.1,top10_dex_extra,1.0,0.025242718446601975,0.016181229773462813,99.35,Chromosome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001633685.1,top10_dex_extra,1.0,0.02071197411003234,0.015533980582524198,99.18,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001633245.1,top10_dex_extra,1.0,0.018122977346278324,0.014886731391585806,97.39,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002165725.1,top10_dex_extra,1.0,0.029126213592232997,0.014886731391585695,96.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001888505.1,top10_dex_extra,1.0,0.02071197411003234,0.014239482200647191,98.69,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003269405.1,random_bulk,16.742857142857144,0.003883495145631022,0.0025889967637540146,99.35,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001436855.1,random_bulk,16.742857142857144,0.0025889967637540146,0.0012944983818770073,99.02,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004730965.1,random_bulk,16.742857142857144,0.020064724919093835,0.012944983818770184,98.91,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004403045.1,random_bulk,16.742857142857144,0.0025889967637540146,0.0,,nan
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_011040375.1,random_bulk,16.742857142857144,0.01747572815533982,0.009708737864077666,99.13,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001649985.1,random_bulk,16.742857142857144,0.01941747572815533,0.011650485436893177,98.28,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_009889975.1,random_bulk,16.742857142857144,0.0025889967637540146,0.0,99.02,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001639545.1,random_bulk,16.742857142857144,0.009061488673139162,0.003236245954692518,99.02,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_013155145.1,random_bulk,16.742857142857144,0.0012944983818770073,-0.0012944983818770073,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001981645.1,random_bulk,16.742857142857144,0.01035598705501617,0.007119741100323651,99.18,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001296095.1,random_bulk,16.742857142857144,0.003236245954692518,-0.01035598705501617,99.35,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002117285.1,random_bulk,16.742857142857144,0.008414239482200658,-0.007766990291262155,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_900176235.1,random_bulk,16.742857142857144,0.023300970873786353,0.011650485436893177,99.02,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002900075.1,random_bulk,16.742857142857144,0.001941747572815511,-0.0012944983818770073,,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_009889995.1,random_bulk,16.742857142857144,0.003236245954692518,0.0006472491909385036,98.37,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001888525.1,random_bulk,16.742857142857144,0.009061488673139162,0.0012944983818770073,99.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002117245.1,random_bulk,16.742857142857144,0.01941747572815533,0.001941747572815511,98.57,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_009889825.1,random_bulk,16.742857142857144,0.001941747572815511,0.0006472491909385036,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_006364975.1,random_bulk,16.742857142857144,0.0,0.0,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003076435.1,random_bulk,16.742857142857144,0.014239482200647302,-0.001941747572815511,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002005385.2,random_bulk,16.742857142857144,0.007119741100323651,-0.0012944983818770073,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001639485.1,random_bulk,16.742857142857144,0.005825242718446644,-0.003236245954692518,99.02,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_009807195.1,random_bulk,16.742857142857144,0.007766990291262155,0.0,99.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004028315.1,random_bulk,16.742857142857144,0.00517799352750814,0.003236245954692629,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_020552425.1,random_bulk,16.742857142857144,0.005825242718446644,-0.0006472491909385036,99.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004000705.1,random_bulk,16.742857142857144,0.007766990291262155,-0.0012944983818770073,99.35,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_002943545.1,random_bulk,16.742857142857144,0.009708737864077666,-0.003236245954692518,99.02,Complete Genome
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004301645.1,random_bulk,16.742857142857144,0.0,0.0,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004302715.1,random_bulk,16.742857142857144,0.0,0.0,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004301045.1,random_bulk,16.742857142857144,0.003883495145631022,0.001941747572815511,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004302065.1,random_bulk,16.742857142857144,0.0006472491909385036,0.0,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_018138265.1,random_bulk,16.742857142857144,0.001941747572815511,0.001941747572815511,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_001633435.1,random_bulk,16.742857142857144,0.006472491909385147,0.0,98.69,Contig
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_004301435.1,random_bulk,16.742857142857144,0.0,0.0,99.35,Scaffold
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,Bacillota,none,GCF_000203855.3,GCF_003597635.1,611,GCF_003346085.1,random_bulk,16.742857142857144,0.016828478964401317,0.0012944983818770073,99.35,Contig

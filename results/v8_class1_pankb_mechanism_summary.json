@@ -1,0 +1,66 @@
+{
+  "total_class1": 11301,
+  "n_target_genomes_audited": 541,
+  "n_total_pankb_tables_loaded": 606,
+  "n_additional_zero_absence_complete_species_tables": 65,
+  "mechanism_counts": {
+    "exact_coord_cluster_oversplit": 10087,
+    "near_exact_len_cluster_oversplit": 633,
+    "boundary_shift_and_split": 410,
+    "no_matching_pankb_gene_call": 171
+  },
+  "match_method_counts": {
+    "exact_original_locus_tag": 10996,
+    "none": 171,
+    "orf_coord_and_seq_match": 117,
+    "coord_overlap_empty_aa": 16,
+    "seq_homolog_match": 1
+  },
+  "n_any_cluster_split": 11130,
+  "pct_any_cluster_split": 98.49,
+  "n_exact_coord_split": 10087,
+  "pct_exact_coord_split": 89.26,
+  "n_near_exact_len_split": 633,
+  "n_boundary_shift_split": 410,
+  "n_splits_absent_from_ge15pct_matrices": 10710,
+  "pct_splits_absent_from_ge15pct_matrices": 96.23,
+  "pankb_accessory_min_occ_by_species_pct": {
+    "Burkholderia_thailandensis": 15.0,
+    "Pseudomonas_E_putida": 16.22,
+    "Vibrio_natriegens": 13.64,
+    "Corynebacterium_glutamicum": 15.58,
+    "Bacillus_subtilis": 14.97,
+    "Escherichia_coli": 15.01,
+    "Streptococcus_mutans": 14.87,
+    "Burkholderia_cenocepacia": 14.83,
+    "Vibrio_vulnificus": 15.29,
+    "Lactiplantibacillus_plantarum": 15.06
+  },
+  "complete_4species_empirical_rare_splits": {
+    "n_loci_weighted": 526,
+    "n_unique_clusters": 415,
+    "median_carriers_locus_weighted": 2.0,
+    "median_occ_pct_locus_weighted": 5.0,
+    "max_occ_pct": 14.29,
+    "pct_lt_5pct_locus_weighted": 49.62,
+    "pct_lt_15pct_locus_weighted": 100.0,
+    "pct_singleton_locus_weighted": 26.81,
+    "median_carriers_unique_cluster": 2.0,
+    "median_occ_pct_unique_cluster": 4.55,
+    "pct_singleton_unique_cluster": 33.98
+  },
+  "class2_total": 69,
+  "class2_no_matching_pankb_call": 64,
+  "class2_pct_no_matching_pankb_call": 92.75,
+  "class2_mechanism_counts": {
+    "no_matching_pankb_gene_call": 64,
+    "near_exact_len_cluster_oversplit": 5
+  },
+  "class2_match_method_counts": {
+    "none": 64,
+    "orf_coord_and_seq_match": 5
+  },
+  "class2_alt_frame_pgap_16_mechanism_counts": {
+    "no_matching_pankb_gene_call": 16
+  }
+}

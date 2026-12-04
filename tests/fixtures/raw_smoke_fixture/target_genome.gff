@@ -1,0 +1,9 @@
+##gff-version 3
+CTG_SMOKE_1	RefSeq	CDS	601	1143	.	+	0	ID=cds-flank1;locus_tag=SMK_flank1;gene=flank1
+CTG_SMOKE_1	RefSeq	CDS	1544	2206	.	+	0	ID=cds-gene_intact_cds;locus_tag=SMK_gene_intact_cds;gene=gene_intact_cds
+CTG_SMOKE_1	RefSeq	CDS	2607	3149	.	+	0	ID=cds-flank2;locus_tag=SMK_flank2;gene=flank2
+CTG_SMOKE_1	RefSeq	CDS	3550	4271	.	+	0	ID=cds-gene_fs_disrupted;locus_tag=SMK_gene_fs_disrupted;pseudo=true;Note=frameshifted
+CTG_SMOKE_1	RefSeq	CDS	4672	5214	.	+	0	ID=cds-flank3;locus_tag=SMK_flank3;gene=flank3
+CTG_SMOKE_1	RefSeq	CDS	5715	6257	.	+	0	ID=cds-flank4;locus_tag=SMK_flank4;gene=flank4
+CTG_SMOKE_1	RefSeq	CDS	6658	7350	.	+	0	ID=cds-gene_clean_3n_ins;locus_tag=SMK_gene_clean_3n_ins;gene=gene_clean_3n_ins
+CTG_SMOKE_1	RefSeq	CDS	7751	8293	.	+	0	ID=cds-flank5;locus_tag=SMK_flank5;gene=flank5

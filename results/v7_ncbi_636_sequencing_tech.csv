@@ -1,0 +1,629 @@
+accession,sequencing_tech_raw,tech_category,assembly_method,genome_coverage,assembly_level_ncbi,release_date,checkm_completeness_api,checkm_contamination_api
+GCF_000012365.1,,Unknown/Missing,,,Complete Genome,2005-12-15,100.0,0.06
+GCF_048688115.1,Illumina; PacBio,Hybrid (Illumina + Long-read),nextdenovo v. v2.4.0,52.34,Complete Genome,2025-03-20,99.91,1.76
+GCF_033675275.1,PacBio,PacBio-only,CA v. 8.2,23.6,Complete Genome,2023-11-15,99.34,0.38
+GCF_001718635.1,PacBio,PacBio-only,HGAP v. 2.0,50,Complete Genome,2016-09-02,100.0,0.06
+GCF_003614815.1,PacBio; Illumina,Hybrid (Illumina + Long-read),CA v. 8.2,83.7216,Complete Genome,2018-07-03,97.43,0.06
+GCF_016774495.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),Unicycler Galaxy version v. 0.4.8.0,78,Complete Genome,2021-01-31,96.72,0.06
+GCF_003020185.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,285.708,Complete Genome,2018-03-27,100.0,0.38
+GCF_001718615.1,PacBio,PacBio-only,HGAP v. 2.0,50,Complete Genome,2016-09-02,97.81,0.38
+GCF_033675305.1,PacBio,PacBio-only,CA v. 8.2,23.91,Complete Genome,2023-11-15,96.89,0.5
+GCF_003020025.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,440.286,Complete Genome,2018-03-27,99.94,0.27
+GCF_035621555.1,Illumina NovaSeq; PacBio Sequel,Hybrid (Illumina + Long-read),flye v. v2.9.1; unicycler v. v0.5.0,482,Complete Genome,2024-01-14,100.0,0.11
+GCF_003614835.1,PacBio; Illumina,Hybrid (Illumina + Long-read),CA v. 8.2,297.134,Complete Genome,2018-07-03,98.37,0.06
+GCF_001718295.1,PacBio,PacBio-only,HGAP v. 2.0,50,Complete Genome,2016-09-02,100.0,0.06
+GCF_000808035.2,Illumina; 454; Pacbio,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.1.05; Allpaths v. 39750; Phrap v. SPS - 4.24,1186,Complete Genome,2015-03-11,99.57,0.06
+GCF_011578485.1,Illumina HiSeq; PacBio Sequel,Hybrid (Illumina + Long-read),SOAPdenovo v. V2.04,405,Complete Genome,2020-03-20,99.57,1.34
+GCF_000764595.1,454; Illumina,Illumina-only,Newbler v. 2.6; Velvet v. 1.1.05; Allpaths v. 39750; Phrap SPS - 4.24,,Complete Genome,2014-10-08,100.0,0.06
+GCF_000959605.1,Illumina; PacBio; 454,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.2.08; Allpaths v. 44837; Phrap v. SPS - 4.24; HGAP v. 2.2.0,653,Complete Genome,2015-03-20,99.57,3.04
+GCF_000567905.1,paired end 454; Illumina Gaii; pacBio shotgun,Hybrid (Illumina + Long-read),Newbler v. 2.6; VELVET v. 1.1.05; Allpaths v. 39750; parallel phrap v. SPS - 4.24,,Complete Genome,2014-02-10,99.57,0.38
+GCF_000959425.1,Illumina; PacBio; 454,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.2.08; Allpaths v. 44837; Phrap v. SPS - 4.24; HGAP v. 2.2.0,849,Complete Genome,2015-03-20,99.95,0.06
+GCF_000567945.1,,Unknown/Missing,,,Complete Genome,2014-02-10,99.01,0.06
+GCF_000567925.1,paired end 454; Illumina Gaii; pacBio shotgun,Hybrid (Illumina + Long-read),Newbler v. 2.6; VELVET v. 1.1.05; Allpaths v. 39750; parallel phrap v. SPS - 4.24,,Complete Genome,2014-02-10,98.24,0.06
+GCF_052146275.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.15.3,224.6,Chromosome,2025-08-19,97.13,0.66
+GCF_018274335.1,Illumina MiSeq; Oxford Nanopore GridION,Hybrid (Illumina + Long-read),Unicycler Galaxy v. 0.4.8.0,101,Chromosome,2021-05-04,100.0,0.06
+GCF_002891155.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,386,Contig,2018-01-17,99.22,0.12
+GCF_009741325.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),MaSuRCA v. 3.3.2,300,Contig,2019-12-11,98.85,0.49
+GCF_001555485.1,PacBio,PacBio-only,HGAP v. 2.0,45,Contig,2016-02-09,100.0,0.06
+GCF_009741315.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),MaSuRCA v. 3.3.2,417,Contig,2019-12-11,100.0,1.12
+GCF_002891195.1,PacBio; Illumina,Hybrid (Illumina + Long-read),CA v. 8.2,313,Contig,2018-01-17,100.0,1.12
+GCF_002891095.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,258,Contig,2018-01-17,97.71,0.06
+GCF_002588555.1,PacBio; Illumina,Hybrid (Illumina + Long-read),"SMRT v. 2.3.0, HGAP v. 3",341,Contig,2017-10-18,98.3,0.63
+GCF_001555555.1,PacBio,PacBio-only,HGAP v. 2.0,40,Contig,2016-02-09,100.0,0.06
+GCF_028664355.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.13.1,105,Contig,2023-02-17,100.0,0.17
+GCF_028664465.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.13.1,85,Contig,2023-02-17,100.0,0.17
+GCF_027084515.1,Illumina MiniSeq,Illumina-only,SPAdes v. 3.13.0,131,Contig,2022-12-19,100.0,0.17
+GCF_024793955.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.13.0,199,Scaffold,2022-08-30,100.0,0.38
+GCF_027084505.1,Illumina MiniSeq,Illumina-only,SPAdes v. 3.13.0,334,Contig,2022-12-19,100.0,0.38
+GCF_024997945.1,Illumina MiSeq,Illumina-only,Shovill v. 1.1.0,169,Contig,2022-09-06,100.0,0.55
+GCF_041726155.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.15.5,57.0556,Scaffold,2024-09-02,100.0,0.38
+GCF_009909265.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.9.0,2824,Scaffold,2020-01-20,100.0,0.06
+GCF_024997805.1,Illumina MiSeq,Illumina-only,Shovill v. 1.1.0,240,Contig,2022-09-06,100.0,0.85
+GCF_024997765.1,Illumina MiSeq,Illumina-only,Shovill v. 1.1.0,368,Contig,2022-09-06,100.0,0.38
+GCF_028664455.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.13.1,70,Contig,2023-02-17,100.0,0.17
+GCF_009910615.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.9.0,2997,Scaffold,2020-01-21,100.0,0.06
+GCF_024998055.1,Illumina MiSeq,Illumina-only,Shovill v. 1.1.0,336,Contig,2022-09-06,99.91,0.06
+GCF_001524345.1,Illumina GAIIx,Illumina-only,SPAdes v. 3.5.0,142.5,Contig,2016-01-21,100.0,0.06
+GCF_013122335.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.5.43,25,Contig,2020-05-19,99.49,0.06
+GCF_013122355.1,Illumina,Illumina-only,Spades v. 3.5.0,20,Contig,2020-05-19,100.0,0.2
+GCF_000877335.1,Illumina; 454; PacBio,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.2.08; phredPhrap v. SPS - 4.24; AllPaths v. 44837; hgap v. 2.2.0,340,Scaffold,2015-02-18,99.98,0.27
+GCF_002888315.1,454 FLX,Other (454/Ion/Sanger/MGI),Newbler v. 2.6,44,Contig,2018-01-16,100.0,0.2
+GCF_002888205.1,454 FLX,Other (454/Ion/Sanger/MGI),Newbler v. 2.6,50,Contig,2018-01-16,100.0,0.2
+GCF_000412675.1,ABI3730; GS-FLX Titanium; Illumina HiSeq 1000 paired-end,Illumina-only,Newbler v. 2.6,,Complete Genome,2013-06-14,99.71,1.33
+GCF_024508115.1,"Illumina MiSeq, Oxford Nanopore MiniION",Hybrid (Illumina + Long-read),Unicycler v. v0.4.9b,270.63,Complete Genome,2022-08-03,99.77,1.33
+GCF_003568605.1,Illumina; 454; PacBio,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.2.08; Allpaths v. 44837; Phrap v. SPS - 4.24,330,Complete Genome,2014-09-18,99.86,0.06
+GCF_001630725.2,PacBio,PacBio-only,SOAPdenovo v. 3,200,Complete Genome,2020-05-05,99.22,0.92
+GCF_024749025.1,PacBio Sequel,PacBio-only,Flye v. 2.8.1-b1676,223,Complete Genome,2022-08-26,99.2,0.6
+GCF_001718595.1,PacBio,PacBio-only,HGAP v. 2.0,50,Complete Genome,2016-09-02,100.0,0.06
+GCF_000706745.1,454pe; Illumina; PacBio,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.1.05; Allpaths v. 39750; parallel phrap v. SPS - 4.24,,Complete Genome,2014-06-13,99.95,0.06
+GCF_000765375.1,454pe: Illumina; PacBio,Hybrid (Illumina + Long-read),Newbler v. 2.6; Velvet v. 1.1.05; Allpaths v. 39750; Phrap v. SPS - 4.24,,Complete Genome,2014-10-10,99.02,0.06
+GCF_000241385.1,,Unknown/Missing,,,Complete Genome,2012-01-05,99.85,3.27
+GCF_036281675.1,Illumina,Illumina-only,Unicycler v. v0.4.8,428.84,Chromosome,2024-01-28,98.81,13.38
+GCF_900455645.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Contig,2018-08-01,98.53,1.21
+GCF_013387005.1,Illumina HiSeq,Illumina-only,CLC Genomics Workbench v. 11.0.2; De Novo Assembly v. 1.5,334,Scaffold,2020-07-02,99.77,1.33
+GCF_024762065.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,34.95,Contig,2022-08-29,99.69,0.63
+GCF_028682195.1,Illumina,Illumina-only,SPAdes v. 3.14.1,50,Contig,2023-02-17,99.77,0.48
+GCF_001542955.1,Illumina MiSeq,Illumina-only,Velvet v. 1.2.8.0,150,Scaffold,2016-01-29,99.45,0.84
+GCF_030159495.1,NovaSeq 6000,Illumina-only,SPAdes v. 3.13.0,263,Scaffold,2023-02-15,99.53,0.2
+GCF_028682095.1,Illumina,Illumina-only,SPAdes v. 3.14.1,50,Contig,2023-02-17,99.77,1.33
+GCF_030505095.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,279,Contig,2023-07-18,99.77,1.33
+GCF_030505105.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,216,Contig,2023-07-18,99.77,1.33
+GCF_030159555.1,NovaSeq 6000,Illumina-only,SPAdes v. 3.13.0,256,Scaffold,2023-02-15,99.77,0.26
+GCF_028682675.1,Illumina,Illumina-only,SPAdes v. 3.14.1,50,Contig,2023-02-17,99.77,0.39
+GCF_021282365.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10. 0,40,Contig,2021-12-25,99.69,1.8
+GCF_002094785.1,Illumina,Illumina-only,CLC Genomics Workbench v. 8.0,200,Scaffold,2017-04-17,99.47,1.82
+GCF_030159475.1,NovaSeq 6000,Illumina-only,SPAdes v. 3.13.0,301,Scaffold,2023-02-15,99.77,0.37
+GCF_029836875.1,Illumina HiSeq,Illumina-only,Unicycler v. 0.4.9,71.495,Contig,2023-04-19,99.77,1.2
+GCF_021282955.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10. 0,40,Contig,2021-12-25,99.71,0.91
+GCF_003350225.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.1.1,88,Scaffold,2018-07-31,99.74,0.37
+GCF_013337355.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.65,0.96
+GCF_021283035.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10. 0,40,Contig,2021-12-25,99.16,2.82
+GCF_021602445.1,Illumina MiSeq,Illumina-only,shovel v. 1.1.0,58.3,Contig,2021-11-22,99.89,1.99
+GCF_000875995.1,454 GS FLX; Hiseq1000,Illumina-only,Newbler v. 2.6,93,Contig,2015-02-04,99.71,1.13
+GCF_013337395.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.77,0.96
+GCF_013337275.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.77,0.96
+GCF_009746605.1,Illumina HiSeq,Illumina-only,Geneious v. 6.0.3,100,Scaffold,2019-12-13,99.74,1.36
+GCF_016008995.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.14.1,93,Contig,2020-12-13,99.12,0.74
+GCF_013337415.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.28,0.96
+GCF_013336785.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.77,0.96
+GCF_013337325.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.28,0.96
+GCF_013337385.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.75,0.96
+GCF_013337345.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.61,0.96
+GCF_016009195.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.14.1,148,Scaffold,2020-12-13,99.37,1.18
+GCF_013337265.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.12.0,100,Contig,2020-06-12,99.18,0.96
+GCF_016009055.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.14.1,65,Contig,2020-12-13,98.96,0.78
+GCF_002891115.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,319,Contig,2018-01-17,100.0,0.49
+GCF_009909285.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.9.0,1440,Contig,2020-01-20,98.3,0.06
+GCF_024997855.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.15.4,394,Scaffold,2022-09-06,99.91,0.06
+GCF_024793865.1,Illumina MiSeq,Illumina-only,Shovill v. 1.0.0,191,Contig,2022-08-30,99.57,0.06
+GCF_013122325.1,Illumina,Illumina-only,Spades v. 3.5.0,20,Contig,2020-05-19,99.91,0.2
+GCF_001524325.1,Illumina GAIIx,Illumina-only,SPAdes v. 3.5.0,59.53,Contig,2016-01-21,100.0,0.06
+GCF_036350715.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.13,120,Scaffold,2024-02-03,99.93,2.9
+GCF_001456255.1,PacBio,PacBio-only,RS HGAP v. 3,96.48,Complete Genome,2015-12-03,99.93,3.79
+GCF_001680045.1,PacBio,PacBio-only,HGAP v. 2,172.1,Complete Genome,2016-07-06,99.89,2.54
+GCF_024508015.1,"Illumina MiSeq, Oxford Nanopore MiniION",Hybrid (Illumina + Long-read),Unicycler v. v0.4.8-beta,211.27,Complete Genome,2022-08-03,99.93,3.79
+GCF_001680025.1,PacBio,PacBio-only,HGAP v. 2,178.8,Complete Genome,2016-07-06,99.93,3.79
+GCF_035621455.1,Oxford Nanopore; Illumina NextSeq,Hybrid (Illumina + Long-read),Flye v. 2.9.3-b1797,60,Complete Genome,2024-01-14,99.92,3.79
+GCF_018286655.1,PacBio Sequel,PacBio-only,GS De Novo Assembler v. Sep-2019,1236,Complete Genome,2021-05-06,98.1,3.33
+GCF_013046805.1,Illumina,Illumina-only,HGAP v. 3,6,Complete Genome,2020-05-12,98.56,0.08
+GCF_001643035.1,PacBio,PacBio-only,Celera Assembler v. 8.2,100,Complete Genome,2016-05-13,97.85,0.06
+GCF_001518935.2,PacBio P5,PacBio-only,HGAP3 v. 2.3.0,79,Complete Genome,2016-02-17,95.5,3.57
+GCF_000828015.1,Illumina; Pacific Biosciences,Hybrid (Illumina + Long-read),Celera Assembler v. June-2014,1052,Complete Genome,2015-01-20,97.65,0.82
+GCF_019551735.1,Oxford Nanopore GridION,ONT-only,Canu v. 1.8,96.8,Complete Genome,2021-08-11,97.04,1.64
+GCF_000742715.1,454,Other (454/Ion/Sanger/MGI),Newbler v. 2.9,82.9,Complete Genome,2014-08-21,96.44,0.19
+GCF_000742735.1,454,Other (454/Ion/Sanger/MGI),Newbler v. 2.9,68.3,Complete Genome,2014-08-21,96.04,0.17
+GCF_007431185.1,PacBio,PacBio-only,HGAP v. 2.0,311.4,Complete Genome,2019-07-25,97.31,0.8
+GCF_007430945.1,PacBio,PacBio-only,HGAP v. 2.0,341.19,Complete Genome,2019-07-25,96.68,1.75
+GCF_000010225.1,,Unknown/Missing,,,Complete Genome,2007-04-04,98.37,0.32
+GCF_000404145.1,Illumina,Illumina-only,velvet v. 1.2.07,,Complete Genome,2013-06-03,98.69,0.02
+GCF_000404185.1,Illumina,Illumina-only,velvet v. 1.2.07,,Complete Genome,2013-06-03,98.69,0.02
+GCF_002243555.1,Illumina HiSeq 4000x; PacBio RSII,Hybrid (Illumina + Long-read),SOAP2 and RS HGAP Assembly3 in SMRT Analysis v. 2.3.0,94,Complete Genome,2017-08-08,98.59,0.06
+GCF_001680065.1,PacBio,PacBio-only,HGAP v. 2,208.2,Complete Genome,2016-07-06,99.67,3.65
+GCF_001680085.1,PacBio,PacBio-only,HGAP v. 2,334.8,Complete Genome,2016-07-06,99.73,3.42
+GCF_025757485.1,Oxford Nanopore MinION; Illumina HiSeq,Hybrid (Illumina + Long-read),Unicycler v. v0.5.0,1,Complete Genome,2022-10-19,99.67,2.49
+GCF_041475595.1,Oxford Nanopore MinION,ONT-only,Flye assembler v. v2.9.1,152,Complete Genome,2024-08-26,96.14,2.46
+GCF_022832815.1,Oxford Nanopore,ONT-only,Canu v. v1.5,325.1,Complete Genome,2022-04-07,99.93,2.58
+GCF_000987865.1,Miseq PE 300; PacBio 10K,Hybrid (Illumina + Long-read),CLC Genomics Workbench v. 7.5.1; SMRT Analysis v. 2.3,736.03,Complete Genome,2015-05-04,99.49,
+GCF_003443775.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,188,Complete Genome,2018-09-04,99.93,3.13
+GCF_011761195.1,PacBio,PacBio-only,"HGAP v. smrtlink/6.0.0.47835, HGAP 4 (0.2.1)",412,Contig,2020-03-27,98.69,0.02
+GCF_001912735.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.5.0,200,Contig,2016-12-21,98.69,0.02
+GCF_033843085.1,Oxford Nanopore MinION; Illumina MiniSeq,Hybrid (Illumina + Long-read),Flye v. 2.9-b1768,269,Contig,2023-11-20,99.93,3.79
+GCF_001591085.1,454 GS-FLX Titanium; Illumina HiSeq 1000,Illumina-only,newbler v. 3.0,104,Contig,2016-02-23,99.93,3.79
+GCF_000417905.1,Illumina MiSeq,Illumina-only,Ray v. 2.2.0.,779,Contig,2013-07-02,99.83,4.08
+GCF_000438785.2,Illumina,Illumina-only,Abyss v. 1.3.4,300,Scaffold,2013-07-19,97.81,3.64
+GCF_013014865.1,PacBio RS II,PacBio-only,AssembleUnitig v. 1,25,Contig,2020-05-04,95.14,3.6
+GCF_007858735.1,Illumina,Illumina-only,Velvet v. 1.2.10,994,Contig,2019-08-06,97.78,0.82
+GCF_007858755.1,Illumina,Illumina-only,Velvet v. 1.2.10,1099,Contig,2019-08-06,98.65,0.02
+GCF_007858615.1,Illumina,Illumina-only,Velvet v. 1.2.10,910,Contig,2019-08-06,98.55,0.02
+GCF_001912755.2,Illumina HiSeq,Illumina-only,SPAdes v. 3.5.0,200,Contig,2016-12-21,98.48,2.35
+GCF_001912155.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.5.0,200,Contig,2016-12-21,98.73,0.02
+GCF_900163685.1,Illumina,Illumina-only,Spades,392,Contig,2017-02-11,96.96,1.47
+GCF_000819915.1,Illumina HiSeq,Illumina-only,IDBA-UD v. August-2014,542,Contig,2015-01-16,97.88,0.06
+GCF_000934815.1,Illumina HiSeq,Illumina-only,IDBA-UD v. August-2014,542,Contig,2015-02-26,97.88,0.06
+GCF_001912805.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.5.0,200,Contig,2016-12-21,97.92,0.06
+GCF_000233355.2,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.04,12,Contig,2014-06-20,98.09,0.02
+GCF_000224315.1,Illumina GA IIx,Illumina-only,SOAPdenovo v. 1.04,95.5,Contig,2011-08-23,98.69,0.02
+GCF_000417765.1,Illumina Hiseq2000,Illumina-only,Velvet v. 1.0.2 with columbus module,260,Contig,2013-07-02,98.69,0.02
+GCF_000380545.1,Illumina,Illumina-only,SOAPdenovo v. 2012,160,Contig,2013-04-23,98.48,1.48
+GCF_022397855.1,Illumina HiSeq,Illumina-only,A5-MiSeq Pipeline v. 20160825,47,Contig,2022-02-25,99.8,2.78
+GCF_013369295.1,Illumina MiSeq,Illumina-only,NextGENe v. 2.3.4.2,23,Contig,2020-06-23,99.67,2.43
+GCF_026798115.1,Illumina MiniSeq,Illumina-only,Unicycler v. v0.4.8,29,Contig,2022-12-10,99.82,3.77
+GCF_037746055.1,"Illumina MiSeq, Oxford Nanopore MiniION",Hybrid (Illumina + Long-read),Unicycler v. v0.4.8-beta,177.87,Complete Genome,2024-03-25,99.93,3.79
+GCF_000011325.1,,Unknown/Missing,,,Complete Genome,2004-02-18,98.5,0.02
+GCF_027569975.1,Oxford Nanopore GridION,ONT-only,GS De Novo Assembler v. v0.0.1_update20200803,40,Complete Genome,2023-01-04,98.47,0.02
+GCF_000196335.1,,Unknown/Missing,,,Complete Genome,2004-01-26,98.43,0.02
+GCF_000382905.1,,Unknown/Missing,,,Complete Genome,2012-04-23,98.57,0.02
+GCF_001447865.2,PacBio,PacBio-only,Celera Assemblyer v. 8.2,176,Complete Genome,2017-01-06,96.73,1.87
+GCF_001936195.1,PacBio,PacBio-only,Celera Assembler v. v8.2,200,Complete Genome,2017-01-05,96.62,0.59
+GCF_013014885.1,PacBio RS II,PacBio-only,AssembleUnitig v. 1,25,Complete Genome,2020-05-01,97.44,1.08
+GCF_002220135.1,Illumina HiSeq,Illumina-only,HGAP v. nov-29-2016,287,Complete Genome,2017-07-17,98.1,1.02
+GCF_002163915.1,PacBio,PacBio-only,Celera Assembler v. 8.3,400,Complete Genome,2017-06-02,97.42,0.44
+GCF_029674605.1,Illumina HiSeq,Illumina-only,Hifiasm v. version 0.13-r308; Canu v. version 1.7,100,Complete Genome,2023-04-11,98.22,1.02
+GCF_002355675.1,"Sanger, MiSeq",Illumina-only,Phred/Phrap,57,Complete Genome,2017-06-17,98.22,1.02
+GCF_001687645.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.7.1,300,Complete Genome,2016-07-20,98.22,1.02
+GCF_018884245.1,PacBio,PacBio-only,Celera Assembler v. 8.0,200,Complete Genome,2021-06-15,98.09,1.02
+GCF_007833335.1,Illumina,Illumina-only,Velvet v. 1.2.10,963,Complete Genome,2019-08-05,97.17,1.44
+GCF_007833315.1,Illumina; Pacific Biosciences,Hybrid (Illumina + Long-read),Celera v. 8.2,1421,Complete Genome,2019-08-05,97.17,1.44
+GCF_017579845.1,Illumina NovaSeq,Illumina-only,CLC NGS Cell v. 20,374,Complete Genome,2021-03-24,97.66,0.02
+GCF_019504365.1,Illumina MiSeq;Oxford Nanopore GridION,Hybrid (Illumina + Long-read),canu v. 2.1.1;Newbler v. 2.8,137.4,Complete Genome,2021-08-10,97.22,0.02
+GCF_002277975.1,Sanger dideoxy sequencing; Illumina,Illumina-only,Newbler v. 2.8,42.3,Complete Genome,2017-08-30,91.14,
+GCF_001683115.1,,Unknown/Missing,,,Complete Genome,2016-07-11,97.33,1.02
+GCF_000445015.1,Illumina,Illumina-only,Newbler v. 2.8,,Complete Genome,2013-08-08,97.63,0.02
+GCF_001683055.1,PacBio,PacBio-only,SMRT Analysis v. v1.3.1,,Complete Genome,2016-07-11,97.92,0.34
+GCF_022097155.1,PacBio Sequel,PacBio-only,Canu v. NOV-2019,558,Contig,2022-02-08,92.17,0.98
+GCF_000830715.1,Illumina HiSeq,Illumina-only,Velvet v. 1.2.10,285,Scaffold,2015-02-02,94.34,2.06
+GCF_011761285.1,PacBio,PacBio-only,"HGAP v. smrtlink/6.0.0.47835, HGAP 4 (0.2.1)",928,Contig,2020-03-27,98.46,0.02
+GCF_007858655.1,Illumina,Illumina-only,Velvet v. 1.2.10,761,Contig,2019-08-06,97.11,1.44
+GCF_007858625.1,Illumina,Illumina-only,Velvet v. 1.2.10,1018,Contig,2019-08-06,97.17,1.44
+GCF_007858715.1,Illumina,Illumina-only,Velvet v. 1.2.10,990,Contig,2019-08-06,96.98,1.44
+GCF_007858765.1,Illumina,Illumina-only,Velvet v. 1.2.10,802,Contig,2019-08-06,97.17,1.44
+GCF_007858595.1,Illumina,Illumina-only,Velvet v. 1.2.10,916,Contig,2019-08-06,97.17,1.44
+GCF_007858665.1,Illumina,Illumina-only,Velvet v. 1.2.10,998,Contig,2019-08-06,96.93,1.44
+GCF_007858685.1,Illumina,Illumina-only,Velvet v. 1.2.10,1038,Contig,2019-08-06,96.93,1.44
+GCF_001912725.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.5.0,200,Contig,2016-12-21,97.17,1.44
+GCF_015159635.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.12,151,Contig,2020-10-31,98.5,0.02
+GCF_013867935.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_013867925.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_013867825.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_013868035.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_013868025.1,Others,Other (Others),SPAdes v. 3.11.0,200,Scaffold,2020-07-28,98.52,0.02
+GCF_013867915.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_013867945.1,Others,Other (Others),SPAdes v. 3.11.0,200,Scaffold,2020-07-28,98.52,0.02
+GCF_013868015.1,Others,Other (Others),SPAdes v. 3.11.0,200,Scaffold,2020-07-28,98.52,0.02
+GCF_013867845.1,Others,Other (Others),SPAdes v. 3.11.0,200,Scaffold,2020-07-28,98.52,0.02
+GCF_013867955.1,Others,Other (Others),SPAdes v. 3.11.0,200,Scaffold,2020-07-28,98.52,0.02
+GCF_013867855.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.52,0.02
+GCF_002379385.1,Illumina,Illumina-only,velvet de novo v. 1.2.08,400,Scaffold,2017-09-27,97.89,0.02
+GCF_003025195.1,Illumina HiSeq,Illumina-only,Velvet v. 1.2.07,165,Contig,2018-03-30,97.31,0.59
+GCF_003665215.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,222,Complete Genome,2018-10-17,90.67,2.4
+GCF_002847425.1,PacBio,PacBio-only,other v. 3,12,Complete Genome,2017-12-27,98.87,0.62
+GCF_002847405.1,PacBio,PacBio-only,other v. 3,12,Complete Genome,2017-12-27,97.98,0.02
+GCF_017901775.1,Oxford Nanopore GridION,ONT-only,de novo assembly Flye v. 2.8.1,275,Contig,2021-04-12,91.25,0.92
+GCF_022453545.1,Oxford Nanopore PromethION; Illumina NovaSeq,Hybrid (Illumina + Long-read),SPAdes v. unicycler(0.4.9),238.54,Complete Genome,2022-03-03,98.44,0.93
+GCF_009363835.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.04,16,Complete Genome,2019-10-28,94.9,2.09
+GCF_019704475.1,Illumina MiSeq; PacBioRSII,Hybrid (Illumina + Long-read),CLC Genomics Workbench v. 7.0.4; Celera Assembler v.8.1,286,Complete Genome,2021-05-14,97.29,0.51
+GCF_004101365.1,PacBio RSII; Illumina MiSeq,Hybrid (Illumina + Long-read),HGAP v. 2.3.0; PILON v. 1.22,224.76,Complete Genome,2019-01-22,95.92,1.33
+GCF_002269195.1,PacBio,PacBio-only,RS HGAP v. v3.0,203,Complete Genome,2017-08-24,96.16,1.35
+GCF_001747445.1,Illumina; PacBio,Hybrid (Illumina + Long-read),CLCbio CLC genomics workbench v. v7.0.4,491.38,Complete Genome,2016-09-28,96.16,1.37
+GCF_022654795.1,Illumina NovaSeq,Illumina-only,"Whole Genome Shotgun, WGS v. Oct-2021",232,Complete Genome,2022-03-21,97.82,1.68
+GCF_008831405.1,PacBio Sequel,PacBio-only,HGAP v. AUGUST-2019,100,Complete Genome,2019-10-07,98.21,1.21
+GCF_004119655.1,PacBio RSII; Illumina MiSeq,Hybrid (Illumina + Long-read),HGAP v. 2.3.0; PILON v. 1.22,105.95,Complete Genome,2019-01-30,94.52,1.73
+GCF_024800645.1,PacBio Sequel; Illumina HiSeq,Hybrid (Illumina + Long-read),HGAP v. 4,179.3,Complete Genome,2022-08-31,94.94,0.8
+GCF_013285325.1,Illumina; PacBio,Hybrid (Illumina + Long-read),SOAPdenovo2 v. 2.04-r241,282,Complete Genome,2020-06-08,97.88,0.93
+GCF_009913555.1,PacBio,PacBio-only,HGAP v. v3.0,317,Complete Genome,2020-01-22,98.29,1.63
+GCF_022570515.1,PacBio Sequel,PacBio-only,FALCON v. 0.3.0,1000,Complete Genome,2022-03-15,98.05,1.41
+GCF_004103555.1,PacBio RSII; Illumina MiSeq,Hybrid (Illumina + Long-read),HGAP v. 2.3.0; PILON v. 1.22,222.31,Complete Genome,2019-01-23,98.27,2.02
+GCF_024706255.1,Illumina HiSeq; PacBio RSII,Hybrid (Illumina + Long-read),HGAP v. Dec-2021; Canu v. Dec-2021,100,Complete Genome,2022-08-17,92.91,1.63
+GCF_002269175.1,PacBio,PacBio-only,RS HGAP Assembly v3.0 v. v3.0,202,Complete Genome,2017-08-24,93.32,0.98
+GCF_004119615.1,PacBio RSII; Illumina MiSeq,Hybrid (Illumina + Long-read),HGAP v. 2.3.0; PILON v. 1.22,222,Complete Genome,2019-01-30,95.91,1.1
+GCF_003665195.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,333,Complete Genome,2018-10-17,95.77,1.33
+GCF_003665395.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,168,Complete Genome,2018-10-17,96.06,1.5
+GCF_003665275.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,183,Complete Genome,2018-10-17,95.38,1.5
+GCF_002173615.1,PacBio,PacBio-only,SMRT Analysis v. 2.3.0,177,Complete Genome,2017-06-06,96.05,1.37
+GCF_003665235.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,251,Complete Genome,2018-10-17,94.58,1.84
+GCF_002201995.1,PacBio,PacBio-only,SMRT Analysis v. 2.3.0,272,Complete Genome,2017-06-20,92.39,1.35
+GCF_021498185.1,Illumina NextSeq500,Illumina-only,SPAdes v. v-3.13.0,100,Chromosome,2022-01-18,98.09,1.23
+GCF_025245215.1,PacBio Sequel; Illumina HiSeq,Hybrid (Illumina + Long-read),HGAP v. 4,122.8,Contig,2022-09-18,93.85,1.79
+GCF_025061465.1,Illunima MiSeq,Illumina-only,SOAPdenovo v. MAY-2021,10,Scaffold,2022-09-07,97.78,1.21
+GCF_013620725.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.9.1,75,Contig,2020-07-24,98.1,1.79
+GCF_020176885.1,Illumina NextSeq,Illumina-only,SPAdes v. 3.11.1,694,Contig,2021-09-29,98.31,1.82
+GCF_001342275.1,SLX,Other (SLX),Prokka,100,Contig,2015-04-22,97.44,1.02
+GCF_007786555.1,Illumina MiSeq,Illumina-only,Geneious v. 2019.2.1,55,Scaffold,2019-07-31,97.09,1.73
+GCF_014805495.1,Illumina MiSeq,Illumina-only,SPAdes v. July-2019,300,Contig,2020-09-30,98.03,0.8
+GCF_900454375.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Contig,2018-06-29,95.62,1.45
+GCF_020166055.1,IonTorrent,ONT-only,CLC NGS Cell v. JULY-2018,70,Contig,2021-09-25,94.54,1.27
+GCF_000830645.1,Illumina HiSeq,Illumina-only,Velvet v. 1.2.10,313,Scaffold,2015-02-02,95.45,1.83
+GCF_001286885.1,Illumina,Illumina-only,Velvet,82,Contig,2015-08-31,97.91,2.54
+GCF_024653105.1,Illumina MiSeq,Illumina-only,Unicycler v. v0.4.8; SPAdes v. 3.11.1,10.5,Contig,2022-08-14,98.41,1.91
+GCF_018122535.1,Illumina MiSeq,Illumina-only,CLC Genomics Workbench 9 v. feb.18,100,Scaffold,2021-04-21,97.88,1.32
+GCF_001286865.1,Illumina,Illumina-only,Velvet,85,Contig,2015-08-31,98.26,1.34
+GCF_013266935.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.1,45,Scaffold,2020-06-03,97.53,1.74
+GCF_013267025.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.1,35,Contig,2020-06-03,97.3,2.14
+GCF_010094155.1,PacBio RSII,PacBio-only,Pacific Biosciences SMRT Analysis v. 2.3.0,368,Contig,2020-02-03,94.19,1.4
+GCF_003339745.1,Illumina,Illumina-only,SOAPdenovo v. 2.0,13,Contig,2018-07-25,97.42,1.7
+GCF_002998755.1,Illumina MiSeq,Illumina-only,A5 v. A5-2017,49.09,Scaffold,2018-03-14,97.58,1.23
+GCF_023703335.1,IonTorrent,ONT-only,SPAdes v. v3.15.4,100,Contig,2022-06-12,95.98,0.12
+GCF_000321395.1,454,Other (454/Ion/Sanger/MGI),MIRA v. 3.0,,Complete Genome,2012-12-17,96.09,1.21
+GCF_001876515.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. 7.0.3,42,Contig,2016-11-10,96.99,1.55
+GCF_003417435.1,IonTorrent,ONT-only,SPAdes v. 3.11.1,165,Contig,2018-08-22,93.98,1.27
+GCF_022370975.1,Illumina NovaSeq; Oxford Nanopore ONT,Hybrid (Illumina + Long-read),fyle v. V2.5; CANU v. V1.7.1,432,Complete Genome,2022-02-23,98.05,1.68
+GCF_022700895.1,Oxford Nanopore,ONT-only,Canu v. V1.5,280.75,Complete Genome,2022-03-28,98.54,1.32
+GCF_009866865.1,PacBio,PacBio-only,HGAP v. June-2017,100,Complete Genome,2020-01-14,96.19,1.23
+GCF_023521275.1,PacBio,PacBio-only,smrtanalysis v. 2.3.0.140936.p5,104,Complete Genome,2022-05-23,98.36,0.99
+GCF_002982175.1,PacBio,PacBio-only,SMRT analysis 2.3 v. HGAP protocol 2,247.49,Complete Genome,2018-03-08,96.69,0.98
+GCF_025502505.1,PacBio Sequel; Illumina HiSeq,Hybrid (Illumina + Long-read),HGAP v. 4,158,Complete Genome,2022-09-30,98.22,1.22
+GCF_009662355.1,Illumina NextSeq and Oxford Nanopore MinION,Hybrid (Illumina + Long-read),"SPAdes with Flye input v. SpaDES v. 3.13.0, Flye v. 2.15",512,Complete Genome,2019-11-14,98.35,1.27
+GCF_004101485.1,PacBio RSII; Illumina MiSeq,Hybrid (Illumina + Long-read),HGAP v. 2.3.0; PILON v. 1.22,245.32,Complete Genome,2019-01-22,97.8,0.91
+GCF_009913575.1,PacBio,PacBio-only,HGAP v. v3.0,253,Complete Genome,2020-01-22,97.79,0.91
+GCF_024917175.1,PacBio Sequel,PacBio-only,Canu v. 1.7,100,Complete Genome,2022-09-04,96.37,0.81
+GCF_001746575.1,Pacbio,PacBio-only,SMRT analysis v. 2.3.0,233,Complete Genome,2016-09-26,94.51,0.84
+GCF_003665335.1,PacBio RSII,PacBio-only,RS HGAP Assembly v. 3.0,163,Complete Genome,2018-10-17,95.96,0.98
+GCF_012648205.1,PacBio RSII,PacBio-only,Flye v. v.2.3.3,187,Complete Genome,2020-04-22,98.1,2.23
+GCF_002201955.1,PacBio,PacBio-only,SMRT Analysis v. 2.3.0,380,Complete Genome,2017-06-20,97.44,1.42
+GCF_001660525.1,Illumina,Illumina-only,Geneious v. 9.0.5,117,Complete Genome,2016-06-09,98.22,1.32
+GCF_022701095.1,Illumina HiSeq; PacBio,Hybrid (Illumina + Long-read),SOAPdenovo v. 2.04,439,Complete Genome,2022-03-28,96.73,0.98
+GCF_000699465.1,Illumina HiSeq 2000; Illumina MiSeq,Illumina-only,Bowtie v. 0.12.8; Vevet v. 1.2.08,98,Complete Genome,2014-06-09,98.42,1.27
+GCF_014216695.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,176,Chromosome,2020-08-17,99.32,0.95
+GCF_014216755.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,181,Chromosome,2020-08-17,98.22,0.93
+GCF_014216815.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,215,Chromosome,2020-08-17,98.66,0.64
+GCF_014217055.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,240,Chromosome,2020-08-17,99.53,0.35
+GCF_009676665.1,Illumina MiSeq,Illumina-only,CLC Genomics Workbench v. 12,370,Chromosome,2019-11-20,98.28,1.6
+GCF_020552665.1,Illumina,Illumina-only,quast v. 5.0.2,30,Contig,2021-10-25,97.55,1.27
+GCF_019748415.1,Illumina HiSeq,Illumina-only,CLC NGS Cell v. July 2020,100,Contig,2021-08-24,98.15,0.88
+GCF_019037825.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.11.1,621.6,Contig,2021-06-25,97.78,0.86
+GCF_021555035.1,Illumina NextSeq 500,Illumina-only,Unicycler v. 0.4.8.0,261.7,Contig,2022-01-23,97.97,1.21
+GCF_001996305.1,Illumina HiSeq,Illumina-only,CLC NGS Cell v. 9.5.2,1037,Contig,2017-02-13,98.14,1.81
+GCF_003762825.1,Sanger,Other (454/Ion/Sanger/MGI),SOAPdenovo v. 2.04,12,Contig,2018-11-15,97.14,0.96
+GCF_015645725.1,Illumina MiSeq,Illumina-only,SPAdes v. OCT-2020,339,Contig,2020-11-22,98.54,1.27
+GCF_019038065.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.11.1,587.95,Contig,2021-06-25,97.39,1.74
+GCF_021728955.1,Illumina NovaSeq,Illumina-only,SPAdes v. v3.14.0,100,Contig,2022-01-30,97.45,2.34
+GCF_014498995.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.6.2,86,Contig,2020-09-09,96.31,1.38
+GCF_016774345.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.7,30,Contig,2021-01-30,98.4,1.36
+GCF_013342875.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.04,97.6,Scaffold,2020-06-14,97.85,1.45
+GCF_024128815.1,Illumina,Illumina-only,SOAPdenovo v. 2.0.2,100,Scaffold,2022-07-03,98.32,0.99
+GCF_004365735.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.11.0,370,Scaffold,2019-03-22,97.77,1.22
+GCF_018122435.1,Illumina MiSeq,Illumina-only,CLC Genomics Workbench 9 v. feb.18,100,Scaffold,2021-04-21,98.18,1.32
+GCF_002271425.1,Illumina HiSeq,Illumina-only,Newbler v. 2.8,146.95,Contig,2017-08-28,97.77,0.89
+GCF_007845115.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.11.1,100,Scaffold,2019-08-05,97.05,2.75
+GCF_023518255.2,Illumina MiSeq,Illumina-only,SPAdes v. JUN-2021,50,Contig,2022-08-31,97.8,1.36
+GCF_009996815.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. 7.5,138,Contig,2020-01-29,97.56,1.24
+GCF_013867545.1,Others,Other (Others),SPAdes v. 3.11.0,200,Contig,2020-07-28,98.6,1.33
+GCF_007829735.1,Illumina HiSeq,Illumina-only,Velvet v. 1.0.19,510,Scaffold,2019-08-02,95.5,2.38
+GCF_022814905.1,Illumina HiSeq,Illumina-only,Uncycler v. 0.4.8,1110,Contig,2022-04-04,99.41,
+GCF_012689465.1,Illumina HiSeq,Illumina-only,ABySS v. 1.5.4,200,Scaffold,2020-04-22,93.67,1.78
+GCF_012689485.1,Illumina HiSeq,Illumina-only,ABySS v. 1.5.4,200,Contig,2020-04-22,93.54,2.23
+GCF_002863665.1,PacBio; Illumina,Hybrid (Illumina + Long-read),Canu v. 1.6; GapBlaster v. 1.1.2; MapSolver v. 3.2.0; Unicylcer v. 0.4.1; Circlator v. 1.5.2; Pilon v. 1.22,209,Complete Genome,2018-01-05,97.66,0.25
+GCF_022117655.1,PacBio RSII,PacBio-only,HGAP v. v.3,90.29,Complete Genome,2022-02-09,97.65,0.85
+GCF_016026235.1,Pacbio; Illumina,Hybrid (Illumina + Long-read),"SMRT v. 6.0.0, HGAP v. 4",891,Complete Genome,2020-12-14,97.31,0.62
+GCF_032386315.1,Complete Genomics,Other (Complete Genomics),SPAdes v. v3.15.5,141,Complete Genome,2023-10-05,97.37,0.65
+GCF_018884365.1,PacBio RSII,PacBio-only,Canu v. v.1.4,14.67,Complete Genome,2021-06-15,99.32,1.36
+GCF_900636125.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,99.03,0.33
+GCF_030285545.1,Oxford Nanopore MinION,ONT-only,Flye v. 2.9.1,159,Complete Genome,2023-06-18,96.19,0.55
+GCF_001886935.1,PacBio,PacBio-only,PacBio SMRT analysis v. 2.3.0,456.1,Complete Genome,2016-11-28,98.71,0.39
+GCF_029854495.1,Illumina NovaSeq,Illumina-only,SPAdes v. 1.0.9,10,Complete Genome,2023-04-23,99.28,0.34
+GCF_022349925.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),Unicycler v. 0.4.8-beta,70,Complete Genome,2022-02-21,99.56,0.33
+GCF_014169595.1,Sequel; NextSeq 500,Hybrid (Illumina + Long-read),flye v2.5; minimap v0.2-r124; racon v1.1.0; circlator v1.5.3; Pilon v1.18; SPAdes v3.11.1; A5-miseq v20140604,271,Complete Genome,2020-07-21,99.52,0.51
+GCF_030708375.1,PacBio Sequel,PacBio-only,HGAP v. 4.0,666.4,Complete Genome,2023-08-10,99.12,0.27
+GCF_020683085.1,Illumina NovaSeq; Oxford Nanopore PromethION,Hybrid (Illumina + Long-read),SPAdes v. 3.13.1; unicycler v. 0.4.8,110,Complete Genome,2021-10-31,99.3,2.34
+GCF_014168735.1,Sequel; NextSeq 500,Hybrid (Illumina + Long-read),flye v2.5; minimap v0.2-r124; racon v1.1.0; circlator v1.5.3; Pilon v1.18; SPAdes v3.11.1; A5-miseq v20140604,119,Complete Genome,2020-07-21,99.19,0.28
+GCF_009395265.1,Illumina MiSeq; Oxford Nanopore GridION,Hybrid (Illumina + Long-read),Newbler v. 2.8; canu v. 1.8,162.4,Complete Genome,2019-10-29,97.98,0.21
+GCF_022493155.1,PacBio,PacBio-only,HGAP v. 3.2.3,60,Complete Genome,2022-03-07,97.96,0.3
+GCF_019891035.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),Unicycler v. v0.4.8-beta,84,Complete Genome,2021-09-07,99.47,0.32
+GCF_900635635.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,96.28,0.97
+GCF_030028175.1,Illumina NextSeq,Illumina-only,Geneious Prime v. 2022.2.2; SPAdes v. 3.15.2,65,Complete Genome,2023-05-17,95.97,1.42
+GCF_024585745.1,Oxford Nanopore MinION; Illumina NovaSeq,Hybrid (Illumina + Long-read),Unicycler v. 0.4.8,100,Complete Genome,2022-08-08,99.27,0.96
+GCF_900636045.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,99.24,0.15
+GCF_900636055.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,96.23,0.9
+GCF_014075595.1,Oxford Nanopore MiniION,ONT-only,Unicycler v. v0.3.4,100,Complete Genome,2020-08-05,98.97,0.27
+GCF_014607555.1,PacBio RSII,PacBio-only,HGAP v. RS_HGAP Assembly.3,177.27,Complete Genome,2020-09-16,97.82,0.28
+GCF_017570625.1,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),Unicycler hybrid assembly v. v0.4.8-beta,100,Complete Genome,2021-03-23,98.74,0.38
+GCF_030012705.1,Oxford Nanopore GridION,ONT-only,Flye; minimap2; medaka v. v2.9; v2.20; v1.5.0,152,Chromosome,2023-05-15,96.56,1.82
+GCF_017896185.1,PacBio RSII,PacBio-only,PacBio SMRT portal v. 2.3.0,384,Chromosome,2021-04-10,98.92,0.15
+GCF_902164715.1,SLX,Other (SLX),own,50,Chromosome,2019-07-09,98.53,0.18
+GCF_014216915.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,254,Chromosome,2020-08-17,99.21,0.34
+GCF_014216935.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,228,Chromosome,2020-08-17,99.48,0.97
+GCF_014216555.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,151,Chromosome,2020-08-17,99.37,0.5
+GCF_014216455.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,226,Chromosome,2020-08-17,99.29,1.01
+GCF_014216675.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,114,Chromosome,2020-08-17,99.49,0.34
+GCF_002290225.1,Illumina,Illumina-only,CLC v. 6.0; Edena v. 3.13; CISA v. 1.3; RAGOUt v. 2.0,50,Chromosome,2017-09-12,99.29,0.36
+GCF_014216715.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,196,Chromosome,2020-08-17,99.11,0.88
+GCF_014216415.1,Illumina NextSeq,Illumina-only,ABySS v. 4.1,258,Chromosome,2020-08-17,98.63,1.12
+GCF_002887715.1,Illumina HiSeq,Illumina-only,SPAdes v. 2.9,888,Complete Genome,2018-01-17,94.63,2.41
+GCF_030013785.1,Oxford Nanopore GridION,ONT-only,Trycycler; minimap2; medaka v. v0.5.3; v2.20; v1.5.0,237,Complete Genome,2023-05-15,94.91,1.94
+GCF_030013245.1,Oxford Nanopore GridION,ONT-only,Trycycler; minimap2; medaka v. v0.5.3; v2.20; v1.5.0,223,Complete Genome,2023-05-15,93.87,0.24
+GCF_020827895.1,Oxford Nanopore,ONT-only,flye v. 2.8,60,Complete Genome,2021-11-10,94.93,1.95
+GCF_016026375.1,Pacbio; Illumina,Hybrid (Illumina + Long-read),"SMRT v. 6.0.0, HGAP v. 4",536,Complete Genome,2020-12-14,93.41,0.34
+GCF_012221365.1,Illumina NextSeq; Oxford Nanopore MiniION,Hybrid (Illumina + Long-read),Unicycler v. 0.4.8,34,Complete Genome,2020-04-09,95.48,0.15
+GCF_012221565.1,Illumina NextSeq; Oxford Nanopore MiniION,Hybrid (Illumina + Long-read),Unicycler v. 0.4.8,35,Complete Genome,2020-04-09,95.48,0.15
+GCF_020827595.1,Oxford Nanopore,ONT-only,flye v. 2.8,77,Complete Genome,2021-11-10,94.61,1.13
+GCF_001901405.1,Illumina Miseq; Roche 454 GS Junior,Illumina-only,Newbler v. 2.7,,Complete Genome,2016-12-12,95.3,0.56
+GCF_032361125.1,Illumina; PacBio Sequel,Hybrid (Illumina + Long-read),Unicycler/0.4.8 v. JAN-2022,250,Complete Genome,2023-10-04,93.41,0.23
+GCF_016889505.1,Illumina HiSeq,Illumina-only,unicycler v. 0.4.4,100,Complete Genome,2021-02-15,94.31,2.82
+GCF_900635175.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-19,94.51,0.15
+GCF_900636115.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,95.01,0.39
+GCF_021307345.1,PacBio,PacBio-only,Flye v. 1.0,25,Complete Genome,2021-12-28,97.01,0.58
+GCF_001890245.1,PacBio,PacBio-only,Celera 8.1 v. Jan-2015,207,Complete Genome,2016-12-07,99.4,0.15
+GCF_008926145.1,PacBio RSII,PacBio-only,HGAP v. 2.3.0,351,Complete Genome,2019-10-09,99.15,0.15
+GCF_008931185.1,PacBio RSII,PacBio-only,HGAP v. 2.3.0,505,Complete Genome,2019-10-09,99.42,0.15
+GCF_003017455.1,PacBio,PacBio-only,HGAP v. 3,70.272,Complete Genome,2018-03-26,98.35,0.61
+GCF_014295315.1,Oxford Nanopore MiniION,ONT-only,Unicycler v. 0.4.8,482,Complete Genome,2020-08-25,99.0,0.9
+GCF_008065435.1,PacBio RSII,PacBio-only,HGAP v. v3,151.71,Complete Genome,2019-08-22,98.67,0.16
+GCF_020808965.1,Oxford Nanopore MinION; Illumina MiSeq,Hybrid (Illumina + Long-read),Unicycler v. 0.4.7,53,Complete Genome,2021-11-09,99.31,2.17
+GCF_020883355.1,Oxford Nanopore MiniION,ONT-only,Unicycler v. 0.4.4,30,Complete Genome,2021-11-18,99.52,0.8
+GCF_016889725.1,Pacbio; Illumina,Hybrid (Illumina + Long-read),"SMRT v. 8.0.0, HGAP v. 4",888.39,Complete Genome,2021-02-15,98.89,1.32
+GCF_025583585.2,Oxford Nanopore MinION,ONT-only,Unicycler v. v0.4.8,100,Complete Genome,2023-05-31,99.24,0.42
+GCF_010092965.1,Oxford Nanopore GridION,ONT-only,canu v. v1.3,140,Complete Genome,2020-02-03,98.67,0.75
+GCF_014169415.1,Sequel; NextSeq 500,Hybrid (Illumina + Long-read),flye v2.5; minimap v0.2-r124; racon v1.1.0; circlator v1.5.3; Pilon v1.18; SPAdes v3.11.1; A5-miseq v20140604,302,Complete Genome,2020-07-21,99.24,1.61
+GCF_916098175.1,Sequel,PacBio-only,canu 2.1,19,Complete Genome,2021-12-17,99.48,0.48
+GCF_026723745.1,IonTorrent,ONT-only,SPAdes v. 3.12,64,Complete Genome,2022-12-07,96.44,0.71
+GCF_008949495.1,PacBio RSII,PacBio-only,Unicycler v. 0.4.7,100,Complete Genome,2019-10-09,97.92,3.05
+GCF_900747785.1,PacBio,PacBio-only,HGAP,162,Complete Genome,2019-03-17,96.6,2.22
+GCF_003856675.1,Pacific bio + Miseq,Illumina-only,CLC Genomics workbench v. 10,20,Complete Genome,2018-12-03,98.37,0.73
+GCF_002855325.1,PacBio,PacBio-only,HGAP v. v3,100,Complete Genome,2018-01-03,97.88,0.28
+GCF_030708195.1,"Illumina NovaSeq, Oxford Nanopore MiniION",Hybrid (Illumina + Long-read),Unicycler v. 0.4.8,436,Complete Genome,2023-08-10,99.02,0.59
+GCF_029990495.1,"Illumina MiniSeq, Oxford Nanopore",Hybrid (Illumina + Long-read),Unicycler v. 0.5.0,,Complete Genome,2023-05-12,99.02,0.51
+GCF_032365155.1,Oxford Nanopore MiniION;Illumina HiSeq,Hybrid (Illumina + Long-read),Flye v. 2.9.2,415,Complete Genome,2023-10-04,99.36,0.32
+GCF_023205415.1,Oxford Nanopore GridION,ONT-only,Unicycler v. v0.4.6,200,Complete Genome,2022-05-02,99.21,0.61
+GCF_030436695.1,Illumina NovaSeq,Illumina-only,unicycler v. v0.5.0,432,Complete Genome,2023-07-11,99.13,1.16
+GCF_018798845.1,Illumina MiniSeq; Oxford Nanopore,Hybrid (Illumina + Long-read),Unicycler v. v0.4.8,125,Complete Genome,2021-06-09,98.86,0.74
+GCF_030037615.1,"Illumina MiniSeq, Oxford Nanopore",Hybrid (Illumina + Long-read),Unicycler v. 0.5.0,,Complete Genome,2023-05-12,97.85,1.65
+GCF_031664795.1,Illumina MiSeq; PacBio RS,Hybrid (Illumina + Long-read),Unicycler v. v0.5.0,149,Complete Genome,2023-09-19,99.02,1.31
+GCF_002951715.1,PacBio,PacBio-only,HGAP v. NOV-2016,236,Complete Genome,2018-02-05,98.43,0.84
+GCF_029224085.1,PacBio Sequel,PacBio-only,HGAP v. 2.3,120,Complete Genome,2023-03-16,99.56,1.7
+GCF_018884325.1,PacBio RSII,PacBio-only,Canu v. v.1.4,16.64,Complete Genome,2021-06-15,99.02,0.32
+GCF_021441985.1,Illumina NovaSeq; Oxford Nanopore GridION,Hybrid (Illumina + Long-read),Unicycler v. 0.4.8,100,Complete Genome,2022-01-12,98.78,0.78
+GCF_900636195.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,98.94,0.55
+GCF_004368015.1,PacBio,PacBio-only,PacBio SMRT v. 2.3.0,,Complete Genome,2019-03-25,99.26,0.43
+GCF_002952915.1,illumina,Illumina-only,unknown v. not applicable,100,Complete Genome,2018-02-01,99.48,0.21
+GCF_002953035.1,illumina,Illumina-only,unknown v. not applicable,100,Complete Genome,2018-02-01,99.48,0.21
+GCF_014170735.1,Oxford Nanopore MinION,ONT-only,Flye v. 2.6,30.6,Complete Genome,2020-08-12,96.18,0.42
+GCF_014863745.1,Illumina NextSeq,Illumina-only,breseq v. 0.35.1,50,Complete Genome,2020-10-08,99.08,0.15
+GCF_016811875.1,Illumina,Illumina-only,Geneious v. 11.1.5,30,Complete Genome,2021-02-07,99.08,0.15
+GCF_000299455.1,,Unknown/Missing,,,Complete Genome,2012-09-27,99.41,1.63
+GCF_007109005.1,PacBio Sequel,PacBio-only,HGAP v. 4,117,Chromosome,2019-07-18,98.79,0.56
+GCF_900096785.1,Ilumina MiSeq,Illumina-only,SAMtools,100,Chromosome,2017-01-03,99.18,0.15
+GCF_030863785.1,Illumina NovaSeq,Illumina-only,Unicycler v. 0.4.8; Medusa v. 1.3,124,Chromosome,2023-08-23,97.89,1.05
+GCF_021383905.1,Illumina MiSeq,Illumina-only,Geneious v. 2021-07-19 12:20,215,Chromosome,2022-01-07,99.02,0.51
+GCF_003028695.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.1,30,Chromosome,2018-04-02,99.02,0.26
+GCF_031875285.1,Illumina; Oxford Nanopore,Hybrid (Illumina + Long-read),Flye v. 2.9.1; Racon v. 1.5.0; Medaka v. 1.8.0,46,Chromosome,2023-09-24,99.13,1.47
+GCF_039750575.1,Illumina,Illumina-only,SPAdes v. v3.14.1,8,Scaffold,2024-05-21,95.77,1.06
+GCF_000340095.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,92.05,1.55
+GCF_000339315.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,91.86,0.67
+GCF_000339135.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,94.3,0.87
+GCF_024329785.2,Illumina MiSeq; Oxford Nanopore MinION,Hybrid (Illumina + Long-read),trycycler v. 0.5.3; unicycler v. 0.5.0; skesa v. 2.4.0,100,Complete Genome,2023-02-08,99.35,0.81
+GCF_032295845.1,Oxford Nanopore MiniION and Illumina HiSeq,Hybrid (Illumina + Long-read),Unicycler v. v0.4.9,100,Complete Genome,2023-10-03,98.99,0.52
+GCF_008831325.1,PacBio,PacBio-only,Canu v. 1.7,112.95,Complete Genome,2019-10-07,94.29,1.15
+GCF_014621675.1,Illumina MiSeq; Oxford Nanopore GridION,Hybrid (Illumina + Long-read),SPAdes v. 3.14.0; Flye v. 2.8-b1674; Unicycler v. 0.4.8; Tricycler v. 0.3.0,3000,Complete Genome,2020-09-17,99.2,0.35
+GCF_000817065.1,PACBIO RS; Hiseq 2000,Hybrid (Illumina + Long-read),Celera Assembler v. 7.0; SOAPdenovo v. 1.05,,Complete Genome,2015-01-09,99.47,0.4
+GCF_000271865.1,,Unknown/Missing,,,Complete Genome,2012-06-25,98.88,0.4
+GCF_002083175.2,PacBio; Illumina,Hybrid (Illumina + Long-read),CA v. 8.2,2244,Contig,2018-01-19,95.48,2.17
+GCF_033484975.1,Illumina NovaSeq,Illumina-only,SPAdes v. 2022,99,Contig,2023-11-09,98.57,0.78
+GCF_032380515.1,Illumina MiSeq,Illumina-only,SKESA v. 2.4.0,149,Contig,2023-10-04,98.66,0.47
+GCF_032379895.1,Illumina MiSeq,Illumina-only,SKESA v. 2.4.0,68,Contig,2023-10-04,97.04,0.54
+GCF_028326035.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10.1,25.5092,Scaffold,2023-01-30,96.77,0.43
+GCF_032379495.1,Illumina MiSeq,Illumina-only,SKESA v. 2.4.0,65,Contig,2023-10-04,98.57,0.36
+GCF_012642105.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.9,29.565,Contig,2020-04-21,98.72,1.31
+GCF_021013185.1,Illumina,Illumina-only,SOAPdenovo v. 2.04,12,Contig,2021-11-29,93.42,0.69
+GCF_046035455.1,Illumina NextSeq,Illumina-only,SPAdes v. v3.15.2,193,Contig,2024-12-11,98.25,1.32
+GCF_046035135.1,Illumina NextSeq,Illumina-only,SPAdes v. v3.15.2,202,Contig,2024-12-11,95.86,1.22
+GCF_012642085.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.9,37.1154,Contig,2020-04-21,99.04,0.35
+GCF_046035275.1,Illumina NextSeq,Illumina-only,SPAdes v. v3.15.2,232,Contig,2024-12-11,98.49,0.73
+GCF_033485055.1,Illumina NovaSeq,Illumina-only,SPAdes v. 2022,100,Scaffold,2023-11-09,94.85,0.94
+GCF_046035315.1,Illumina NextSeq,Illumina-only,SPAdes v. v3.15.2,185,Contig,2024-12-11,98.18,0.61
+GCF_046035195.1,Illumina NextSeq,Illumina-only,SPAdes v. v3.15.2,227,Contig,2024-12-11,99.3,0.4
+GCF_002212995.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,184,Scaffold,2017-06-30,97.47,0.93
+GCF_002212935.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,198,Scaffold,2017-06-30,98.44,3.06
+GCF_012641565.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.9,99.9,Contig,2020-04-21,95.27,0.19
+GCF_039841695.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10.1,12.379,Scaffold,2024-05-26,98.38,1.18
+GCF_002179995.1,IonTorrent,ONT-only,MIRA v. 3.9.18,97.5,Contig,2017-06-08,92.38,2.13
+GCF_039750545.1,Illumina,Illumina-only,SPAdes v. v3.14.1,10.4,Scaffold,2024-05-21,97.17,1.67
+GCF_002157665.1,illumina GAII,Illumina-only,Edena v. 2,179,Scaffold,2017-05-01,99.36,1.71
+GCF_028326065.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.10.1,67.272,Scaffold,2023-01-30,97.54,2.17
+GCF_000339355.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,96.99,0.28
+GCF_000339635.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,96.65,1.6
+GCF_000347795.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 1.0; Maq v. 0.6.6; Phrap v. 1.080721,100,Contig,2013-03-21,99.32,0.4
+GCF_000522945.1,Illumina HiSeq,Illumina-only,ABySS v. 1.2.7,100,Contig,2014-01-24,97.04,17.26
+GCF_000522705.1,Illumina HiSeq,Illumina-only,ABySS v. 1.2.7,100,Contig,2014-01-24,95.03,5.51
+GCF_000522605.1,Illumina HiSeq,Illumina-only,ABySS v. 1.2.7,100,Contig,2014-01-24,98.57,4.2
+GCF_000339435.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,95.23,1.12
+GCF_000339795.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,98.86,1.41
+GCF_000339595.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,98.09,0.59
+GCF_000229805.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,83.09,Contig,2011-10-06,97.4,0.46
+GCF_000339115.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,97.4,0.79
+GCF_000339235.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,97.1,0.77
+GCF_000229585.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,56.74,Contig,2011-10-06,97.8,0.45
+GCF_000340055.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,95.39,0.42
+GCF_000340135.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,98.5,1.58
+GCF_000339475.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,97.71,1.72
+GCF_000339215.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,94.32,2.15
+GCF_000340075.1,Illumina GAII single end reads,Illumina-only,Velvet v. 0.7.55,50,Contig,2013-02-11,94.3,0.58
+GCF_000228765.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,53.13,Contig,2011-10-06,93.36,0.44
+GCF_000229945.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,70.69,Contig,2011-10-06,93.79,0.17
+GCF_000229565.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,66.01,Contig,2011-10-06,94.39,0.5
+GCF_000229345.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,71.98,Contig,2011-10-06,95.88,0.5
+GCF_000229425.1,Illumina GA IIx,Illumina-only,Newbler v. 2.6,61.97,Contig,2011-10-06,94.69,0.52
+GCF_900636835.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Complete Genome,2018-12-20,98.21,0.41
+GCF_018223765.1,Oxford Nanopore GridION,ONT-only,flye v. 2.6,24,Complete Genome,2021-05-02,96.23,2.28
+GCF_023896215.1,PacBio Sequel,PacBio-only,HGAP v. SMRT Link V9,231,Chromosome,2022-06-23,98.28,1.17
+GCF_012641885.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.9,239.489,Contig,2020-04-21,98.05,0.41
+GCF_032379435.1,Illumina MiSeq,Illumina-only,SKESA v. 2.4.0,86,Contig,2023-10-04,99.39,1.23
+GCF_033485075.1,Illumina NovaSeq,Illumina-only,SPAdes v. 2022,97,Contig,2023-11-09,97.11,0.57
+GCF_026782745.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.13.0,121.03,Scaffold,2022-12-09,99.26,1.23
+GCF_000522665.1,Illumina HiSeq,Illumina-only,ABySS v. 1.2.7,100,Contig,2014-01-24,98.29,12.57
+GCF_002891255.1,PacBio; Illumina,Hybrid (Illumina + Long-read),HGAP v. 3,243,Contig,2018-01-17,97.34,2.31
+GCF_001984285.1,PacBio,PacBio-only,HGAP v. 2.0,61.7,Contig,2017-02-03,95.11,3.1
+GCF_900446195.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Contig,2018-06-30,96.09,2.01
+GCF_018148175.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,98.62,3.73
+GCF_905337205.1,ILLUMINA,Illumina-only,Unicycler,52,Contig,2023-12-07,96.06,1.76
+GCF_030482925.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.15.2,20,Contig,2023-07-15,98.5,0.85
+GCF_030482935.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.15.2,20,Contig,2023-07-15,97.79,3.98
+GCF_027854275.1,Illumina HiSeq,Illumina-only,SPAdes v. 13.0,295,Contig,2023-01-14,98.45,4.31
+GCF_017052315.1,Illumina,Illumina-only,SPAdes v. Dec-2020,,Scaffold,2021-02-27,96.95,1.8
+GCF_018148275.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,98.71,2.64
+GCF_018148215.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,98.01,1.63
+GCF_905337225.1,ILLUMINA,Illumina-only,Unicycler,50,Contig,2023-12-07,95.93,2.32
+GCF_035064625.1,Illumina,Illumina-only,SPAdes v. NA,172.5,Contig,2024-01-03,95.49,1.65
+GCF_030482575.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.15.2,20,Contig,2023-07-15,96.36,3.51
+GCF_018148415.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,98.71,2.25
+GCF_035064685.1,Illumina,Illumina-only,SPAdes v. NA,211.6,Contig,2024-01-03,96.19,1.65
+GCF_046457405.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.3,100,Contig,2025-01-02,98.48,1.28
+GCF_001993535.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,73.8757,Contig,2017-02-10,95.62,4.48
+GCF_018148015.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,95.6,2.64
+GCF_025995925.1,Illumina HiSeq,Illumina-only,SPAdes v. v3.13.0,187.145,Contig,2022-11-04,98.83,3.69
+GCF_025996035.1,Illumina HiSeq,Illumina-only,SPAdes v. v3.13.0,181.525,Contig,2022-11-04,98.83,3.69
+GCF_010500755.1,Illumina MiSeq,Illumina-only,A5 - Miseq v. 25.2,85,Scaffold,2020-02-12,97.3,2.41
+GCF_022556235.1,MGI,Other (454/Ion/Sanger/MGI),SPAdes v. 3.14,10,Scaffold,2022-03-12,97.94,2.3
+GCF_001992445.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,57.6654,Contig,2017-02-10,95.81,4.32
+GCF_025995975.1,Illumina HiSeq,Illumina-only,SPAdes v. v3.13.0,106.169,Contig,2022-11-04,98.83,3.78
+GCF_001992155.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,109.843,Contig,2017-02-10,97.04,3.6
+GCF_046457395.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.3,100,Contig,2025-01-02,98.48,1.29
+GCF_001993415.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,68.4609,Contig,2017-02-10,95.57,4.24
+GCF_018146185.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,95.62,1.94
+GCF_001994255.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,87.5032,Contig,2017-02-10,96.57,3.76
+GCF_018147575.1,Illumina NovaSeq,Illumina-only,SPAdes v. 3.14.1,80,Contig,2021-04-26,96.34,1.91
+GCF_001991815.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,93.1516,Contig,2017-02-10,98.35,4.46
+GCF_001993135.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,162.483,Contig,2017-02-10,95.03,4.37
+GCF_001994165.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,70.8303,Contig,2017-02-10,95.99,3.26
+GCF_001056655.1,Illumina HiSeq,Illumina-only,ABYSS v. 1.3.5,15,Scaffold,2015-07-10,96.77,2.59
+GCF_001992095.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,62.9658,Contig,2017-02-10,95.2,2.95
+GCF_001994655.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,84.2396,Contig,2017-02-10,97.22,4.4
+GCF_001993675.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,47.8173,Contig,2017-02-10,95.16,4.55
+GCF_001994795.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,120.606,Contig,2017-02-10,96.77,2.96
+GCF_001991415.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,53.572,Contig,2017-02-10,96.42,4.31
+GCF_015712225.1,Illumina MiSeq,Illumina-only,SPAdes v. 2018,154.7,Contig,2020-12-02,100.0,0.83
+GCF_023383095.1,Illumina; AMpure magnetic beads; Qubit 4 fluorometer,Illumina-only,SPAdes v. November 2021; CheckM's leanage_wf v. November 2021,20,Contig,2022-05-17,98.72,0.35
+GCF_009764115.1,PacBio,PacBio-only,HGAP v. 3,162.63,Complete Genome,2019-12-18,97.54,1.67
+GCF_009665455.1,PacBio,PacBio-only,HGAP v. 3,115.86,Chromosome,2019-11-18,93.23,1.67
+GCF_013349105.1,Pacbio; Illumina,Hybrid (Illumina + Long-read),canu v. 1.4,442.86,Chromosome,2020-06-18,99.34,1.11
+GCF_900460565.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Contig,2018-08-01,95.22,1.35
+GCF_000299635.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 1.05,100,Contig,2012-09-27,87.91,0.97
+GCF_900460445.1,PacBio,PacBio-only,"HGAP, Circlator, Prokka",100,Contig,2018-08-01,98.01,1.71
+GCF_002891785.1,Illumina HiSeq,Illumina-only,Spades v. 3.5,64,Contig,2018-01-19,92.65,1.8
+GCF_004214765.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.9.0,93.2485,Contig,2019-02-20,96.51,2.56
+GCF_001890465.1,Illumina,Illumina-only,a5 v. 20/11/2014,399.95,Scaffold,2016-12-07,95.04,1.15
+GCF_004214355.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,90,Contig,2019-02-20,97.11,1.51
+GCF_004215225.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.0,90,Contig,2019-02-20,97.72,1.31
+GCF_004215045.1,Illumina,Illumina-only,MaSuRCA v. 3.2.8,93,Contig,2019-02-20,98.08,2.13
+GCF_000959825.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,451,Contig,2015-03-23,96.97,4.64
+GCF_004214465.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,90,Contig,2019-02-20,96.6,1.23
+GCF_004215155.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.0,90,Contig,2019-02-20,97.34,1.47
+GCF_002073055.1,Illumina MiSeq,Illumina-only,Newbler v. 2.8,47,Contig,2017-03-28,94.75,3.28
+GCF_004214455.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,90,Contig,2019-02-20,96.77,2.74
+GCF_004214665.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.9.0,93.2485,Contig,2019-02-20,96.76,2.92
+GCF_004215315.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.0,90,Contig,2019-02-20,98.59,2.02
+GCF_022289235.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.6.2,150,Scaffold,2022-02-16,96.36,2.87
+GCF_004214595.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.9.0,93.2485,Contig,2019-02-20,94.22,2.97
+GCF_002903765.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,272,Contig,2018-01-29,94.95,2.68
+GCF_002903525.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,227,Contig,2018-01-29,96.19,2.04
+GCF_022289275.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.6.2,150,Scaffold,2022-02-16,97.29,3.26
+GCF_002892625.1,Illumina HiSeq,Illumina-only,Spades v. 3.5,28,Contig,2018-01-19,96.1,1.9
+GCF_004214625.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.9.0,93.2485,Contig,2019-02-20,93.83,4.16
+GCF_000743095.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. October 2013,167,Contig,2014-08-22,97.74,1.01
+GCF_000743115.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. October 2013,182,Contig,2014-08-22,96.14,1.19
+GCF_000743105.1,Illumina MiSeq,Illumina-only,CLC Genomics Workbench v. October 2013,250,Contig,2014-08-22,98.61,0.82
+GCF_002903865.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,913,Contig,2018-01-29,99.15,1.1
+GCF_002074885.1,Illumina MiniSeq,Illumina-only,SPAdes v. 3.13,20,Contig,2020-03-15,99.15,0.72
+GCF_002903635.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,227,Contig,2018-01-29,96.65,0.97
+GCF_000269725.1,454 Titanium,Other (454/Ion/Sanger/MGI),MIRA v. 3.0.0,33,Contig,2012-06-18,97.2,1.83
+GCF_000303175.1,Illumina,Illumina-only,IDBA-UD v. 1.0.9,100,Contig,2012-10-05,93.0,1.07
+GCF_040088945.1,Oxford Nanopore,ONT-only,Fyle v. v2.9.1,101,Contig,2024-06-06,97.59,1.17
+GCF_040088955.1,Oxford Nanopore,ONT-only,Fyle v. v2.9.1,101,Contig,2024-06-06,97.52,1.17
+GCF_032191315.1,Illumina NovaSeq,Illumina-only,CLC Genomics workbench-Denovo assembly v. 12.0,1058,Scaffold,2023-09-28,98.37,2.23
+GCF_902830385.1,Illumina,Illumina-only,Spades,64,Scaffold,2020-06-09,98.83,4.83
+GCF_024145725.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 3.10.47,300,Contig,2022-07-05,98.62,1.67
+GCF_902830435.1,Illumina,Illumina-only,Spades,79,Scaffold,2020-06-09,98.0,3.6
+GCF_022556115.1,MGI,Other (454/Ion/Sanger/MGI),SPAdes v. 3.14,14,Scaffold,2022-03-12,97.39,1.55
+GCF_024146645.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 3.10.18,300,Contig,2022-07-05,98.62,1.78
+GCF_024146865.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 3.10.9,300,Contig,2022-07-05,98.37,1.78
+GCF_024146825.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 3.10.11,300,Contig,2022-07-05,98.37,1.78
+GCF_001992385.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,70.7026,Contig,2017-02-10,98.55,4.78
+GCF_001993975.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,81.9331,Contig,2017-02-10,98.42,2.26
+GCF_001994075.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,71.6638,Contig,2017-02-10,98.46,3.1
+GCF_001991255.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,107.738,Contig,2017-02-10,98.83,4.72
+GCF_001991315.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,83.6394,Contig,2017-02-10,98.75,3.59
+GCF_002265885.1,IonTorrent,ONT-only,DNASTAR SeqMan NGen v. 14,123,Contig,2017-08-22,99.52,3.99
+GCF_001302645.1,PacBio,PacBio-only,HGAP v. 3,210,Complete Genome,2015-09-29,99.35,0.74
+GCF_003611015.1,PacBio,PacBio-only,HGAP2/AHA Scaffolding (SMRT portal) v. V 2.3.0,310,Complete Genome,2018-10-03,98.69,1.31
+GCF_004328745.1,PacBio,PacBio-only,HGAP2/AHA Scaffolding (SMRT portal) V 2.3.0 v. 10.04.2016,310,Complete Genome,2019-03-06,98.21,1.31
+GCF_002215135.1,454,Other (454/Ion/Sanger/MGI),Newbler v. 1.1.03.24,42,Complete Genome,2017-07-06,97.14,2.03
+GCF_015689055.1,Illumina NextSeq,Illumina-only,BWA v. 2.3,120,Chromosome,2020-11-25,99.35,2.37
+GCF_038397025.1,PacBio Sequel,PacBio-only,Flye v. 2.9-b1768,353,Chromosome,2024-04-21,99.4,0.86
+GCF_001591065.1,454 GS-FLX Titanium; Illumina HiSeq 1000,Illumina-only,newbler v. 3.0,113,Contig,2016-02-23,98.08,1.08
+GCF_900618215.1,Pacbio,PacBio-only,Prokka,100,Contig,2018-12-05,96.73,0.98
+GCF_001633245.1,IonTorrent,ONT-only,SPAdes v. 3.5.0,20,Contig,2016-04-28,97.39,1.39
+GCF_001633685.1,Illumina,Illumina-only,SPAdes v. 3.5.0,20,Contig,2016-04-28,99.18,0.65
+GCF_001888415.1,454,Other (454/Ion/Sanger/MGI),Newbler v. 2.6,18,Contig,2016-12-03,98.66,2.48
+GCF_017580925.1,Illumina MiSeq,Illumina-only,SPAdes v. June-2019,76,Contig,2021-03-24,99.35,1.39
+GCF_001982205.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. 8.0,30,Scaffold,2017-02-01,98.76,2.21
+GCF_003545985.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.1,52,Contig,2018-09-11,99.0,2.37
+GCF_001754025.1,Illumina MiSeq,Illumina-only,Velvet v. 1.2.10,120,Scaffold,2016-10-07,99.24,1.47
+GCF_004301155.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,97.66,3.13
+GCF_004301905.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,97.82,4.33
+GCF_002287295.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,95,Contig,2017-08-22,99.2,0.86
+GCF_002278415.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,118,Contig,2017-08-30,99.2,0.85
+GCF_004215095.1,Illumina,Illumina-only,SPAdes v. 3.11.0,93,Contig,2019-02-20,99.2,2.07
+GCF_021022985.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,340,Scaffold,2021-12-01,97.71,3.22
+GCF_004214575.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.9.0,93.2485,Contig,2019-02-20,98.12,1.78
+GCF_022376335.1,Illumina NextSeq,Illumina-only,Unicycler v. 0.4.8,80.7,Contig,2022-02-23,99.04,2.09
+GCF_017290495.1,Illumina Hiseq,Illumina-only,SPAdes v. 3.13,10,Contig,2021-03-07,99.29,2.62
+GCF_000743165.1,Illumina MiSeq,Illumina-only,CLC NGS Cell v. Sep-2013,251,Contig,2014-08-22,98.42,2.56
+GCF_000959765.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,480.6,Contig,2015-03-23,96.41,2.63
+GCF_017290475.1,Illumina Hiseq,Illumina-only,SPAdes v. 3.13,10,Contig,2021-03-07,98.93,1.94
+GCF_030143985.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.8,65.2,Contig,2023-05-31,98.33,1.48
+GCF_002891685.1,Illumina HiSeq,Illumina-only,Spades v. 3.5,53,Contig,2018-01-19,98.61,2.32
+GCF_002903825.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,274,Contig,2018-01-29,99.12,1.35
+GCF_001277815.1,Illumina MiSeq,Illumina-only,CLC genomics workbench v. 7.0,200,Contig,2015-09-01,98.81,1.52
+GCF_020251965.1,Illumina iSeq,Illumina-only,SPAdes v. 3.11.1,50,Contig,2021-10-04,98.21,1.54
+GCF_002278535.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.0,86,Contig,2017-08-30,97.61,1.25
+GCF_037402695.1,Illumina MiSeq,Illumina-only,Unicycler v. 0.5.0,123,Contig,2024-03-19,97.8,2.08
+GCF_002150885.1,Illumina MiSeq,Illumina-only,Newbler v. 2.8,108,Contig,2017-05-19,97.8,1.91
+GCF_002903205.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.6.2,545,Contig,2018-01-29,97.9,1.36
+GCF_020252025.1,Illumina iSeq,Illumina-only,SPAdes v. 3.11.1,50,Contig,2021-10-04,95.11,2.67
+GCF_004215335.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.11.0,90,Contig,2019-02-20,97.74,1.33
+GCF_002891755.1,Illumina HiSeq,Illumina-only,Spades v. 3.5,46,Contig,2018-01-18,98.06,1.98
+GCF_004302935.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.5,30,Contig,2019-02-28,96.76,1.34
+GCF_017068235.1,Oxford Nanopore MinION; Illumina iSeq,Hybrid (Illumina + Long-read),Unicycler v. 0.4.7,75,Complete Genome,2021-02-28,93.0,1.5
+GCF_002737995.1,IonTorrent,ONT-only,SPAdes v. 3.5.0,20,Contig,2017-10-30,94.43,1.39
+GCF_008016415.1,IonTorrent,ONT-only,SPAdes v. 5.0.0.0,91.7,Contig,2019-08-19,92.46,0.74
+GCF_020483345.1,Illumina HiSeq,Illumina-only,SPAdes v. 3.1.1; Velvet v. 1.2.10; ABySS v. 1.5.1; GS De Novo Assembler v. 2.6; Celera Assembler v. 8.3; SOAPdenovo v. 2.21; CISA v. 1.3,477,Contig,2021-10-13,88.24,2.04
+GCF_002165725.1,IonTorrent,ONT-only,MIRA v. 4.5,31.86,Contig,2017-06-02,96.35,1.39
+GCF_003347445.1,IonTorrent,ONT-only,SPAdes v. 2,99,Contig,2018-07-31,94.65,1.39
+GCF_003347455.1,IonTorrent,ONT-only,SPAdes v. 3,99,Contig,2018-07-31,94.93,1.63
+GCF_002165655.1,IonTorrent,ONT-only,MIRA v. 4.5,21.49,Contig,2017-06-02,93.67,1.39
+GCF_002407395.1,Illumina MiSeq,Illumina-only,ABySS v. 1.9.0,40,Contig,2017-10-02,96.08,1.39
+GCF_001469145.1,Illumina HiSeq,Illumina-only,Ray v. 2.3.1,50,Scaffold,2015-12-17,99.35,1.39
+GCF_004730965.1,PacBio RSII,PacBio-only,canu v. Release 1.6,383.24,Complete Genome,2019-04-08,98.91,3.02
+GCF_013155145.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.12.0,91,Complete Genome,2020-05-24,99.02,1.39
+GCF_002005385.2,Illumina HiSeq,Illumina-only,SPAdes v. 3.7.0,30,Complete Genome,2017-10-10,99.02,1.39
+GCF_003269405.1,PacBio,PacBio-only,HGAP v. v3.0,271,Complete Genome,2018-06-28,99.35,1.39
+GCF_001296095.1,Illumina and 454,Illumina-only,454 Newbler v. 2.8,,Complete Genome,2015-09-22,99.35,1.39
+GCF_002943545.1,PacBio,PacBio-only,SMRT v. 2.3.0,100,Complete Genome,2017-12-23,99.02,1.39
+GCF_002117245.1,PacBio,PacBio-only,Celera Assembler v. 1,290,Complete Genome,2017-05-02,98.57,1.39
+GCF_002117285.1,PacBio,PacBio-only,Celera Assembler v. 1,250,Complete Genome,2017-05-02,99.02,1.82
+GCF_004028315.1,PacBio RSII,PacBio-only,SOAPdenovo v. 2.0,145,Complete Genome,2019-01-17,99.02,1.39
+GCF_001436855.1,Illumina MiSeq; Illumina HiSeq,Illumina-only,SOAPdenovo v. 2,100,Scaffold,2015-11-06,99.02,1.39
+GCF_006364975.1,Illumina,Illumina-only,SOAPdenovo v. 2,500,Scaffold,2019-06-19,99.35,1.39
+GCF_009889995.1,Illumina MiSeq,Illumina-only,SPAdes v. AUG-2016,65,Scaffold,2020-01-16,98.37,1.39
+GCF_009889975.1,Illumina MiSeq,Illumina-only,SPAdes v. AUG-2016,37,Scaffold,2020-01-16,99.02,1.39
+GCF_001633435.1,Illumina,Illumina-only,SPAdes v. 3.5.0,20,Contig,2016-04-28,98.69,1.39
+GCF_001981645.1,Illumina HiSeq,Illumina-only,CLC NGS Cell v. 8.0,30,Contig,2017-02-01,99.18,1.39
+GCF_001888525.1,Illumina MiSeq,Illumina-only,SPAdes assembler v. 3.1.1,13,Contig,2016-12-03,99.35,1.72
+GCF_001639545.1,Illumina,Illumina-only,SPAdes v. 3.5.0,20,Contig,2016-04-28,99.02,1.61
+GCF_009889825.1,Illumina MiSeq,Illumina-only,SPAdes v. AUG-2016,80,Scaffold,2020-01-16,99.35,1.39
+GCF_001888505.1,454,Other (454/Ion/Sanger/MGI),Newbler v. 2.6,15,Contig,2016-12-03,98.69,1.5
+GCF_009807195.1,Illumina HiSeq,Illumina-only,"SPAdes v. Bankevich et al., 2012",1,Contig,2019-12-29,99.35,1.39
+GCF_004000705.1,Illumina Miseq,Illumina-only,CLC Genomics Workbench v. 9.0,1654,Contig,2018-12-22,99.35,1.39
+GCF_011040375.1,Illumina MiniSeq,Illumina-only,SPAdes v. 3.5,100,Contig,2020-02-28,99.13,2.04
+GCF_001639485.1,Illumina,Illumina-only,SPAdes v. 3.5.0,20,Contig,2016-04-28,99.02,1.39
+GCF_020552425.1,Illumina HiSeq,Illumina-only,CLC Genomics Workbench v. 44470,370.5,Contig,2021-10-25,99.35,1.46
+GCF_003346085.1,Illumina MiSeq,Illumina-only,SPAdes v. 3.10.1,120,Contig,2018-07-30,99.35,1.39
+GCF_001649985.1,IonTorrent,ONT-only,GS Reference Mapper v. 2.6,99.6,Contig,2016-05-23,98.28,1.39
+GCF_018138265.1,Illumina HiSeq,Illumina-only,SOAPdenovo v. 2.04,150,Scaffold,2021-04-24,99.35,1.39
+GCF_004301435.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,99.35,1.39
+GCF_004302715.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,99.35,1.39
+GCF_004301645.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,99.35,1.39
+GCF_004301045.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,99.35,2.04
+GCF_004302065.1,Illumina Hiseq 2500,Illumina-only,SOAPdenovo v. 2.04,100,Scaffold,2019-02-26,99.35,1.39
+GCF_900176235.1,HiSeq,Illumina-only,MicroScope,50,Scaffold,2017-10-06,99.02,1.39
+GCF_003076435.1,PacBio,PacBio-only,SOAPdenovo v. 2.04,54.17,Complete Genome,2018-05-01,99.02,1.17
+GCF_002900075.1,Illumina MiSeq,Illumina-only,A5 Pipeline v. April-2014,61,Contig,2018-01-25,,

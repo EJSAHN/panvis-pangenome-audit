@@ -1,0 +1,155 @@
+{
+  "protocol_version": "PanVis_v8.1_DirectDNA_SixPipeline_Hardened",
+  "v5_initial_lock_utc": "2026-12-03T03:33:44Z",
+  "v6_amendment_utc": "2026-12-03T14:15:28Z",
+  "random_seed": 20261202,
+  "near_core_definition": {
+    "min_occupancy": 0.95,
+    "max_occupancy_exclusive": 1.0,
+    "after_empty_genome_screening": true,
+    "empty_genome_rule": "stage1 (<5% median genes) + stage2 (eps_hat > 0.50)"
+  },
+  "query_sequence_policy": {
+    "primary_source": "Official PanKB cluster representative aminoacid_seq (/gene_function/genome_info/genes/csv/)",
+    "burkholderia_na_recovery": "For anchor entries where PanKB CSV exported NaN aminoacid_seq despite providing an exact original_locus_tag, the coding sequence was translated directly from the Complete RefSeq anchor genome (.fna/.gff) via original_locus_tag (Table 11).",
+    "supplemental_anchors_used": {
+      "Burkholderia_thailandensis": [
+        "GCF_001718615.1",
+        "GCF_000567905.1",
+        "GCF_003020185.1"
+      ],
+      "Pseudomonas_E_putida": [
+        "GCF_001630725.2",
+        "GCF_000412675.1",
+        "GCF_024749025.1"
+      ],
+      "Burkholderia_cenocepacia": [
+        "GCF_018223765.1",
+        "GCF_018228625.1",
+        "GCF_023374335.1"
+      ]
+    },
+    "symbol_matching_prohibited": true,
+    "includes_hypothetical_group_clusters": true,
+    "total_near_core_clusters_across_10_species": 10010,
+    "eligible_protein_coding_clusters": 10003,
+    "excluded_clusters": 7,
+    "total_expected_absence_cells_across_636_genomes": 22065
+  },
+  "alignment_tools": {
+    "blast_package": "NCBI BLAST+ 2.17.0+",
+    "tblastn_params": "-evalue 1e-5 -max_target_seqs 10 -seg yes -soft_masking true -db_gencode 11",
+    "blastp_rbh_params": "-evalue 1e-5 -max_target_seqs 5 -seg yes -soft_masking true",
+    "genetic_code": "Official NCBI Bacterial, Archaeal and Plant Plastid Code (Table 11: 7 start codons ATG/GTG/TTG/CTG/ATT/ATC/ATA; stop codons TAA/TAG/TGA; canonical vs alternative start recorded)"
+  },
+  "thresholds": {
+    "intact_min_union_qcov": 0.85,
+    "intact_min_pident": 70.0,
+    "intact_min_orf_len_ratio": 0.85,
+    "intact_max_orf_len_ratio": 1.35,
+    "intact_max_internal_stops": 0,
+    "frameshift_split_min_extra_qcov": 0.0,
+    "disrupted_min_union_qcov": 0.5,
+    "disrupted_min_pident": 60.0,
+    "truncated_edge_min_union_qcov": 0.1,
+    "truncated_edge_min_pident": 60.0,
+    "contig_edge_dist_bp": 200,
+    "nearby_N_gap_pad_bp": 250,
+    "nearby_N_gap_min_run_bp": 20,
+    "flank_min_pident": 60.0,
+    "flank_min_qcov": 0.5,
+    "syntenic_one_flank_max_dist_bp": 15000,
+    "syntenic_bracket_max_span_bp": 50000,
+    "inter_flank_deletion_max_span_bp": 200000,
+    "inter_flank_N_gap_min_run_bp": 20,
+    "inter_flank_N_gap_min_total_bp": 20,
+    "diff_contig_flank_max_dist_to_end_bp": 15000,
+    "gff_cds_min_overlap_frac": 0.4,
+    "rbh_bitscore_tie_rel_tol": 0.01,
+    "same_locus_hsp_merge_max_gap_bp": 300,
+    "require_same_strand_pgap_cds": true,
+    "require_start_and_stop_for_intact_orf": true,
+    "require_pgap_cds_query_overlap": true,
+    "divergent_intact_min_pident": 60.0,
+    "divergent_intact_max_pident_exclusive": 70.0,
+    "stage2_block_max_walk_genes": 250,
+    "stage2_block_max_span_bp": 300000,
+    "stage2_whole_replicon_min_nc_genes": 10,
+    "stage2_whole_replicon_min_absent_frac": 0.75,
+    "frameshift_hsp_min_support_aa": 15,
+    "frameshift_hsp_min_support_pident": 60.0,
+    "frameshift_hsp_max_support_evalue": 0.0001,
+    "distinguish_non_monotonic_hsp_order": true
+  },
+  "paralog_exclusion_rule": "An ortholog hit (Class 1, 2, or 3) MUST satisfy synteny (target hit bracketed by flankL/flankR within 50 kb or within 15 kb of either immediate flank on the same contig) OR Reciprocal Best Hit (translated target ORF top blastp hit against anchor proteome is the query cluster within 1% bitscore). Non-syntenic, non-RBH hits are flagged paralog_only_hit=True and excluded from ortholog recovery; the physical locus between flankL and flankR is evaluated instead.",
+  "physical_truth_classes": {
+    "1_INTACT_REFSEQ_CDS": "Ortholog-confirmed (synteny or RBH), union_qcov>=0.85, pident>=70%, uninterrupted full-length NCBI Table-11 ORF (has_start, has_stop, len_ratio in [0.85, 1.35], 0 internal stops, no frameshift split, 0 Ns) overlapping a same-strand intact RefSeq PGAP CDS (>=40% of top HSP span).",
+    "1b_DIVERGENT_INTACT_ORTHOLOG": "Ortholog-confirmed (synteny or RBH), union_qcov>=0.85, 60%<=pident<70%, uninterrupted full-length NCBI Table-11 ORF (has_start, has_stop, len_ratio in [0.85, 1.35], 0 internal stops, no frameshift split, 0 Ns) with no disruption evidence (either overlapping a same-strand intact PGAP CDS or unannotated).",
+    "2_INTACT_UNANNOTATED_ORF": "Same strict DNA (union_qcov>=0.85, pident>=70%) + full-length Table-11 ORF + ortholog (synteny or RBH) criteria as Class 1, without an overlapping same-strand intact/pseudo/partial PGAP CDS.",
+    "3_PSEUDO_OR_FRAMESHIFT": "Ortholog-confirmed (synteny or RBH) DNA match (union_qcov>=0.50, pident>=60%) away from contig boundaries/N-gaps (>200 bp edge, <20 bp nearby N) WITH positive sequence disruption evidence (internal stop codon, frameshift-split HSPs, missing start/stop codon, ORF length ratio outside [0.85, 1.35], partial alignment <85% qcov, or same-strand PGAP pseudogene annotation).",
+    "4_ASSEMBLY_GAP_OR_CONTIG_BREAK": "Direct assembly break: (a) non-intact ortholog hit (union_qcov>=0.10, pident>=60%) <=200 bp from contig end or <=250 bp from >=20 bp N-run or containing N inside ORF or overlapping partial PGAP CDS at boundary; (b) no ortholog DNA with flanks on same contig (Stage-1 <=200 kb; Stage-2 block <=300 kb) spanning >=20 bp N-run or >=20 total N; or (c) flanks split across contigs with at least one flank <=15,000 bp from its contig boundary.",
+    "5_CONFIRMED_SYNTENIC_DELETION": "No ortholog DNA (or paralog-only elsewhere), flanking genes cleanly present (pident>=60%, qcov>=0.50) on the SAME contig (Stage-1 <=200 kb; Stage-2 block <=300 kb, including circular wrap) with <20 bp N.",
+    "5b_WHOLE_REPLICON_ABSENT": "Stage-2 only: >=75% of all near-core genes (>=10 genes) on a complete secondary anchor replicon/megaplasmid (e.g., Burkholderia cenocepacia pC3) absent with no ortholog DNA.",
+    "6_UNRESOLVED_NO_DNA": "No ortholog DNA and flanking synteny remains unresolved.",
+    "0_EXCLUDED_NONCODING_OR_NO_QUERY": "Matrix absence cell whose PanKB cluster lacked a >=15 aa protein-coding representative across anchors; retained in full 22,065 reconciliation ledger for exact denominator accounting."
+  },
+  "class_display_labels": {
+    "1_INTACT_REFSEQ_CDS": "Class 1: Intact RefSeq CDS",
+    "1b_DIVERGENT_INTACT_ORTHOLOG": "Class 1b: Divergent intact ortholog",
+    "2_INTACT_UNANNOTATED_ORF": "Class 2: Intact unannotated ORF",
+    "3_PSEUDO_OR_FRAMESHIFT": "Class 3: Pseudogene or frameshift",
+    "4_ASSEMBLY_GAP_OR_CONTIG_BREAK": "Class 4: Assembly gap or contig break",
+    "5_CONFIRMED_SYNTENIC_DELETION": "Class 5: Confirmed syntenic deletion",
+    "5b_WHOLE_REPLICON_ABSENT": "Class 5b: Whole-replicon loss",
+    "6_UNRESOLVED_NO_DNA": "Class 6: Unresolved",
+    "0_EXCLUDED_NONCODING_OR_NO_QUERY": "Excluded (no protein query)"
+  },
+  "protocol_amendment_history": [
+    {
+      "version": "v5.0_initial",
+      "timestamp_utc": "2026-12-03T03:33:44Z",
+      "scope": "Pre-specified Stage-1 single-flank direct-DNA census rules and 636-genome stratified sampling manifest."
+    },
+    {
+      "version": "v5.0_pilot_refinement",
+      "timestamp_utc": "2026-12-03T03:48:00Z",
+      "scope": "10-genome B. thailandensis pilot added <=15 kb contig-boundary requirement for split-contig flanks to prevent deep inter-replicon rearrangements on complete chromosomes from being called as contig breaks."
+    },
+    {
+      "version": "v5.0_stage2_block_amendment",
+      "timestamp_utc": "2026-12-03T04:25:00Z",
+      "scope": "Post-hoc Stage-2 block-synteny extension walking up to 250 genes along the anchor replicon (<=300 kb span) and classifying whole-replicon loss (>=75% of >=10 near-core replicon genes). Both Stage-1 and Stage-2 classifications and essentiality statistics are reported side by side."
+    },
+    {
+      "version": "v6.0_classifier_and_reconciliation_amendment",
+      "timestamp_utc": "2026-12-03T14:15:28Z",
+      "scope": "(1) Enforced same-strand PGAP CDS matching, top-HSP-anchored GFF overlap (preventing tandem-paralog HSP span dilation), and translated PGAP CDS alignment verification; (2) Enforced uniform official NCBI Table-11 7-start (ATG/GTG/TTG/CTG/ATT/ATC/ATA) and stop codon requirements across both PGAP and raw-ORF paths; (3) Separated intact divergent orthologs (60-70% identity, intact Table-11 ORF, 0 stops, no frameshift) into Class 1b so Class 3 strictly requires positive disruption evidence; (4) Recovered all 118 previously omitted near-core clusters (116 Burkholderia NaN-AA entries via exact anchor RefSeq original_locus_tag + 2 supplemental anchor clusters) for 100% reconciliation of all 22,065 sampled absence cells."
+    },
+    {
+      "version": "v7.0_classifier_and_benchmark_amendment",
+      "timestamp_utc": "2026-12-04T02:50:22Z",
+      "scope": "v7.0 classifier & benchmark hardening: (1) frameshift_split requires true reading-frame phase shift or non-monotonic order rather than clean in-frame 3n insertions (moving 2 clean in-frame insertions to Class 1); (2) separates 103 intact-ORF length/coverage-only loci lacking hard disruptions into Class 3b (3b_LENGTH_OR_BOUNDARY_UNCERTAIN); (3) enforces frame-consistent PGAP CDS overlap for Class 1 (moving 16 out-of-frame overlaps to Class 2); (4) archives 100% of core HSPs without [:3] truncation; (5) adds official Roary 3.13.0 (PGAP) and Panaroo 1.8.1 (--refind-mode strict) controls on the exact same 636 RefSeq PGAP assemblies; (6) removes n=1 rare-occupancy imputation in Class 1 PanKB audit and directly measures exact empirical rare occupancy across all 4 complete species; (7) adds single-nucleotide homopolymer, sequencing-technology, and site-specific recurrence forensics for Class 3 plus full 10-species audit of Panaroo 1.8.1 strict-refound gene_data.csv."
+    },
+    {
+      "version": "v8.0_short_hsp_and_patched_strict_amendment",
+      "timestamp_utc": "2026-12-04T03:35:00Z",
+      "scope": "(1) Decoupled secondary-HSP support (aligned_aa>=15, pident>=60%, evalue<=1e-4) from frame-change checking (removing the 15% coverage-gain blind spot that missed 8 terminal frameshifts in Class 1) and distinguished non-monotonic HSP coordinate order from literal reading-frame shifts; (2) Added Class 3 evidence-source tier (alignment_confirmed_disruption vs pgap_pseudogene_annotation_only); (3) Fixed Class 2 mechanism audit to match evaluated ORF coordinates/strand/frame directly against Prokka/PanKB instead of reusing invalidated alt-frame PGAP locus tags, and archived the 196-genome complete-species rare-cluster carrier table; (4) Executed patched Panaroo 1.8.1 (--refind-mode strict with panaroo/find_missing.py:330 validating best_hit and translate_to_match(best_hit, translate(search[0]))) across all 10 species (636 RefSeq PGAP genomes) and archived all 9,973 raw stock strict-refound calls plus all patched strict-refound calls for sequence-level offline verification; (5) Stratified Class 3 forensics by breakpoint localization (exact/junction vs midpoint/edge) with NA missing handling and observational wording; (6) Added gene_ids to all 10 bundled .npz matrices and unified Tier-2 protocol/CLI paths."
+    },
+    {
+      "version": "v8.1_unified_breakpoint_class2_and_raw_engine_amendment",
+      "timestamp_utc": "2026-12-04T09:10:00Z",
+      "scope": "(1) Unified Class 3 breakpoint localization (locate_verified_disruption_breakpoint_v8 in panvis/dna_classifier.py) sharing exact HSP-support, monotonic-order, and reading-frame/phase-shift criteria with analyze_core_hsp_disruption_v8, separating verified frameshift junctions from internal-stop coordinates inside frameshift-subtype loci and adding paired McNemar tests; (2) Added direct contig+strand+frame+evaluated-ORF-AA audit table for all 69 Class 2 loci against RefSeq FASTAs and live PanKB nucleotide/protein sequences (v8_1_class2_direct_69loci_audit.csv); (3) Added 21-call residual patched-strict frame-selection trace table (v8_1_patched_strict_residual_21_trace.csv); (4) Added portable raw FASTA/GFF3 -> BLAST+ tblastn -> classification engine (scripts/62_run_v8_1_direct_dna_engine.py) with bundled 4-locus smoke fixture and strict nonzero exit on missing inputs."
+    }
+  ],
+  "protocol_thresholds_sha256": "71b7dc762b08af54742bb1c5c8ac167cb017086e77c8fadff807f6333d4f5ddd",
+  "orthogonal_computational_validation": {
+    "no_manual_audit_claimed": true,
+    "tier1_unit_and_invariant_testing": "17 automated unit & regression tests (tests/test_panvis.py + tests/test_v6_classifier.py covering opposite-strand CDS, missing start/stop, tandem-paralog HSP span dilation, frameshift splits, and 60-70% divergent intact orthologs) + 7 zero-violation full-census invariant checks across all 22,065 cells.",
+    "tier2_pankb_per_genome_ledger_audit": "Direct locus-by-locus cross-reference of all 11,447 intact-DNA loci (11,323 Class 1, 71 Class 1b, 53 Class 2) against all 541 target-genome PanKB gene tables via original_locus_tag and protein k-mer containment.",
+    "tier3_cross_pipeline_panaroo_validation": "Full 10-species (636 identical RefSeq PGAP assemblies) independent pangenome reconstruction with official Panaroo 1.8.1 (--clean-mode strict --remove-invalid-genes) under both --refind-mode off and --refind-mode default, followed by de novo direct-DNA verification and paired locus-level recovery benchmarking.",
+    "tier4_native_experimental_essentiality": "Four-species strictly native experimental essentiality validation (E. coli TraDIS, B. subtilis knockout library, B. thailandensis Tn-seq, N. crassa FGSC KO + 35-WGS) reported side-by-side for Stage-1 and Stage-2.",
+    "preserved_raw_evidence": "Full untruncated pairwise tblastn alignments, extracted Table-11 ORF metrics, RBH hits, PGAP GFF3 attributes, and Stage-1/Stage-2 flanking coordinates archived for all 22,051 analyzed loci."
+  },
+  "version": "v8.1",
+  "protocol_thresholds_sha256_v5_v7": "c7bfacb895729e9bc0cd25bc660fa739750a0f4e6f558432bb88f01ad225de73"
+}
