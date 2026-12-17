@@ -1,0 +1,76 @@
+species,src_cid,group,annotation,in_stock_strict_G,in_patched_strict_G,v9_1_verdict,v9_1_I_D_U,v9_2_verdict,v9_2_I_D_U
+Vibrio_natriegens,ftsE,G_gained,cell division ATP-binding protein FtsE,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,gloA2,NearBoundary_Nm1,VOC family protein;SMU1112c/YaeR family gloxylase I-like metalloprotein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_1362,NearBoundary_Nm1,mechanosensitive ion channel family protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_1552,NearBoundary_Nm1,DUF2955 domain-containing protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_2760,NearBoundary_Nm1,nicotinamidase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_3012,NearBoundary_Nm1,5'-deoxynucleotidase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_397,NearBoundary_Nm1,type I secretion system permease/ATPase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5442,NearBoundary_Nm1,c-type cytochrome,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5483,NearBoundary_Nm1,glutamate synthase-related protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5532,NearBoundary_Nm1,redoxin family protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5578,NearBoundary_Nm1,secondary thiamine-phosphate synthase enzyme YjbQ,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5619,NearBoundary_Nm1,TetR/AcrR family transcriptional regulator,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_5754,NearBoundary_Nm1,CreA family protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_6072,NearBoundary_Nm1,glycerol kinase;hypothetical protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_6344,NearBoundary_Nm1,LuxR C-terminal-related transcriptional regulator,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_7054,NearBoundary_Nm1,sulfatase family protein;sulfatase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,group_763,NearBoundary_Nm1,PhoH family protein,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,ligA,NearBoundary_Nm1,NAD-dependent DNA ligase LigA,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,nagK,NearBoundary_Nm1,N-acetylglucosamine kinase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,pflB,NearBoundary_Nm1,formate C-acetyltransferase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Vibrio_natriegens,phnX,NearBoundary_Nm1,phosphonoacetaldehyde hydrolase,False,False,Unresolved_U,21/0/1,Refuted_by_D,21/1/0
+Pseudomonas_E_putida,group_10217,NearBoundary_Nm1,GFA family protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_10435,G_gained,hypothetical protein;DUF3077 domain-containing protein,True,False,Unresolved_U,27/0/10,Refuted_by_D,27/10/0
+Pseudomonas_E_putida,group_1407,NearBoundary_Nm1,deoxyguanosinetriphosphate triphosphohydrolase,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_1466,NearBoundary_Nm1,C4-dicarboxylate transporter DctA,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_2136,NearBoundary_Nm1,asparaginase,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_2335,G_gained,ATP-binding protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_2777,NearBoundary_Nm1,LysR family transcriptional regulator,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_4115,NearBoundary_Nm1,endonuclease,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_6004,NearBoundary_Nm1,RidA family protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9190,NearBoundary_Nm1,hypothetical protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9598,NearBoundary_Nm1,DUF3077 domain-containing protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9871,G_gained,NTP/NDP exchange transporter,True,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9917,NearBoundary_Nm1,TerC family protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9924,NearBoundary_Nm1,DNA-binding protein,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Pseudomonas_E_putida,group_9976,NearBoundary_Nm1,DUF3618 domain-containing protein;hypothetical protein,False,False,Unresolved_U,23/0/14,Refuted_by_D,23/1/13
+Pseudomonas_E_putida,nadE,NearBoundary_Nm1,ammonia-dependent NAD(+) synthetase,False,False,Unresolved_U,36/0/1,Refuted_by_D,36/1/0
+Burkholderia_thailandensis,clpS,G_gained,ATP-dependent Clp protease adapter ClpS,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_2105,G_gained,biotin--[acetyl-CoA-carboxylase] ligase,False,False,Unresolved_U,58/0/2,Refuted_by_D,58/2/0
+Burkholderia_thailandensis,group_2308,NearBoundary_Nm1,LysR family transcriptional regulator,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_2556,G_gained,alpha/beta hydrolase,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_2646,Influence_extra_G,L-2-amino-thiazoline-4-carboxylic acid hydrolase,False,False,Unresolved_U,58/0/2,Refuted_by_D,58/1/1
+Burkholderia_thailandensis,group_2687,G_gained,outer membrane protein assembly factor BamE,False,False,Unresolved_U,58/0/2,Refuted_by_D,58/2/0
+Burkholderia_thailandensis,group_305,G_gained,DUF3857 domain-containing protein,False,False,Unresolved_U,57/0/3,Refuted_by_D,57/2/1
+Burkholderia_thailandensis,group_3090,G_gained,phosphorylase,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_3211,G_gained,PIN domain-containing protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_3354,NearBoundary_Nm1,lytic polysaccharide monooxygenase auxiliary activity family 9 protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_3835,G_gained,SET domain-containing protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_388,G_gained,non-ribosomal peptide synthetase,True,True,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_430,G_gained,AMP-binding protein,True,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_4405,G_gained,alpha-ketoglutarate-dependent dioxygenase AlkB family protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_4518,NearBoundary_Nm1,LysR family transcriptional regulator,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_5319,G_gained,PAAR-like domain-containing protein,False,False,Unresolved_U,39/0/21,Refuted_by_D,39/17/4
+Burkholderia_thailandensis,group_6278,NearBoundary_Nm1,cold-shock protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_6447,NearBoundary_Nm1,PepSY domain-containing protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_6558,G_gained,polysaccharide deacetylase family protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_6612,NearBoundary_Nm1,GNAT family N-acetyltransferase,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_6820,G_gained,type IV pilus biogenesis protein PilM,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_8051,NearBoundary_Nm1,helix-turn-helix domain-containing protein,False,False,Unresolved_U,58/0/2,Refuted_by_D,58/1/1
+Burkholderia_thailandensis,group_917,NearBoundary_Nm1,ATPase,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,group_978,NearBoundary_Nm1,CpaF family protein,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,infC,G_gained,translation initiation factor IF-3,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,nirD,G_gained,nitrite reductase small subunit NirD,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,nudK,G_gained,GDP-mannose pyrophosphatase NudK,False,False,Unresolved_U,57/0/3,Refuted_by_D,57/3/0
+Burkholderia_thailandensis,pgsA,G_gained,CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase,True,True,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,rlmB,G_gained,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Burkholderia_thailandensis,shiA,G_gained,shikimate transporter,False,False,Unresolved_U,59/0/1,Refuted_by_D,59/1/0
+Corynebacterium_glutamicum,group_103,NearBoundary_Nm1,MMPL family transporter,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0
+Corynebacterium_glutamicum,group_3359,NearBoundary_Nm1,hypothetical protein,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0
+Corynebacterium_glutamicum,group_3395,Influence_extra_G,DUF2199 domain-containing protein,False,False,Unresolved_U,51/0/26,Refuted_by_D,51/24/2
+Corynebacterium_glutamicum,group_3427,NearBoundary_Nm1,Sir2 family NAD-dependent protein deacetylase,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0
+Corynebacterium_glutamicum,group_3890,NearBoundary_Nm1,MFS transporter,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0
+Corynebacterium_glutamicum,group_4192,NearBoundary_Nm1,RidA family protein,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0
+Corynebacterium_glutamicum,group_4270,NearBoundary_Nm1,hypothetical protein;glutamate ABC transporter substrate-binding protein,False,False,Unresolved_U,74/0/3,Refuted_by_D,74/1/2
+Corynebacterium_glutamicum,group_969,G_gained,LacI family DNA-binding transcriptional regulator,False,False,Unresolved_U,76/0/1,Refuted_by_D,76/1/0

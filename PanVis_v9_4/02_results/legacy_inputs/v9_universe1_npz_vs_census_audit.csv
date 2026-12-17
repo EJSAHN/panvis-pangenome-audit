@@ -1,0 +1,5 @@
+species,N_genomes_npz,n_nearcore_keys_npz,n_unfolded_cells_npz,n_absent_cells_npz,n_census_22k_rows,n_census_22k_excl,n_census_22k_analyzed,n_census_22k_unique_keys
+Vibrio_natriegens,22,438,9636,438,438,0,438,438
+Pseudomonas_E_putida,37,326,12062,326,326,1,325,326
+Burkholderia_thailandensis,60,454,27240,750,750,5,745,454
+Corynebacterium_glutamicum,77,309,23793,432,432,0,432,309

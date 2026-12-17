@@ -1,0 +1,61 @@
+species,sp_key,pipeline_key,pipeline,n_genomes,n_near_core_clusters,n_absence_loci,class1_intact_cds,class1b_divergent_intact,class2_unannotated_orf,class3_pseudo_fs,class3b_length_boundary_uncertain,class4_gap_break,class5_syntenic_del,class6_unresolved,pct_class1,pct_strict_tech,pct_class3,pct_class4,pct_class5
+Burkholderia thailandensis,Burkholderia_thailandensis,pankb,"PanKB (Prokka+Roary, full cohort)",60,451,745,223,0,9,106,5,137,238,27,29.93,49.53,14.23,18.39,31.95
+Burkholderia thailandensis,Burkholderia_thailandensis,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",60,840,1220,110,2,19,687,9,161,205,27,9.02,23.93,56.31,13.2,16.8
+Burkholderia thailandensis,Burkholderia_thailandensis,off,"Panaroo 1.8.1 (PGAP, refind=off)",60,824,1232,54,1,20,677,12,240,11,217,4.38,25.57,54.95,19.48,0.89
+Burkholderia thailandensis,Burkholderia_thailandensis,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",60,766,1139,55,1,13,632,16,196,10,216,4.83,23.27,55.49,17.21,0.88
+Burkholderia thailandensis,Burkholderia_thailandensis,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",60,803,1203,50,1,16,667,13,234,10,212,4.16,25.02,55.44,19.45,0.83
+Burkholderia thailandensis,Burkholderia_thailandensis,def,"Panaroo 1.8.1 (PGAP, refind=default)",60,332,583,54,1,2,117,5,113,9,282,9.26,29.16,20.07,19.38,1.54
+Pseudomonas putida,Pseudomonas_E_putida,pankb,"PanKB (Prokka+Roary, full cohort)",37,325,325,42,5,0,9,2,234,23,10,12.92,86.46,2.77,72.0,7.08
+Pseudomonas putida,Pseudomonas_E_putida,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",37,483,483,45,1,1,216,1,181,25,13,9.32,47.2,44.72,37.47,5.18
+Pseudomonas putida,Pseudomonas_E_putida,off,"Panaroo 1.8.1 (PGAP, refind=off)",37,528,528,10,2,1,226,2,257,29,1,1.89,51.14,42.8,48.67,5.49
+Pseudomonas putida,Pseudomonas_E_putida,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",37,495,495,10,2,1,206,2,242,30,2,2.02,51.52,41.62,48.89,6.06
+Pseudomonas putida,Pseudomonas_E_putida,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",37,526,526,10,2,1,222,2,259,29,1,1.9,51.71,42.21,49.24,5.51
+Pseudomonas putida,Pseudomonas_E_putida,def,"Panaroo 1.8.1 (PGAP, refind=default)",37,335,335,11,2,1,66,2,222,29,2,3.28,70.45,19.7,66.27,8.66
+Vibrio natriegens,Vibrio_natriegens,pankb,"PanKB (Prokka+Roary, full cohort)",22,438,438,164,4,3,18,4,70,81,94,37.44,55.02,4.11,15.98,18.49
+Vibrio natriegens,Vibrio_natriegens,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",22,701,701,234,4,5,223,1,97,105,32,33.38,48.5,31.81,13.84,14.98
+Vibrio natriegens,Vibrio_natriegens,off,"Panaroo 1.8.1 (PGAP, refind=off)",22,557,557,17,4,4,223,1,145,87,76,3.05,30.52,40.04,26.03,15.62
+Vibrio natriegens,Vibrio_natriegens,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",22,534,534,15,4,3,215,1,131,88,77,2.81,28.65,40.26,24.53,16.48
+Vibrio natriegens,Vibrio_natriegens,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",22,553,553,15,4,3,222,1,145,87,76,2.71,30.2,40.14,26.22,15.73
+Vibrio natriegens,Vibrio_natriegens,def,"Panaroo 1.8.1 (PGAP, refind=default)",22,396,396,16,4,3,114,1,88,91,79,4.04,28.03,28.79,22.22,22.98
+Corynebacterium glutamicum,Corynebacterium_glutamicum,pankb,"PanKB (Prokka+Roary, full cohort)",77,309,432,168,5,10,28,9,18,166,28,38.89,46.53,6.48,4.17,38.43
+Corynebacterium glutamicum,Corynebacterium_glutamicum,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",77,483,688,170,1,6,315,7,13,152,24,24.71,27.62,45.78,1.89,22.09
+Corynebacterium glutamicum,Corynebacterium_glutamicum,off,"Panaroo 1.8.1 (PGAP, refind=off)",77,421,576,9,3,4,320,5,24,184,27,1.56,6.94,55.56,4.17,31.94
+Corynebacterium glutamicum,Corynebacterium_glutamicum,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",77,375,506,7,3,1,257,5,21,185,27,1.38,6.32,50.79,4.15,36.56
+Corynebacterium glutamicum,Corynebacterium_glutamicum,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",77,419,571,6,3,2,320,5,24,184,27,1.05,6.13,56.04,4.2,32.22
+Corynebacterium glutamicum,Corynebacterium_glutamicum,def,"Panaroo 1.8.1 (PGAP, refind=default)",77,292,380,7,3,0,129,4,18,192,27,1.84,7.37,33.95,4.74,50.53
+Bacillus subtilis,Bacillus_subtilis,pankb,"PanKB (Prokka+Roary, full cohort)",100,1275,3652,2575,16,3,213,22,193,546,84,70.51,76.31,5.83,5.28,14.95
+Bacillus subtilis,Bacillus_subtilis,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",100,1301,2681,563,3,4,1751,4,167,174,15,21.0,27.49,65.31,6.23,6.49
+Bacillus subtilis,Bacillus_subtilis,off,"Panaroo 1.8.1 (PGAP, refind=off)",100,1410,2634,9,8,4,2100,8,246,246,13,0.34,10.14,79.73,9.34,9.34
+Bacillus subtilis,Bacillus_subtilis,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",100,1374,2549,5,8,2,2025,8,229,258,14,0.2,9.57,79.44,8.98,10.12
+Bacillus subtilis,Bacillus_subtilis,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",100,1406,2625,7,8,4,2092,8,244,249,13,0.27,10.02,79.7,9.3,9.49
+Bacillus subtilis,Bacillus_subtilis,def,"Panaroo 1.8.1 (PGAP, refind=default)",100,854,1605,3,6,7,1038,10,123,324,94,0.19,8.66,64.67,7.66,20.19
+Escherichia coli,Escherichia_coli,pankb,"PanKB (Prokka+Roary, full cohort)",100,1480,6230,5192,7,18,210,22,130,572,79,83.34,85.83,3.37,2.09,9.18
+Escherichia coli,Escherichia_coli,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",100,1952,3981,419,16,3,2259,5,82,1164,33,10.52,13.06,56.74,2.06,29.24
+Escherichia coli,Escherichia_coli,off,"Panaroo 1.8.1 (PGAP, refind=off)",100,1822,3652,19,10,3,2269,1,59,1211,80,0.52,2.49,62.13,1.62,33.16
+Escherichia coli,Escherichia_coli,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",100,1799,3504,19,13,3,2056,3,57,1267,86,0.54,2.63,58.68,1.63,36.16
+Escherichia coli,Escherichia_coli,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",100,1821,3647,18,10,3,2265,1,58,1211,81,0.49,2.44,62.11,1.59,33.21
+Escherichia coli,Escherichia_coli,def,"Panaroo 1.8.1 (PGAP, refind=default)",100,1442,2671,20,13,2,1123,4,53,1323,133,0.75,3.29,42.04,1.98,49.53
+Streptococcus mutans,Streptococcus_mutans,pankb,"PanKB (Prokka+Roary, full cohort)",60,587,952,415,0,2,64,3,399,66,3,43.59,85.71,6.72,41.91,6.93
+Streptococcus mutans,Streptococcus_mutans,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",60,476,695,102,0,1,307,0,210,73,2,14.68,45.04,44.17,30.22,10.5
+Streptococcus mutans,Streptococcus_mutans,off,"Panaroo 1.8.1 (PGAP, refind=off)",60,375,599,173,0,0,228,0,182,15,1,28.88,59.27,38.06,30.38,2.5
+Streptococcus mutans,Streptococcus_mutans,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",60,344,531,167,0,0,195,0,149,19,1,31.45,59.51,36.72,28.06,3.58
+Streptococcus mutans,Streptococcus_mutans,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",60,371,588,166,0,0,226,0,180,15,1,28.23,58.84,38.44,30.61,2.55
+Streptococcus mutans,Streptococcus_mutans,def,"Panaroo 1.8.1 (PGAP, refind=default)",60,220,350,174,0,0,56,0,88,30,2,49.71,74.86,16.0,25.14,8.57
+Burkholderia cenocepacia,Burkholderia_cenocepacia,pankb,"PanKB (Prokka+Roary, full cohort)",60,2966,5500,705,21,4,105,13,1981,1315,1356,12.82,49.29,1.91,36.02,23.91
+Burkholderia cenocepacia,Burkholderia_cenocepacia,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",60,2098,3484,272,12,14,623,16,1149,722,676,7.81,41.53,17.88,32.98,20.72
+Burkholderia cenocepacia,Burkholderia_cenocepacia,off,"Panaroo 1.8.1 (PGAP, refind=off)",60,1842,3183,181,11,12,570,13,1426,617,353,5.69,51.21,17.91,44.8,19.38
+Burkholderia cenocepacia,Burkholderia_cenocepacia,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",60,1828,3159,183,11,8,503,13,1445,631,365,5.79,52.14,15.92,45.74,19.97
+Burkholderia cenocepacia,Burkholderia_cenocepacia,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",60,1843,3187,178,11,7,556,13,1436,626,360,5.59,51.21,17.45,45.06,19.64
+Burkholderia cenocepacia,Burkholderia_cenocepacia,def,"Panaroo 1.8.1 (PGAP, refind=default)",60,1719,2918,188,11,8,132,14,1472,684,409,6.44,57.54,4.52,50.45,23.44
+Vibrio vulnificus,Vibrio_vulnificus,pankb,"PanKB (Prokka+Roary, full cohort)",60,1283,2044,739,4,17,55,8,1023,51,147,36.15,87.23,2.69,50.05,2.5
+Vibrio vulnificus,Vibrio_vulnificus,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",60,1399,2023,172,2,2,588,3,865,119,272,8.5,51.46,29.07,42.76,5.88
+Vibrio vulnificus,Vibrio_vulnificus,off,"Panaroo 1.8.1 (PGAP, refind=off)",60,1469,2102,19,4,2,616,6,989,292,174,0.9,48.24,29.31,47.05,13.89
+Vibrio vulnificus,Vibrio_vulnificus,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",60,1425,2014,19,4,2,551,6,966,292,174,0.94,49.21,27.36,47.96,14.5
+Vibrio vulnificus,Vibrio_vulnificus,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",60,1462,2089,19,4,2,611,6,984,289,174,0.91,48.3,29.25,47.1,13.83
+Vibrio vulnificus,Vibrio_vulnificus,def,"Panaroo 1.8.1 (PGAP, refind=default)",60,1209,1657,19,5,1,226,5,910,299,192,1.15,56.43,13.64,54.92,18.04
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,pankb,"PanKB (Prokka+Roary, full cohort)",60,889,1733,1078,9,3,65,15,440,107,16,62.2,88.29,3.75,25.39,6.17
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,roary_pgap,"Roary 3.13.0 (PGAP, same 636)",60,1002,1656,326,1,16,789,8,195,151,170,19.69,32.49,47.64,11.78,9.12
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,off,"Panaroo 1.8.1 (PGAP, refind=off)",60,1097,1720,15,1,16,852,3,597,198,38,0.87,36.57,49.53,34.71,11.51
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,strict,"Panaroo 1.8.1 (PGAP, refind=strict)",60,1053,1612,16,3,7,779,3,537,226,41,0.99,34.93,48.33,33.31,14.02
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,strict_patched,"Panaroo 1.8.1 (PGAP, strict patched)",60,1090,1710,15,1,8,857,3,582,206,38,0.88,35.44,50.12,34.04,12.05
+Lactiplantibacillus plantarum,Lactiplantibacillus_plantarum,def,"Panaroo 1.8.1 (PGAP, refind=default)",60,655,937,19,2,7,260,3,355,234,57,2.03,40.88,27.75,37.89,24.97

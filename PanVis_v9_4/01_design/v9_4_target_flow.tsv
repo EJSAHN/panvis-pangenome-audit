@@ -1,0 +1,11 @@
+level	stage	count	notes
+L0	Eligible clean RefSeq genomes across 10 PanKB species (sampling frame)	5335	Sum of Table 1 species_N_clean and S6 ipw_weight = 5,335
+L0	Sampled RefSeq assemblies in 10 bacterial study panels (S6 reconciled)	636	628 with NCBI v2 metadata (618 tech recorded + 10 unknown) + 8 missing metadata; 4 complete panels (196) + 6 stratified (440)
+L1	4 fully sampled panels: total Panaroo off-default connected components	37792	V. natriegens (22), P. putida (37), B. thailandensis (60), C. glutamicum (77)
+L1	4 panels: 1:1 matched off-vs-default families (M_def) / 4-mode intersection (M_common)	37215	M_def=37,216, M_common=37,215; 64,752 family-assembly cells evaluated for default G
+L2	4 panels: Common strict core (C, off=N & def=N)	12781	12301 I / 0 D / 480 U (pre-existing annotation path)
+L2	4 panels: Default refinding additions G (off<N & def=N; L=0)	1272	43 I / 843 D / 386 U (943 one-missing, 329 multi-missing)
+L2	4 panels: Stock strict G (nested inside default G on M_common)	261	33 I / 119 D (117 FS/stop [113 query-loc., 4 CDS-only] + 2 terminal-stop) / 109 U
+L2	4 panels: Patched strict G (nested inside stock strict G)	57	29 I / 2 D (0 FS/stop; 2 terminal-stop truncations pgsA & group_388) / 26 U
+L3	Verified same-strain directed comparisons (symmetric seq_only)	28	21 unordered pairs, 19 comparators, 12 lineages, 33 union assemblies (14 dual-role, 107 G + 5 ctrl = 112 dual-role keys, 0 conflicts); 8 Tier A, 20 Tier B, 6 outside-panel (B. thailandensis)
+L4	Canonical target-D pair-families (n=200): within-panel (150, N-2) vs outside-panel (50, N-1)	200	Within-panel: comp called in off 0/82 & 0/29 vs missing in off 3/3 & 36/36; Outside-panel: 1 missing 0/26, 2-3 missing (>=95%) 3/8, >=4 missing (<95%) 15/16

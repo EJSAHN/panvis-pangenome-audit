@@ -1,5 +1,5 @@
 {
-  "README.md": "810b87e7ee6fe8bce2128c27d1b1f9c05280de88872a3024ff3aa2196bf00af0",
+  "README.md": "2c48d3bc397be67b6f96a634b8ce1774e455e4279383d98a7fe3debc44b8f43f",
   "verify_all_offline.py": "eb3ab1ca699bd3b61f48553d67383d7cd84e81970fcbc8dcc1a3ec3f219bdade",
   "figures_v8_2/Fig1_CrossKingdom_DirectDNA_Census_and_Mechanism.pdf": "f741e3e941fb521df8318b4c7de2c6c7a843c255b68be83b717cf6380a7067b4",
   "figures_v8_2/Fig1_CrossKingdom_DirectDNA_Census_and_Mechanism.png": "26ee1777b622d0b25362f4c86f6a8b219a1a25be31c1f566d07908823f003bec",
@@ -54,7 +54,7 @@
   "results/v8_panaroo_off_class3_tracked_strict_patched_def.csv.gz": "d11f56816e987aed882ff5e637abb0e5e2b4584fdc216acb7b069abf12aa8c5c",
   "results/v8_panaroo_strict_patched_refound_calls.tsv.gz": "84ce56e25141d181b3f2e9149faa5c27887b2f2311a7cab721194f43c197e8d2",
   "results/v8_panaroo_strict_refound_9973_calls.tsv.gz": "e862395ae91ae0aaa7e3552a45089203172b2adbd1f8aa6168c860cf04711fe8",
-  "results/v8_panaroo_strict_vs_patched_audit.json": "aa707027840322da5d73cbaa5dd01d705a8028abb9291f0798ecd6dd5fa938f1",
+  "results/v8_panaroo_strict_vs_patched_audit.json": "bbfc59fa364ae02fd5b86ef314ee53128a40d82e04a662bf02dc448f4dc75812",
   "results/v8_six_pipeline_cross_comparison_summary.csv": "62a6b3a0fda47e74eb7cf1eed8ebd64a92cff51f189e6ecad43bf667f0f05e0d",
   "results/v8_bundled_matrices/Bacillus_subtilis_clean.npz": "a9889aece31e2ee1f413c86ad8d6801da16ae5611af61780cdc30e2200a7774d",
   "results/v8_bundled_matrices/Burkholderia_cenocepacia_clean.npz": "5e932f38eb053efeedefc5ad15a1762b8d8dbd2b16beb88bd17fd22330e33c46",

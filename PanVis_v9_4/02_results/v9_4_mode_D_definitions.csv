@@ -1,0 +1,4 @@
+mode,G_total,I,D_all,U,FS_or_stop_all,FS_families,internal_stop_no_FS_families,FS_or_stop_query_localized,FS_or_stop_cds_only_no_qcoord,other_D_only_missing_start_stop_or_del,cds_only_family_ids,other_D_only_family_ids
+default,1272,43,843,386,826,640,186,744,82,17,n=82,n=17
+stock_strict,261,33,119,109,117,25,92,113,4,2,group_2305;group_6172;gyrB;recB,group_388;pgsA
+patched_strict,57,29,2,26,0,0,0,0,0,2,,group_388;pgsA

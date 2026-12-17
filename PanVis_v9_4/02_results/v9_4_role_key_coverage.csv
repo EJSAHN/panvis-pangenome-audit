@@ -1,0 +1,4 @@
+scope,n_rows,union_assemblies,dual_role_assemblies_with_shared_key,dual_role_unique_keys,seq_only_role_conflicts
+G_gained,526,33,14,107,0
+Control_common_core,840,33,4,5,0
+ALL_COMBINED,1366,33,14,112,0

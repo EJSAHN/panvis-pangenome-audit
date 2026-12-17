@@ -1,7 +1,7 @@
 {
   "panaroo_version": "1.8.1",
   "patch_provenance": {
-    "stock_pkg_dir": "/home/eahn/mamba_envs/panaroo_v6/lib/python3.10/site-packages/panaroo",
+    "stock_pkg_dir": "__ENVIRONMENT__/lib/python3.10/site-packages/panaroo",
     "stock_find_missing_sha256": "44833c4ad9d19a6040e2fdd04b66789fafa3fcc3fc62d2b520c6c388a69f90da",
     "stock_isvalid_sha256": "d4b0792826391c805b84257cd07f0eee481a75f476b651decf098655152b50f6",
     "patched_find_missing_sha256": "8de043899b2eaad9c6f2defabd322a687d7ef1314978c0249b1784a8a8a0c1ed",
@@ -203,70 +203,70 @@
         "status": "OK",
         "n_gffs": 60,
         "dt": 5391.4,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Burkholderia_thailandensis/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Burkholderia_thailandensis --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Burkholderia_thailandensis/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Burkholderia_thailandensis --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Vibrio_vulnificus",
         "status": "OK",
         "n_gffs": 60,
         "dt": 6194.6,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Vibrio_vulnificus/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Vibrio_vulnificus --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Vibrio_vulnificus/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Vibrio_vulnificus --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Corynebacterium_glutamicum",
         "status": "OK",
         "n_gffs": 77,
         "dt": 2624.8,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Corynebacterium_glutamicum/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Corynebacterium_glutamicum --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Corynebacterium_glutamicum/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Corynebacterium_glutamicum --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Burkholderia_cenocepacia",
         "status": "OK",
         "n_gffs": 60,
         "dt": 11537.0,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Burkholderia_cenocepacia/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Burkholderia_cenocepacia --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Burkholderia_cenocepacia/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Burkholderia_cenocepacia --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Escherichia_coli",
         "status": "OK",
         "n_gffs": 100,
         "dt": 12820.8,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Escherichia_coli/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Escherichia_coli --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Escherichia_coli/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Escherichia_coli --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Bacillus_subtilis",
         "status": "OK",
         "n_gffs": 100,
         "dt": 7437.5,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Bacillus_subtilis/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Bacillus_subtilis --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Bacillus_subtilis/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Bacillus_subtilis --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Streptococcus_mutans",
         "status": "OK",
         "n_gffs": 60,
         "dt": 865.6,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Streptococcus_mutans/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Streptococcus_mutans --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Streptococcus_mutans/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Streptococcus_mutans --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Lactiplantibacillus_plantarum",
         "status": "OK",
         "n_gffs": 60,
         "dt": 2784.0,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Lactiplantibacillus_plantarum/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Lactiplantibacillus_plantarum --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Lactiplantibacillus_plantarum/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Lactiplantibacillus_plantarum --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Vibrio_natriegens",
         "status": "OK",
         "n_gffs": 22,
         "dt": 1798.4,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Vibrio_natriegens/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Vibrio_natriegens --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Vibrio_natriegens/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Vibrio_natriegens --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       },
       {
         "species": "Pseudomonas_E_putida",
         "status": "OK",
         "n_gffs": 37,
         "dt": 6256.5,
-        "cmd": "/home/eahn/mamba_envs/panaroo_v6/bin/panaroo -i /home/eahn/panvis_v6_panaroo/out_strict/Pseudomonas_E_putida/_gff_list.txt -o /home/eahn/panvis_v6_panaroo/out_strict/Pseudomonas_E_putida --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
+        "cmd": "__ENVIRONMENT__/bin/panaroo -i __INPUT_DIRECTORY__/out_strict/Pseudomonas_E_putida/_gff_list.txt -o __INPUT_DIRECTORY__/out_strict/Pseudomonas_E_putida --clean-mode strict --remove-invalid-genes --refind-mode strict -t 4 --quiet"
       }
     ]
   },

@@ -1,0 +1,407 @@
+baugh_tag,mapping_status,e264_locus_tag,gene_name,product,off_cid,def_cid,in_M_def_1to1,group,verdict_strict_N,I,D,U,in_stock_strict_G,in_patched_strict_G
+BTH_I0125,unique_1to1,BTH_RS12840,,DNA topoisomerase III,group_122,group_122,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I0126,unique_1to1,BTH_RS12845,,thioredoxin family protein,group_4922,group_4902,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0129,unique_1to1,BTH_RS12860,fmt,methionyl-tRNA formyltransferase,fmt,fmt,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0135,unique_1to1,BTH_RS12890,esaR,response regulator transcription factor EsaR,esaR,esaR,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0142,unique_1to1,BTH_RS12925,rodA,rod shape-determining protein RodA,rodA,rodA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0145,unique_1to1,BTH_RS12940,mreC,rod shape-determining protein MreC,mreC,mreC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0146,unique_1to1,BTH_RS12945,,rod shape-determining protein,group_1776,group_1779,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0147,unique_1to1,BTH_RS12950,gatC,Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatC,gatC,gatC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0148,unique_1to1,BTH_RS12955,gatA,Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatA,gatA,gatA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0149,unique_1to1,BTH_RS12960,gatB,Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB,gatB,gatB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0174,unique_1to1,BTH_RS13085,metK,methionine adenosyltransferase,metK,metK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0211,unique_1to1,BTH_RS13275,,ferredoxin--NADP reductase,group_2831,group_2835,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0236,unique_1to1,BTH_RS13405,,multifunctional CCA addition/repair protein,group_1189,group_1189,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0279,unique_1to1,BTH_RS13610,argG,argininosuccinate synthase,argG,argG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0288,unique_1to1,BTH_RS13665,glmS,glutamine--fructose-6-phosphate transaminase (isomerizing),group_3959,group_3959,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0289,unique_1to1,BTH_RS13670,glmU,bifunctional UDP-N-acetylglucosamine diphosphorylase/glucosamine-1-phosphate N-acetyltransferase GlmU,glmU,glmU,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0291,unique_1to1,BTH_RS13680,,dihydroneopterin aldolase,group_4850,group_4833,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0292,unique_1to1,BTH_RS13685,,SDR family oxidoreductase,group_6264,group_6207,True,Neither_in_M,,,,,False,False
+BTH_I0294,unique_1to1,BTH_RS13690,,class I SAM-dependent methyltransferase,group_1343,group_1344,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0355,unique_1to1,BTH_RS13995,argS,arginine--tRNA ligase,argS,argS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0369,unique_1to1,BTH_RS14065,,type III pantothenate kinase,group_2791,group_2795,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0370,unique_1to1,BTH_RS14070,,biotin--[acetyl-CoA-carboxylase] ligase,group_2105,group_2108,True,G_gained,Refuted_by_D,58.0,2.0,0.0,False,False
+BTH_I0386,unique_1to1,BTH_RS14150,lipA,lipoyl synthase,lipA,lipA,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I0424,unique_1to1,BTH_RS14335,,methyltransferase domain-containing protein,group_2091,group_2094,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0456,unique_1to1,BTH_RS14510,rpoH,RNA polymerase sigma factor RpoH,rpoH,rpoH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0466,unique_1to1,BTH_RS14560,ftsY,signal recognition particle-docking protein FtsY,ftsY,ftsY,True,G_gained,Refuted_by_D,58.0,1.0,1.0,False,False
+BTH_I0469,unique_1to1,BTH_RS14575,coaD,pantetheine-phosphate adenylyltransferase,coaD,coaD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0472,unique_1to1,BTH_RS14590,pth,aminoacyl-tRNA hydrolase,pth,pth,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0474,unique_1to1,BTH_RS14600,,ribose-phosphate pyrophosphokinase,group_2123,group_2126,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I0476,unique_1to1,BTH_RS14610,ispE,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,ispE,ispE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0477,unique_1to1,BTH_RS14615,lolB,lipoprotein insertase outer membrane protein LolB,lolB,lolB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0483,unique_1to1,BTH_RS14645,hprK,HPr(Ser) kinase/phosphatase,hprK,hprK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0484,unique_1to1,BTH_RS14650,,PTS sugar transporter subunit IIA,group_3846,group_3846,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0487,unique_1to1,BTH_RS14665,lptB,LPS export ABC transporter ATP-binding protein,lptB,lptB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0488,unique_1to1,BTH_RS14670,lptA,lipopolysaccharide transport periplasmic protein LptA,lptA,lptA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0489,unique_1to1,BTH_RS14675,lptC,LPS export ABC transporter periplasmic protein LptC,lptC,lptC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0491,unique_1to1,BTH_RS14685,kdsD,arabinose 5-phosphate isomerase KdsD,kdsD,kdsD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0500,unique_1to1,BTH_RS14730,,single-stranded DNA-binding protein,group_5254,group_5226,True,Common,Unresolved_U,58.0,0.0,2.0,False,False
+BTH_I0553,unique_1to1,BTH_RS15015,ubiE,"bifunctional demethylmenaquinone methyltransferase/2-methoxy-6-polyprenyl-1,4-benzoquinol methylase UbiE",ubiE,ubiE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0556,unique_1to1,BTH_RS15030,ubiB,ubiquinone biosynthesis regulatory protein kinase UbiB,ubiB,ubiB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0558,unique_1to1,BTH_RS15040,,FmdB family zinc ribbon protein,group_8242,group_8096,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0559,unique_1to1,BTH_RS15045,,DUF502 domain-containing protein,group_7936,group_7833,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0560,unique_1to1,BTH_RS15050,aspS,aspartate--tRNA ligase,aspS,aspS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0575,unique_1to1,BTH_RS15120,,LPS-assembly protein LptD,group_167,group_167,True,G_gained,Unresolved_U,59.0,0.0,1.0,True,False
+BTH_I0577,unique_1to1,BTH_RS15130,pdxA,4-hydroxythreonine-4-phosphate dehydrogenase PdxA,pdxA,pdxA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0583,unique_1to1,BTH_RS15160,gmhB,"D-glycero-beta-D-manno-heptose 1,7-bisphosphate 7-phosphatase",gmhB,gmhB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0584,unique_1to1,BTH_RS15165,glyS,glycine--tRNA ligase subunit beta,glyS,glyS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0585,unique_1to1,BTH_RS15170,glyQ,glycine--tRNA ligase subunit alpha,glyQ,glyQ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0586,unique_1to1,BTH_RS15175,lnt,apolipoprotein N-acyltransferase,lnt,lnt,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I0665,unique_1to1,BTH_RS15585,fba,class II fructose-bisphosphate aldolase,fba,fba,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0669,unique_1to1,BTH_RS15605,,L-threonylcarbamoyladenylate synthase,group_1842,group_1844,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0722,unique_1to1,BTH_RS15880,,N-acetylmuramoyl-L-alanine amidase,group_654,group_653,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0729,unique_1to1,BTH_RS15915,plsY,glycerol-3-phosphate 1-O-acyltransferase PlsY,plsY,plsY,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0732,unique_1to1,BTH_RS15935,argF,ornithine carbamoyltransferase,argF,argF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0735,unique_1to1,BTH_RS15950,rpsT,30S ribosomal protein S20,rpsT,rpsT,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0739,unique_1to1,BTH_RS15970,adk,adenylate kinase,adk,adk,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0740,unique_1to1,BTH_RS15975,kdsB,3-deoxy-manno-octulosonate cytidylyltransferase,kdsB,kdsB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0742,unique_1to1,BTH_RS15985,lpxK,tetraacyldisaccharide 4'-kinase,lpxK,lpxK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0759,unique_1to1,BTH_RS16080,icd,NADP-dependent isocitrate dehydrogenase,icd,icd,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0768,unique_1to1,BTH_RS16125,coaBC,bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate--cysteine ligase CoaBC,coaBC,coaBC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0769,unique_1to1,BTH_RS16130,lspA,signal peptidase II,lspA,lspA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0770,unique_1to1,BTH_RS16135,ileS,isoleucine--tRNA ligase,ileS,ileS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0771,unique_1to1,BTH_RS16140,,bifunctional riboflavin kinase/FAD synthetase,group_1975,group_1977,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0780,unique_1to1,BTH_RS16185,rpmB,50S ribosomal protein L28,rpmB,rpmB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0821,unique_1to1,BTH_RS16385,lptG,LPS export ABC transporter permease LptG,lptG,lptG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0822,unique_1to1,BTH_RS16390,lptF,LPS export ABC transporter permease LptF,lptF,lptF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0824,unique_1to1,BTH_RS16400,,DNA polymerase III subunit chi,group_4751,group_4738,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0827,unique_1to1,BTH_RS16415,ilvD,dihydroxy-acid dehydratase,ilvD,ilvD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0829,unique_1to1,BTH_RS16425,lgt,prolipoprotein diacylglyceryl transferase,lgt,lgt,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0848,unique_1to1,BTH_RS16520,panC,pantoate--beta-alanine ligase,panC,panC,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I0860,unique_1to1,BTH_RS16580,dcd,dCTP deaminase,dcd,dcd,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0864,unique_1to1,BTH_RS16600,argH,argininosuccinate lyase,argH,argH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0872,unique_1to1,BTH_RS16645,hemC,hydroxymethylbilane synthase,hemC,hemC,True,Common,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I0878,unique_1to1,BTH_RS16675,ppa,inorganic diphosphatase,ppa,ppa,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0882,unique_1to1,BTH_RS16695,,NAD+ synthase,group_509,group_508,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I0984,unique_1to1,BTH_RS17230,dnaE,DNA polymerase III subunit alpha,dnaE,dnaE,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I0985,unique_1to1,BTH_RS17235,msbA,lipid A export permease/ATP-binding protein MsbA,msbA,msbA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1012,unique_1to1,BTH_RS17360,,nicotinate-nucleotide adenylyltransferase,group_5019,group_4994,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1013,unique_1to1,BTH_RS17365,hemF,oxygen-dependent coproporphyrinogen oxidase,hemF,hemF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1047,unique_1to1,BTH_RS17555,ilvC,ketol-acid reductoisomerase,ilvC,ilvC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1048,unique_1to1,BTH_RS17560,,phosphatidylserine decarboxylase,group_3319,group_3323,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1049,unique_1to1,BTH_RS17565,pssA,CDP-diacylglycerol--serine O-phosphatidyltransferase,pssA,pssA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1055,unique_1to1,BTH_RS17595,rpsO,30S ribosomal protein S15,rpsO,rpsO,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1056,unique_1to1,BTH_RS17600,pnp,polyribonucleotide nucleotidyltransferase,pnp,pnp,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1058,unique_1to1,BTH_RS17610,tpiA,triose-phosphate isomerase,tpiA,tpiA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1059,unique_1to1,BTH_RS17615,secG,preprotein translocase subunit SecG,secG,secG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1061,unique_1to1,BTH_RS17625,,NADH-quinone oxidoreductase subunit A,group_7956,group_7846,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I1062,unique_1to1,BTH_RS17630,,NuoB/complex I 20 kDa subunit family protein,group_8265,group_8115,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1063,unique_1to1,BTH_RS17635,,NADH-quinone oxidoreductase subunit C,group_3523,group_3527,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1064,unique_1to1,BTH_RS17640,,NADH-quinone oxidoreductase subunit D,group_1157,group_1157,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1065,unique_1to1,BTH_RS17645,nuoE,NADH-quinone oxidoreductase subunit NuoE,nuoE,nuoE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1066,unique_1to1,BTH_RS17650,nuoF,NADH-quinone oxidoreductase subunit NuoF,nuoF,nuoF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1067,unique_1to1,BTH_RS17655,nuoG,NADH-quinone oxidoreductase subunit NuoG,nuoG,nuoG,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1068,unique_1to1,BTH_RS17660,nuoH,NADH-quinone oxidoreductase subunit NuoH,nuoH,nuoH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1069,unique_1to1,BTH_RS17665,nuoI,NADH-quinone oxidoreductase subunit NuoI,nuoI,nuoI,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1070,unique_1to1,BTH_RS17670,,NADH-quinone oxidoreductase subunit J,group_3291,group_3295,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1071,unique_1to1,BTH_RS17675,nuoK,NADH-quinone oxidoreductase subunit NuoK,nuoK,nuoK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1072,unique_1to1,BTH_RS17680,nuoL,NADH-quinone oxidoreductase subunit L,nuoL,nuoL,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I1073,unique_1to1,BTH_RS17685,,NADH-quinone oxidoreductase subunit M,group_731,group_730,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1074,unique_1to1,BTH_RS17690,nuoN,NADH-quinone oxidoreductase subunit NuoN,nuoN,nuoN,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1108,unique_1to1,BTH_RS17860,coq7,"2-polyprenyl-3-methyl-6-methoxy-1,4-benzoquinone monooxygenase",coq7,coq7,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1110,unique_1to1,BTH_RS17870,rsmH,16S rRNA (cytosine(1402)-N(4))-methyltransferase RsmH,rsmH,rsmH,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1111,unique_1to1,BTH_RS17875,ftsL,cell division protein FtsL,ftsL,ftsL,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1112,unique_1to1,BTH_RS17880,,"peptidoglycan D,D-transpeptidase FtsI family protein",group_382,group_380,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1113,unique_1to1,BTH_RS17885,,"UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2,6-diaminopimelate ligase",group_668,group_667,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1114,unique_1to1,BTH_RS17890,murF,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,murF,murF,True,G_gained,Refuted_by_D,58.0,2.0,0.0,False,False
+BTH_I1115,unique_1to1,BTH_RS17895,mraY,phospho-N-acetylmuramoyl-pentapeptide-transferase,mraY,mraY,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1116,unique_1to1,BTH_RS17900,murD,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,murD,murD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1117,unique_1to1,BTH_RS17905,ftsW,putative lipid II flippase FtsW,ftsW,ftsW,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1118,unique_1to1,BTH_RS17910,murG,undecaprenyldiphospho-muramoylpentapeptide beta-N-acetylglucosaminyltransferase,murG,murG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1119,unique_1to1,BTH_RS17915,murC,UDP-N-acetylmuramate--L-alanine ligase,murC,murC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1120,unique_1to1,BTH_RS17920,,D-alanine--D-alanine ligase,group_2190,group_2193,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1121,unique_1to1,BTH_RS17925,,cell division protein FtsQ/DivIB,group_2905,group_2910,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1122,unique_1to1,BTH_RS17930,ftsA,cell division protein FtsA,ftsA,ftsA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1123,unique_1to1,BTH_RS17935,ftsZ,cell division protein FtsZ,ftsZ,ftsZ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1125,unique_1to1,BTH_RS17950,lpxC,UDP-3-O-acyl-N-acetylglucosamine deacetylase,lpxC,lpxC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1127,unique_1to1,BTH_RS17960,secA,preprotein translocase subunit SecA,secA,secA,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1133,unique_1to1,BTH_RS17990,coaE,dephospho-CoA kinase,coaE,coaE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1139,unique_1to1,BTH_RS18020,,polyprenyl synthetase family protein,group_1976,group_1978,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1140,unique_1to1,BTH_RS18030,rplU,50S ribosomal protein L21,rplU,rplU,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1141,unique_1to1,BTH_RS18035,rpmA,50S ribosomal protein L27,rpmA,rpmA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1142,unique_1to1,BTH_RS18040,cgtA,Obg family GTPase CgtA,cgtA,cgtA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1143,unique_1to1,BTH_RS18045,proB,glutamate 5-kinase,proB,proB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1146,unique_1to1,BTH_RS18060,,proline--tRNA ligase,group_467,group_465,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1149,unique_1to1,BTH_RS18075,ffh,signal recognition particle protein,ffh,ffh,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1153,unique_1to1,BTH_RS18095,,ribonucleoside-diphosphate reductase subunit alpha,group_83,group_82,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1154,unique_1to1,BTH_RS18100,,ribonucleotide-diphosphate reductase subunit beta,group_1259,group_1259,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1162,unique_1to1,BTH_RS18135,accC,acetyl-CoA carboxylase biotin carboxylase subunit,accC,accC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1163,unique_1to1,BTH_RS18140,accB,acetyl-CoA carboxylase biotin carboxyl carrier protein,accB,accB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1164,unique_1to1,BTH_RS18145,aroQ,type II 3-dehydroquinate dehydratase,group_4363,group_4356,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1170,unique_1to1,BTH_RS18170,,ribonuclease catalytic domain-containing protein,group_267,group_265,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1187,unique_1to1,BTH_RS18250,,phosphatidylglycerophosphatase A family protein,group_3546,group_3550,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1188,unique_1to1,BTH_RS18255,thiL,thiamine-phosphate kinase,thiL,thiL,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1195,unique_1to1,BTH_RS18295,tkt,transketolase,tkt,tkt,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1206,unique_1to1,BTH_RS18345,fur,ferric iron uptake transcriptional regulator,fur,fur,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1208,unique_1to1,BTH_RS18355,dapB,4-hydroxy-tetrahydrodipicolinate reductase,dapB,dapB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1211,unique_1to1,BTH_RS18370,leuS,leucine--tRNA ligase,leuS,leuS,True,G_gained,Refuted_by_D,58.0,2.0,0.0,False,False
+BTH_I1213,unique_1to1,BTH_RS18380,holA,DNA polymerase III subunit delta,holA,holA,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1214,unique_1to1,BTH_RS18385,,glutamate-5-semialdehyde dehydrogenase,group_6299,group_6242,True,Common,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I1215,unique_1to1,BTH_RS18390,,CopD family protein,group_4684,group_4673,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1218,unique_1to1,BTH_RS18405,eda,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,eda,eda,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1221,unique_1to1,BTH_RS18420,purB,adenylosuccinate lyase,purB,purB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1224,unique_1to1,BTH_RS18435,,Glu/Leu/Phe/Val family dehydrogenase,group_1040,group_1041,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1233,unique_1to1,BTH_RS18480,rplM,50S ribosomal protein L13,rplM,rplM,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1234,unique_1to1,BTH_RS18485,rpsI,30S ribosomal protein S9,rpsI,rpsI,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1235,unique_1to1,BTH_RS18490,erpA,iron-sulfur cluster insertion protein ErpA,erpA,erpA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1253,unique_1to1,BTH_RS18575,,UbiH/UbiF/VisC/COQ6 family ubiquinone biosynthesis hydroxylase,group_1332,group_1333,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1257,unique_1to1,BTH_RS18595,mnmA,tRNA 2-thiouridine(34) synthase MnmA,mnmA,mnmA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1275,unique_1to1,BTH_RS18695,secF,protein translocase subunit SecF,secF,secF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1276,unique_1to1,BTH_RS18700,secD,protein translocase subunit SecD,secD,secD,True,G_gained,Unresolved_U,59.0,0.0,1.0,True,False
+BTH_I1277,unique_1to1,BTH_RS18705,yajC,preprotein translocase subunit YajC,yajC,yajC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1286,unique_1to1,BTH_RS18755,ubiA,4-hydroxybenzoate octaprenyltransferase,ubiA,ubiA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1287,unique_1to1,BTH_RS18760,proC,pyrroline-5-carboxylate reductase,proC,proC,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1301,unique_1to1,BTH_RS18830,,NAD kinase,group_2360,group_2364,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1303,unique_1to1,BTH_RS18840,hemH,ferrochelatase,hemH,hemH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1306,unique_1to1,BTH_RS18850,grpE,nucleotide exchange factor GrpE,grpE,grpE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1308,unique_1to1,BTH_RS18860,dnaK,molecular chaperone DnaK,dnaK,dnaK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1309,unique_1to1,BTH_RS18865,dnaJ,molecular chaperone DnaJ,dnaJ,dnaJ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1311,unique_1to1,BTH_RS18875,panB,3-methyl-2-oxobutanoate hydroxymethyltransferase,panB,panB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1313,unique_1to1,BTH_RS18885,folK,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase,folK,folK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1379,unique_1to1,BTH_RS19220,glyA,serine hydroxymethyltransferase,glyA,glyA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1457,unique_1to1,BTH_RS19635,groES,co-chaperone GroES,groES,groES,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1458,unique_1to1,BTH_RS19640,groL,chaperonin GroEL,groL,groL,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1463,unique_1to1,BTH_RS19665,ruvX,Holliday junction resolvase RuvX,ruvX,ruvX,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1489,unique_1to1,BTH_RS19795,,phosphomannomutase/phosphoglucomutase,group_842,group_840,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1490,unique_1to1,BTH_RS19800,waaC,lipopolysaccharide heptosyltransferase I,waaC,waaC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1492,unique_1to1,BTH_RS19810,waaA,lipid IV(A) 3-deoxy-D-manno-octulosonic acid transferase,waaA,waaA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1529,unique_1to1,BTH_RS20010,nusB,transcription antitermination factor NusB,nusB,nusB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1541,unique_1to1,BTH_RS20065,,riboflavin synthase,group_6280,group_6223,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1542,unique_1to1,BTH_RS20070,ribD,bifunctional diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase RibD,group_1488,group_1490,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1543,unique_1to1,BTH_RS20075,hemL,"glutamate-1-semialdehyde 2,1-aminomutase",,,False,absent_in_Panaroo_off,,,,,False,False
+BTH_I1560,unique_1to1,BTH_RS20160,trxB,thioredoxin-disulfide reductase,trxB,trxB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1562,unique_1to1,BTH_RS20170,lolA,outer membrane lipoprotein chaperone LolA,lolA,lolA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1565,unique_1to1,BTH_RS20185,serS,serine--tRNA ligase,serS,serS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1571,unique_1to1,BTH_RS20215,minE,cell division topological specificity factor MinE,minE,minE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1586,unique_1to1,BTH_RS20300,gmk,guanylate kinase,gmk,gmk,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1587,unique_1to1,BTH_RS20305,rpoZ,DNA-directed RNA polymerase subunit omega,rpoZ,rpoZ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1588,unique_1to1,BTH_RS20310,,RelA/SpoT family protein,group_163,group_163,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1604,unique_1to1,BTH_RS20390,,class 1 fructose-bisphosphatase,group_1882,group_1884,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1630,unique_1to1,BTH_RS20515,ubiG,bifunctional 2-polyprenyl-6-hydroxyphenol methylase/3-demethylubiquinol 3-O-methyltransferase UbiG,ubiG,ubiG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1632,unique_1to1,BTH_RS20525,gyrA,DNA gyrase subunit A,gyrA,gyrA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1633,unique_1to1,BTH_RS20530,,DUF2059 domain-containing protein,group_3547,group_3551,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1637,unique_1to1,BTH_RS20550,cmK,cytidylate kinase CmK,cmK,cmK,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1638,unique_1to1,BTH_RS20555,rpsA,30S ribosomal protein S1,rpsA,rpsA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1641,unique_1to1,BTH_RS20570,lapB,lipopolysaccharide assembly protein LapB,lapB,lapB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1642,unique_1to1,BTH_RS20575,,UDP-glucose dehydrogenase family protein,group_873,group_873,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1653,unique_1to1,BTH_RS20635,,electron transfer flavoprotein subunit beta/FixA family protein,group_2916,group_2921,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1654,unique_1to1,BTH_RS20640,,electron transfer flavoprotein subunit alpha/FixB family protein,group_2205,group_2208,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1661,unique_1to1,BTH_RS20675,rpsP,30S ribosomal protein S16,rpsP,rpsP,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1662,unique_1to1,BTH_RS20680,rimM,ribosome maturation factor RimM,rimM,rimM,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1663,unique_1to1,BTH_RS20685,trmD,tRNA (guanosine(37)-N1)-methyltransferase TrmD,trmD,trmD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1664,unique_1to1,BTH_RS20690,rplS,50S ribosomal protein L19,rplS,rplS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1680,unique_1to1,BTH_RS20770,,thymidylate synthase,group_2056,group_2059,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1696,unique_1to1,BTH_RS20855,,ferredoxin family protein,group_8131,group_7987,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1699,unique_1to1,BTH_RS20870,,sodium:proton antiporter,group_832,group_830,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1715,unique_1to1,BTH_RS20950,rpmF,50S ribosomal protein L32,rpmF,rpmF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1716,unique_1to1,BTH_RS20955,plsX,phosphate acyltransferase PlsX,plsX,plsX,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I1717,unique_1to1,BTH_RS20960,,beta-ketoacyl-ACP synthase III,group_1994,group_1996,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1718,unique_1to1,BTH_RS20965,fabD,ACP S-malonyltransferase,fabD,fabD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1719,unique_1to1,BTH_RS20970,fabG,3-oxoacyl-ACP reductase FabG,fabG,fabG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1720,unique_1to1,BTH_RS20975,acpP,acyl carrier protein,acpP,acpP,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1721,unique_1to1,BTH_RS20980,fabF,beta-ketoacyl-ACP synthase II,fabF,fabF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1729,unique_1to1,BTH_RS21020,lepB,signal peptidase I,lepB,lepB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1731,unique_1to1,BTH_RS21030,era,GTPase Era,era,era,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1733,unique_1to1,BTH_RS21040,pdxJ,pyridoxine 5'-phosphate synthase,pdxJ,pdxJ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1737,unique_1to1,BTH_RS21060,efp,elongation factor P,efp,efp,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1740,unique_1to1,BTH_RS21075,pgsA,CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase,pgsA,pgsA,True,G_gained,Refuted_by_D,59.0,1.0,0.0,True,True
+BTH_I1844,unique_1to1,BTH_RS21625,glnA,type I glutamate--ammonia ligase,glnA,glnA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1861,unique_1to1,BTH_RS21720,folD,bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase FolD,folD,folD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1864,unique_1to1,BTH_RS21735,aceE,"pyruvate dehydrogenase (acetyl-transferring), homodimeric type",aceE,aceE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1874,unique_1to1,BTH_RS21785,iscR,Fe-S cluster assembly transcriptional regulator IscR,iscR,iscR,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1875,unique_1to1,BTH_RS21790,,IscS subfamily cysteine desulfurase,group_1235,group_1235,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1876,unique_1to1,BTH_RS21795,iscU,Fe-S cluster assembly scaffold IscU,iscU,iscU,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1877,unique_1to1,BTH_RS21800,iscA,iron-sulfur cluster assembly protein IscA,iscA,iscA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1878,unique_1to1,BTH_RS21805,hscB,Fe-S protein assembly co-chaperone HscB,hscB,hscB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1879,unique_1to1,BTH_RS21810,hscA,Fe-S protein assembly chaperone HscA,hscA,hscA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1883,unique_1to1,BTH_RS21830,lysS,lysine--tRNA ligase,lysS,lysS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1887,unique_1to1,BTH_RS21860,,lipoprotein-releasing ABC transporter permease subunit,group_1159,group_1159,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1892,unique_1to1,BTH_RS21885,,CTP synthase,group_540,group_538,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1893,unique_1to1,BTH_RS21890,kdsA,3-deoxy-8-phosphooctulonate synthase,kdsA,kdsA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1934,unique_1to1,BTH_RS22100,,inositol monophosphatase family protein,group_2711,group_2715,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1937,unique_1to1,BTH_RS22120,,"UDP-2,3-diacylglucosamine diphosphatase",group_2718,group_2722,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1941,unique_1to1,BTH_RS22140,cysS,cysteine--tRNA ligase,cysS,cysS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1944,unique_1to1,BTH_RS22155,tilS,tRNA lysidine(34) synthetase TilS,tilS,tilS,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I1945,unique_1to1,BTH_RS22160,,aspartate kinase,group_1166,group_1166,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1977,unique_1to1,BTH_RS22320,fabI,enoyl-ACP reductase FabI,fabI,fabI,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I1984,unique_1to1,BTH_RS22355,gltX,glutamate--tRNA ligase,gltX,gltX,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2001,unique_1to1,BTH_RS22440,tsaB,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB,tsaB,tsaB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2003,unique_1to1,BTH_RS34610,,uracil-DNA glycosylase,group_6341,group_6284,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I2006,unique_1to1,BTH_RS22465,lplT,lysophospholipid transporter LplT,lplT,lplT,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2014,unique_1to1,BTH_RS22505,dapE,succinyl-diaminopimelate desuccinylase,dapE,dapE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2019,unique_1to1,BTH_RS22530,smc,chromosome segregation protein SMC,smc,smc,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2022,unique_1to1,BTH_RS22545,ligA,NAD-dependent DNA ligase LigA,ligA,ligA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2027,unique_1to1,BTH_RS22570,rpsB,30S ribosomal protein S2,rpsB,rpsB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2028,unique_1to1,BTH_RS22575,tsf,translation elongation factor Ts,tsf,tsf,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2029,unique_1to1,BTH_RS22580,pyrH,UMP kinase,pyrH,pyrH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2030,unique_1to1,BTH_RS22585,frr,ribosome recycling factor,frr,frr,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2031,unique_1to1,BTH_RS22590,uppS,polyprenyl diphosphate synthase,uppS,uppS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2032,unique_1to1,BTH_RS22595,,phosphatidate cytidylyltransferase,group_2633,group_2637,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2033,unique_1to1,BTH_RS22600,,1-deoxy-D-xylulose-5-phosphate reductoisomerase,group_1324,group_1325,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2035,unique_1to1,BTH_RS22610,bamA,outer membrane protein assembly factor BamA,bamA,bamA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2036,unique_1to1,BTH_RS22615,,OmpH family outer membrane protein,group_3878,group_3878,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2037,unique_1to1,BTH_RS22620,lpxD,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,lpxD,lpxD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2038,unique_1to1,BTH_RS22625,fabZ,3-hydroxyacyl-ACP dehydratase FabZ,fabZ,fabZ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2039,unique_1to1,BTH_RS22630,lpxA,acyl-ACP--UDP-N-acetylglucosamine O-acyltransferase,lpxA,lpxA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2040,unique_1to1,BTH_RS22635,lpxB,lipid-A-disaccharide synthase,lpxB,lpxB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2056,unique_1to1,BTH_RS22715,guaB,IMP dehydrogenase,guaB,guaB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2057,unique_1to1,BTH_RS22720,,hypothetical protein,group_3443,group_3448,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2058,unique_1to1,BTH_RS22725,guaA,glutamine-hydrolyzing GMP synthase,guaA,guaA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2062,unique_1to1,BTH_RS22745,tadA,tRNA adenosine(34) deaminase TadA,tadA,tadA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2089,unique_1to1,BTH_RS22880,ispD,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,ispD,ispD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2090,unique_1to1,BTH_RS22885,ispF,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",ispF,ispF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2138,unique_1to1,BTH_RS23110,,septation protein A,group_3778,group_3780,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2152,unique_1to1,BTH_RS23185,,YgfZ/GcvT domain-containing protein,group_1768,group_1771,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2154,unique_1to1,BTH_RS23195,tmk,dTMP kinase,tmk,tmk,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2155,unique_1to1,BTH_RS23200,,DNA polymerase III subunit delta',group_1810,group_1813,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2179,unique_1to1,BTH_RS23305,rpsF,30S ribosomal protein S6,rpsF,rpsF,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2180,unique_1to1,BTH_RS23310,priB,primosomal replication protein N,priB,priB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2181,unique_1to1,BTH_RS23315,rpsR,30S ribosomal protein S18,rpsR,rpsR,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2183,unique_1to1,BTH_RS23325,,replicative DNA helicase,group_912,group_912,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2189,unique_1to1,BTH_RS23355,,polysaccharide deacetylase family protein,group_2384,group_2388,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2190,unique_1to1,BTH_RS23360,,bifunctional UDP-4-keto-pentose/UDP-xylose synthase,group_1729,group_1732,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2191,unique_1to1,BTH_RS23365,,formyltransferase,group_2154,group_2157,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2192,unique_1to1,BTH_RS23370,,glycosyltransferase,group_1918,group_1920,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2193,unique_1to1,BTH_RS23375,,DegT/DnrJ/EryC1/StrS family aminotransferase,group_1439,group_1441,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I2194,unique_1to1,BTH_RS23380,,SMR family transporter,group_5183,group_5156,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2195,unique_1to1,BTH_RS23385,,glycosyltransferase family 39 protein,group_491,group_490,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2198,unique_1to1,BTH_RS23400,,homoserine dehydrogenase,group_992,group_992,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2199,unique_1to1,BTH_RS23405,thrC,threonine synthase,thrC,thrC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2212,unique_1to1,BTH_RS23470,,ArnT family glycosyltransferase,group_459,group_457,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2213,unique_1to1,BTH_RS23475,,type B 50S ribosomal protein L31,group_6561,group_6504,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2217,unique_1to1,BTH_RS23495,rho,transcription termination factor Rho,rho,rho,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2219,unique_1to1,BTH_RS23510,,DNA polymerase III subunit gamma/tau,dnaX,dnaX,True,Neither_in_M,,,,,False,False
+BTH_I2231,unique_1to1,BTH_RS23570,ndk,nucleoside-diphosphate kinase,ndk,ndk,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2234,unique_1to1,BTH_RS23585,ispG,flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase,ispG,ispG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2235,unique_1to1,BTH_RS23590,hisS,histidine--tRNA ligase,hisS,hisS,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2237,unique_1to1,BTH_RS23600,bamB,outer membrane protein assembly factor BamB,bamB,bamB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2238,unique_1to1,BTH_RS23605,der,ribosome biogenesis GTPase Der,der,der,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2245,unique_1to1,BTH_RS23640,,adenylosuccinate synthase,group_965,group_965,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2252,unique_1to1,BTH_RS23675,,outer membrane protein assembly factor BamD,group_2623,group_2627,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2419,unique_1to1,BTH_RS24550,,cyclic peptide export ABC transporter,group_507,group_506,True,Neither_in_M,,,,,False,False
+BTH_I2429,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_I2437a,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_I2442,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_I2444,unique_1to1,BTH_RS24665,,multidrug efflux RND transporter permease subunit,group_66,group_65,True,Neither_in_M,,,,,False,False
+BTH_I2445,unique_1to1,BTH_RS24670,,MexX/AxyX family multidrug efflux RND transporter periplasmic adaptor subunit,group_1309,group_1310,True,Neither_in_M,,,,,False,False
+BTH_I2458,unique_1to1,BTH_RS24735,,CpaD family pilus assembly lipoprotein,group_4730,group_4718,True,Neither_in_M,,,,,False,False
+BTH_I2481,unique_1to1,BTH_RS24850,lexA,transcriptional repressor LexA,lexA,lexA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2516,unique_1to1,BTH_RS25035,rpiA,ribose-5-phosphate isomerase RpiA,rpiA,rpiA,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I2554,unique_1to1,BTH_RS25225,lpdA,dihydrolipoyl dehydrogenase,group_6009,group_5956,True,Common,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I2555,unique_1to1,BTH_RS25230,odhB,2-oxoglutarate dehydrogenase complex dihydrolipoyllysine-residue succinyltransferase,odhB,odhB,True,G_gained,Refuted_by_D,56.0,1.0,3.0,False,False
+BTH_I2556,unique_1to1,BTH_RS25235,,2-oxoglutarate dehydrogenase E1 component,group_93,group_92,True,NearBoundary_Nm1,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I2564,unique_1to1,BTH_RS25275,infB,translation initiation factor IF-2,infB,infB,True,Neither_in_M,,,,,False,False
+BTH_I2565,unique_1to1,BTH_RS25280,nusA,transcription termination factor NusA,nusA,nusA,True,NearBoundary_Nm1,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I2566,unique_1to1,BTH_RS25285,rimP,ribosome maturation factor RimP,rimP,rimP,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I2710,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_I2711,unique_1to1,BTH_RS26035,,hypothetical protein,group_4198,group_4195,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2774,unique_1to1,BTH_RS26350,glmM,phosphoglucosamine mutase,glmM,glmM,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2776,unique_1to1,BTH_RS26360,ftsH,ATP-dependent zinc metalloprotease FtsH,group_351,group_350,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I2777,unique_1to1,BTH_RS26365,,RlmE family RNA methyltransferase,group_3257,group_3261,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2781,unique_1to1,BTH_RS26385,carB,carbamoyl-phosphate synthase large subunit,carB,carB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2783,unique_1to1,BTH_RS26395,carA,glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit,carA,carA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2789,unique_1to1,BTH_RS26425,,class I SAM-dependent methyltransferase,group_2666,group_2670,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2790,unique_1to1,BTH_RS26430,rnhA,ribonuclease HI,rnhA,rnhA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2791,unique_1to1,BTH_RS26435,dnaQ,DNA polymerase III subunit epsilon,dnaQ,dnaQ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2914,unique_1to1,BTH_RS27050,,uracil-DNA glycosylase,group_6454,group_6397,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2929,unique_1to1,BTH_RS27135,hemA,glutamyl-tRNA reductase,hemA,hemA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I2930,unique_1to1,BTH_RS27140,prfA,peptide chain release factor 1,prfA,prfA,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I2974,unique_1to1,BTH_RS27350,,glutathione S-transferase N-terminal domain-containing protein,group_3486,group_3491,True,G_gained,Refuted_by_D,58.0,2.0,0.0,False,False
+BTH_I3005,unique_1to1,BTH_RS34085,thiE,thiamine phosphate synthase,thiE,thiE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3037,unique_1to1,BTH_RS27670,yihA,ribosome biogenesis GTP-binding protein YihA/YsxC,yihA,yihA,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3041,unique_1to1,BTH_RS27690,rplQ,50S ribosomal protein L17,rplQ,rplQ,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3042,unique_1to1,BTH_RS27695,,DNA-directed RNA polymerase subunit alpha,group_2037,group_2040,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3043,unique_1to1,BTH_RS27700,rpsD,30S ribosomal protein S4,rpsD,rpsD,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3044,unique_1to1,BTH_RS27705,rpsK,30S ribosomal protein S11,rpsK,rpsK,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3045,unique_1to1,BTH_RS27710,rpsM,30S ribosomal protein S13,rpsM,rpsM,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3046,unique_1to1,BTH_RS27715,rpmJ,50S ribosomal protein L36,rpmJ,rpmJ,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3047,unique_1to1,BTH_RS27720,infA,translation initiation factor IF-1,group_8305,group_8149,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3048,unique_1to1,BTH_RS27725,secY,preprotein translocase subunit SecY,secY,secY,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3049,unique_1to1,BTH_RS27730,rplO,50S ribosomal protein L15,rplO,rplO,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3050,unique_1to1,BTH_RS27735,rpmD,50S ribosomal protein L30,rpmD,rpmD,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3051,unique_1to1,BTH_RS27740,rpsE,30S ribosomal protein S5,rpsE,rpsE,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3052,unique_1to1,BTH_RS27745,rplR,50S ribosomal protein L18,rplR,rplR,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3053,unique_1to1,BTH_RS27750,rplF,50S ribosomal protein L6,rplF,rplF,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3054,unique_1to1,BTH_RS27755,rpsH,30S ribosomal protein S8,rpsH,rpsH,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3056,unique_1to1,BTH_RS27765,rplE,50S ribosomal protein L5,rplE,rplE,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3057,unique_1to1,BTH_RS27770,rplX,50S ribosomal protein L24,rplX,rplX,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3058,unique_1to1,BTH_RS27775,rplN,50S ribosomal protein L14,rplN,rplN,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3060,unique_1to1,BTH_RS27785,rpmC,50S ribosomal protein L29,rpmC,rpmC,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3061,unique_1to1,BTH_RS27790,rplP,50S ribosomal protein L16,rplP,rplP,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3062,unique_1to1,BTH_RS27795,rpsC,30S ribosomal protein S3,rpsC,rpsC,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3064,unique_1to1,BTH_RS27805,rpsS,30S ribosomal protein S19,rpsS,rpsS,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3065,unique_1to1,BTH_RS27810,rplB,50S ribosomal protein L2,rplB,rplB,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3066,unique_1to1,BTH_RS27815,rplW,50S ribosomal protein L23,rplW,rplW,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3067,unique_1to1,BTH_RS27820,rplD,50S ribosomal protein L4,rplD,rplD,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3068,unique_1to1,BTH_RS27825,rplC,50S ribosomal protein L3,rplC,rplC,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3069,unique_1to1,BTH_RS27830,rpsJ,30S ribosomal protein S10,rpsJ,rpsJ,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3072,unique_1to1,BTH_RS27845,rpsG,30S ribosomal protein S7,rpsG,rpsG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3073,unique_1to1,BTH_RS27850,rpsL,30S ribosomal protein S12,rpsL,rpsL,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3075,unique_1to1,BTH_RS27860,rpoC,DNA-directed RNA polymerase subunit beta',rpoC,rpoC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3076,unique_1to1,BTH_RS27865,rpoB,DNA-directed RNA polymerase subunit beta,rpoB,rpoB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3077,unique_1to1,BTH_RS27870,rplL,50S ribosomal protein L7/L12,rplL,rplL,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3078,unique_1to1,BTH_RS27875,rplJ,50S ribosomal protein L10,rplJ,rplJ,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3079,unique_1to1,BTH_RS27880,rplA,50S ribosomal protein L1,rplA,rplA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3080,unique_1to1,BTH_RS27885,rplK,50S ribosomal protein L11,rplK,rplK,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3081,unique_1to1,BTH_RS27890,nusG,transcription termination/antitermination protein NusG,nusG,nusG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3082,unique_1to1,BTH_RS27895,secE,preprotein translocase subunit SecE,group_4290,group_4284,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3195,unique_1to1,BTH_RS28460,rpsU,30S ribosomal protein S21,rpsU,rpsU,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I3235,unique_1to1,BTH_RS28665,yidC,membrane protein insertase YidC,yidC,yidC,True,NearBoundary_Nm1,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3238,unique_1to1,BTH_RS28680,rpmH,50S ribosomal protein L34,rpmH,rpmH,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3239,unique_1to1,BTH_RS28685,dnaA,chromosomal replication initiator protein DnaA,dnaA,dnaA,True,G_gained,Unresolved_U,51.0,0.0,9.0,True,False
+BTH_I3240,unique_1to1,BTH_RS28690,dnaN,DNA polymerase III subunit beta,dnaN,dnaN,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3241,unique_1to1,BTH_RS28695,gyrB,DNA topoisomerase (ATP-hydrolyzing) subunit B,gyrB,gyrB,True,G_gained,Refuted_by_D,59.0,1.0,0.0,True,False
+BTH_I3303,unique_1to1,BTH_RS28990,,primosomal protein N',group_5835,group_5791,True,Common,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_I3304,unique_1to1,BTH_RS28995,hemE,uroporphyrinogen decarboxylase,hemE,hemE,True,G_gained,Refuted_by_D,59.0,1.0,0.0,False,False
+BTH_I3308,unique_1to1,BTH_RS29015,atpD,F0F1 ATP synthase subunit beta,group_888,group_888,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3309,unique_1to1,BTH_RS29020,atpG,F0F1 ATP synthase subunit gamma,atpG,atpG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3310,unique_1to1,BTH_RS29025,atpA,F0F1 ATP synthase subunit alpha,atpA,atpA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3311,unique_1to1,BTH_RS29030,,F0F1 ATP synthase subunit delta,group_3736,group_3737,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3312,unique_1to1,BTH_RS29035,,F0F1 ATP synthase subunit B,group_4171,group_4169,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3313,unique_1to1,BTH_RS29040,atpE,F0F1 ATP synthase subunit C,atpE,atpE,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3314,unique_1to1,BTH_RS29045,atpB,F0F1 ATP synthase subunit A,atpB,atpB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3315,unique_1to1,BTH_RS29050,,ATP synthase subunit I,group_3780,group_3782,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_I3317,unique_1to1,BTH_RS29060,,ParB/RepB/Spo0J family partition protein,group_2416,group_2420,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0614,unique_1to1,BTH_RS03190,dxs,1-deoxy-D-xylulose-5-phosphate synthase,dxs,dxs,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0616,unique_1to1,BTH_RS03200,tsaD,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex transferase subunit TsaD,tsaD,tsaD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0620,unique_1to1,BTH_RS03220,dnaG,DNA primase,dnaG,dnaG,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0621,unique_1to1,BTH_RS03230,rpoD,RNA polymerase sigma factor RpoD,rpoD,rpoD,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_II0654,unique_1to1,BTH_RS03405,acnA,aconitate hydratase AcnA,acnA,acnA,True,G_gained,Unresolved_U,59.0,0.0,1.0,True,False
+BTH_II0656,unique_1to1,BTH_RS03415,,hypothetical protein,group_3851,group_3851,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0660,unique_1to1,BTH_RS03435,sdhC,"succinate dehydrogenase, cytochrome b556 subunit",sdhC,sdhC,True,G_gained,Intact_supported,60.0,0.0,0.0,True,False
+BTH_II0661,unique_1to1,BTH_RS03440,sdhD,"succinate dehydrogenase, hydrophobic membrane anchor protein",sdhD,sdhD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0662,unique_1to1,BTH_RS03445,sdhA,succinate dehydrogenase flavoprotein subunit,sdhA,sdhA,True,G_gained,Unresolved_U,59.0,0.0,1.0,False,False
+BTH_II0663,unique_1to1,BTH_RS03450,,succinate dehydrogenase iron-sulfur subunit,group_3112,group_3116,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0664,unique_1to1,BTH_RS03455,,succinate dehydrogenase assembly factor 2,group_8104,group_7962,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0665,unique_1to1,BTH_RS03460,gltA,citrate synthase,gltA,gltA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0675,unique_1to1,BTH_RS03520,asd,aspartate-semialdehyde dehydrogenase,asd,asd,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0682,unique_1to1,BTH_RS03555,accD,"acetyl-CoA carboxylase, carboxyltransferase subunit beta",accD,accD,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0683,unique_1to1,BTH_RS03560,folC,bifunctional tetrahydrofolate synthase/dihydrofolate synthase,folC,folC,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0728,unique_1to1,BTH_RS03795,,SCO family protein,group_3530,group_3534,True,Neither_in_M,,,,,False,False
+BTH_II0734,unique_1to1,BTH_RS03825,,hypothetical protein,group_4890,group_4870,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0748,unique_1to1,BTH_RS03895,,type III secretion protein HrpB2,group_4763,group_4750,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0780,unique_1to1,BTH_RS04060,,hypothetical protein,group_8268,group_8119,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0867,unique_1to1,BTH_RS04500,tssE,type VI secretion system baseplate subunit TssE,group_4092,group_4090,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II0879,unique_1to1,BTH_RS04560,,SCO family protein,group_3413,group_3417,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1019,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1020,unique_1to1,BTH_RS35450,,hypothetical protein,group_7171,group_7115,True,Neither_in_M,,,,,False,False
+BTH_II1024,unique_1to1,BTH_RS05295,,hypothetical protein,group_7054,group_6997,True,Neither_in_M,,,,,False,False
+BTH_II1078,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1102,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1197,unique_1to1,BTH_RS06135,,"peptidoglycan D,D-transpeptidase FtsI family protein",group_5088,group_5062,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1355,unique_1to1,BTH_RS06940,,BrnA antitoxin family protein,group_6496,group_6439,True,Neither_in_M,,,,,False,False
+BTH_II1520,unique_1to1,BTH_RS07770,omp38,porin Omp38,omp38,omp38,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1585,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1648,unique_1to1,BTH_RS08435,,hypothetical protein,group_6123,group_6068,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1701,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1863,unique_1to1,BTH_RS09545,,electron transfer flavoprotein subunit alpha/FixB family protein,group_5005,group_4982,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1878,unmapped_in_E264_PGAP,,,,,,False,Unmapped,,,,,False,False
+BTH_II1898,unique_1to1,BTH_RS09715,,GPW/gp25 family protein,group_4432,group_4425,True,G_gained,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II1941,unique_1to1,BTH_RS09930,speB,agmatinase,speB,speB,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II2024,unique_1to1,BTH_RS10355,,energy transducer TonB,group_5883,group_5838,True,Neither_in_M,,,,,False,False
+BTH_II2025,unique_1to1,BTH_RS10360,,MotA/TolQ/ExbB proton channel family protein,group_4454,group_4451,True,Neither_in_M,,,,,False,False
+BTH_II2026,unique_1to1,BTH_RS10365,,ExbD/TolR family protein,group_4459,group_7700,True,Neither_in_M,,,,,False,False
+BTH_II2229,unique_1to1,BTH_RS11420,,isochorismatase family protein,group_4524,group_4515,True,Neither_in_M,,,,,False,False
+BTH_II2371,unique_1to1,BTH_RS12180,parA,ParA family partition ATPase,parA,parA,True,Common,Intact_supported,60.0,0.0,0.0,False,False
+BTH_II2372,unique_1to1,BTH_RS12185,,ParB/RepB/Spo0J family partition protein,group_1690,group_1692,True,Common,Intact_supported,60.0,0.0,0.0,False,False

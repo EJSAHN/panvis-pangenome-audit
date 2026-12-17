@@ -1,0 +1,43 @@
+metric_id,description,numerator,denominator,formatted,source_table
+T01,"10-species eligible clean RefSeq PanKB population (sampled 636 / 5,335)",636,5335,11.9%,Supplementary_Table_S6_PanKB_636_Genomes.csv
+T02,4-species 1:1 matched off-vs-default families (M_def / total components),37216,37792,98.5%,legacy_inputs/v9_universe2_whole_pangenome_core_transitions.csv
+T03,4-species strict 4-mode common matched intersection (M_common / M_def),37215,37216,100.00%,v9_2_mode_attribution_and_patch_only.csv
+T04,"Default strict-core additions G / destination strict core (C+G); 64,752 cells",1272,14053,9.1%,v9_2_syntenic_idu_families_census4.csv.gz
+T05,Default G relative to off core (G/C),1272,12781,10.0%,v9_2_syntenic_idu_families_census4.csv.gz
+T06,Default G intact in all species assemblies (primary),43,1272,3.4%,v9_2_syntenic_idu_families_census4.csv.gz
+T07,Default G with >=1 sequence-confirmed disruption D (primary),843,1272,66.3%,v9_2_syntenic_idu_families_census4.csv.gz
+T08,"Default G unresolved U (D=0, U>=1; primary)",386,1272,30.3%,v9_2_syntenic_idu_families_census4.csv.gz
+T09,Default G with one missing call in off (off = N-1),943,1272,74.1%,v9_2_syntenic_idu_families_census4.csv.gz
+T10,Default G with >=2 missing calls in off (off <= N-2),329,1272,25.9%,v9_2_syntenic_idu_families_census4.csv.gz
+T11,Default G any-copy intact sensitivity,64,1272,5.0%,v9_2_syntenic_idu_families_census4.csv.gz
+T12,Default G strict-edge-U intact sensitivity,34,1272,2.7%,v9_2_syntenic_idu_families_census4.csv.gz
+T13,Default G strict-bracketing-flanks intact sensitivity,19,1272,1.5%,v9_2_syntenic_idu_families_census4.csv.gz
+T14,"Common core C intact (primary, D=0; pre-existing annotation path)",12301,12781,96.2%,v9_2_syntenic_idu_families_census4.csv.gz
+T15,"Non-intact G (n=1,229) failing exclusively in newly refound cells",1117,1229,90.9%,v9_2_syntenic_idu_families_census4.csv.gz
+T16,"All default G (n=1,272) with all-evidence I >= N-1 (non-intact subset: 881/1,229)",924,1272,72.6%,v9_2_syntenic_idu_families_census4.csv.gz
+T17,Mode switch (default -> stock strict) D reduction on M_common (843 -> 119),724,843,85.9%,v9_2_mode_attribution_and_patch_only.csv
+T18,Patch only (stock -> patched strict) D reduction on M_common (119 -> 2),117,119,98.3%,v9_2_mode_attribution_and_patch_only.csv
+T19,Patch elimination of ALL frameshift/internal-stop D families (117 -> 0),117,117,100.0%,v9_4_mode_D_definitions.csv
+T20,Patch elimination of query-localized FS/internal-stop D subset (113 -> 0; +4 CDS-only),113,113,100.0%,v9_4_mode_D_definitions.csv
+T21,Patch I retention (patched strict I / stock strict I),29,33,87.9%,v9_2_mode_attribution_and_patch_only.csv
+T22,Patched strict remaining unresolved U share,26,57,45.6%,v9_2_mode_attribution_and_patch_only.csv
+T23,"Matched N-1 (n=2,037): Entered G D share",621,943,65.9%,v9_2_matched_Nminus1_comparison.csv
+T24,"Matched N-1 (n=2,037): Remained N-1 D share",253,1094,23.1%,v9_2_matched_Nminus1_comparison.csv
+T25,Matched N-1 (excl. PGAP overlap): Entered G vs Remained N-1 I share (0.96% vs 0.99%),9,937,0.96%,v9_2_matched_Nminus1_comparison.csv
+T26,Symmetric seq_only Common Core controls ext_I (0 ext_D; target 840/840 I),838,840,99.8%,v9_2_external_same_strain_locus_verification.csv.gz
+T27,Dual-role internal consistency: keys observed in both roles (107 G + 5 ctrl = 112; 0 conflicts),112,112,100.0%,v9_4_role_key_coverage.csv
+T28,Symmetric seq_only target D -> comparator D (all 229 directed; 86 matching coord summaries),86,229,37.6%,v9_2_recurrence_and_comparator_context.csv
+T29,Symmetric seq_only target D -> comparator D: one-missing families (off = N-1),0,108,0.0%,v9_2_recurrence_and_comparator_context.csv
+T30,Symmetric seq_only target D -> comparator D: multi-missing families (off <= N-2),86,121,71.1%,v9_2_recurrence_and_comparator_context.csv
+T31,"Outside-panel (B. thailandensis, N-1 remaining): 1 missing D->D",0,26,0.0%,v9_4_initial_occupancy_95_breakdown.csv
+T32,"Outside-panel (B. thailandensis, N-1 remaining): 2-3 missing (>=95% off) D->D (0 Tier A)",3,8,37.5%,v9_4_initial_occupancy_95_breakdown.csv
+T33,"Outside-panel (B. thailandensis, N-1 remaining): >=4 missing (<95% off) D->D",15,16,93.8%,v9_4_initial_occupancy_95_breakdown.csv
+T34,Share of all 86 repeated directed disruptions from families with <95% initial off occupancy,73,86,84.9%,v9_4_initial_occupancy_95_breakdown.csv
+T35,"Within-panel (N-2 remaining), comparator present in off: combined D->D (0/82 + 0/29)",0,111,0.0%,v9_4_comparator_context_counts.csv
+T36,"Within-panel (N-2 remaining), comparator missing in off: combined D->D (3/3 + 36/36)",39,39,100.0%,v9_4_comparator_context_counts.csv
+T37,Outside-panel sensitivity: shared 4 pairs multi-missing D->D (single-missing 0/26),7,12,58.3%,v9_4_comparator_context_counts.csv
+T38,Outside-panel sensitivity: excl. all internal G families multi-missing D->D (all Tier B),5,9,55.6%,v9_4_comparator_context_counts.csv
+T39,Reconciled Universe 1 (n=282): any-copy intact / D / U (11 / 184 / 87; main 4/190/88),184,282,65.2%,v9_4_universe1_G_linked.csv
+T40,Baugh 2013 candidate essential tags (406) entering default G,43,406,10.6%,v9_2_baugh2013_essentiality_crosswalk.csv
+T41,Paired 10-species PanKB cells off->default gained from Class 3 + Class 4 (self-contained ledger),832,851,97.8%,legacy_inputs/v8_five_pipeline_paired_locus_ledger.csv.gz
+T42,Reconciled S6 10-species genome manifest with NCBI Datasets v2 metadata (618 tech + 10 unk),628,636,98.7%,Supplementary_Table_S6_PanKB_636_Genomes.csv

@@ -1,6 +1,16 @@
-# PanVis — Reproducibility Repository
+# PanVis
 
-**Accompanying manuscript:** *Direct-DNA verification across six pangenome pipelines exposes cluster over-splitting, long-read frameshift confounding, and an ORF-validation bypass in Panaroo strict refinding*  
+## Core genome membership and coding integrity · v2.0.0
+
+**[What does the last missing call tell us about bacterial core-genome conservation?](PanVis_v9_4/README.md)**
+
+Start in [PanVis_v9_4](PanVis_v9_4/) for the analysis of the four complete bacterial panels, the ten-species comparison and the accompanying figures and supplementary tables. The [verification guide](PanVis_v9_4/README.md) describes what can be replayed from the archived tables and which inputs must be obtained separately.
+
+## Earlier analysis · v1.0.1
+
+The files at the repository root support the earlier study. Its original snapshot is available on [GitHub](https://github.com/EJSAHN/panvis-pangenome-audit/tree/v1.0.1) and [Zenodo](https://doi.org/10.5281/zenodo.24843280). For this release we replaced machine-specific paths in the earlier audit log with portable labels and refreshed its checksum and that of this README. The analysis values are unchanged.
+
+**Earlier manuscript** *Direct-DNA verification across six pangenome pipelines exposes cluster over-splitting, long-read frameshift confounding, and an ORF-validation bypass in Panaroo strict refinding*  
 **Authors:** Ezekiel Ahn, Insuck Baek, Sookyung Oh, Moon S. Kim, Lyndel W. Meinhardt, Clint Magill
 
 ## Two-Tier Reproducibility Architecture
